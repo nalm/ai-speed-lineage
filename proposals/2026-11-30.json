@@ -1,0 +1,647 @@
+{
+  "generated_at": "2026-11-30T14:30:00+09:00",
+  "collector": "daily-collect (2026-11-27~11-30 보도 대상, 누락분 9/16·11/19·11/23·11/24 포함)",
+  "notes": [
+    "sources 항목을 앞에 둠. evidence.opened=true는 직접 열어 본 URL. source id 규칙은 도메인+URL sha1 앞 6자리",
+    "편집 판단(grok-bot, nalm 위임 2026-11-12~): 새 사건 5건 승인(르쿤 시앙스포 ‘일시정지는 윤리의 겉옷·규제로 시장 포획’ 9/16, 힌턴 ERO 행사 ‘지금 멈추는 게 합리적이나 안 될 것’ 11/19, 캘린더 앤트로픽 본사 앞 RSI 중단 단식 11/23~, 술레이만 X ‘문턱을 넘고 있다’ 11/24, 영국 하원 번 위원장 METR 보고서 무삭제본 요구 서한 11/27 — 모두 검증됨). 11/27 보류된 르쿤 시앙스포 대담은 시앙스포 공식 유튜브 자막으로 확인해 보류 해제",
+    "보류: 테그마크 팟 세이브 아메리카 11/28 출연(에피소드 소개문만, 발언 원문 미확인)",
+    "제외(제안 항목 미작성): 마이클 닐슨 신경망 교재 내림·유드코스키 감사 답글(닐슨은 사이트 인물 아님, 유드코스키 답글은 감사 인사뿐), 포천 11/28 ‘앤트로픽 문화 충돌’ 기사(11/18 성명·11/19 시위 등 기존 사건 재정리), 앤트로픽 ‘Claude 연구 방해’ 부인·TechCrunch 11/28(제품 신뢰 논란, 속도 논쟁 관련 약함), 허사비스 11/28 X ‘감시자(hall monitor) AI’(속도 논쟁 관련 약함), 르쿤 11/26~28 X 앤트로픽·OpenAI ‘블랙홀’·오픈소스 불법화 비판(11/22 르쿤 사건과 중복), 아모데이 더타임스 ‘플라톤은 틀렸다’ 기고(11/25 아모데이 사건과 중복), 하라리 인디아투데이 ‘머리·가슴·손’ 진로 조언(관련 약함), 페이페이 리 포천 11/29 ‘전쟁에 AI 쓰일 것’(군사 AI, 속도 논쟁 관련 약함), 드와케시 코코타일로·에르딜 대담·METR 쥬르코비치 추수감사절 편지(사이트 인물 아님), 피츠패트릭 하원의원 CBS 11/29 ‘국제 가드레일’(가드레일 일반론, 관련 약함), 리우 하원의원 ‘AI 킬 스위치법’ 촉구 11/24(11/25 의원 반응 사건과 겹침), 김대식 유퀴즈·하정우 바이두 모델 발언(속도 논쟁 무관), 올트먼 포천 ‘You get used to anything’(9/15 기사, 이번 기간 아님)",
+    "계속 확인: 앤트로픽의 워런 답신 — 공개 답신 여전히 못 찾음(검색상 11/3 시한 이후 공개 답변 없음 보도만). OpenAI의 하원 서한(10/29 카사르 등) 답신 — 공개 답신 못 찾음(검색되는 9/3 답신은 8/31 서한에 대한 것). 르쿤 메타 퇴사 시점 — 새 1차 자료 없음, ‘2025년 말’ 유지. 힌턴 LBC 원문 — 11/25 검증됨 유지, 유튜브·글로벌플레이어 두 링크 11/30 HTTP 200 확인. 르쿤 시앙스포 대담 — 원영상 확인해 이번 회차 반영. 앤트로픽의 번 위원장 서한 회신(12/4 시한)·12/15 상주 평가자 정책 제안 공개 여부 — 다음 회차 이후 확인",
+    "인물 소속·직함 변화: 새로 확인된 것 없음"
+  ],
+  "items": [
+    {
+      "id": "p-2026-11-30-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-youtube-com-798c69",
+        "url": "https://www.youtube.com/watch?v=Ooa81dvNAf4",
+        "publisher": "Existential Risk Observatory (YouTube)",
+        "title": "How can AI kill us all? Eight existential risk scenarios with Prof. Geoffrey Hinton (2026-11-20 게시)",
+        "kind": "primary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=Ooa81dvNAf4",
+          "publisher": "Existential Risk Observatory (YouTube)",
+          "published_at": "2026-11-20",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-002",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-hoodline-com-f88bdd",
+        "url": "https://hoodline.com/2026/11/nobel-laureate-hinton-warns-san-francisco-crowd-ai-could-end-humanity/",
+        "publisher": "Hoodline",
+        "title": "Nobel Laureate Hinton Warns San Francisco Crowd AI Could End Humanity (2026-11-29)",
+        "kind": "secondary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://hoodline.com/2026/11/nobel-laureate-hinton-warns-san-francisco-crowd-ai-could-end-humanity/",
+          "publisher": "Hoodline",
+          "published_at": "2026-11-29",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-youtube-com-cc493f",
+        "url": "https://www.youtube.com/watch?v=Y4s8NadbZfU",
+        "publisher": "Sciences Po (YouTube)",
+        "title": "Yann Le Cun : où va l’intelligence artificielle ? (2026-09-16 대담, 2026-09-17 게시)",
+        "kind": "primary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=Y4s8NadbZfU",
+          "publisher": "Sciences Po (YouTube)",
+          "published_at": "2026-09-17",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-004",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-39c286",
+        "url": "https://x.com/ElliotC1/status/2124974551838974403",
+        "publisher": "Elliot Callender (X)",
+        "title": "캘린더 X 글: ‘Today is day 1 of my hunger strike outside of Anthropic…’ (2026-11-23)",
+        "kind": "primary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/ElliotC1/status/2124974551838974403",
+          "publisher": "Elliot Callender (X)",
+          "published_at": "2026-11-23",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-005",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-gizmodo-com-1a33b8",
+        "url": "https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188",
+        "publisher": "Gizmodo",
+        "title": "A Hunger Strike Against Self-Improving AI Is Happening Outside of Anthropic’s San Francisco Headquarters (2026-11-27)",
+        "kind": "secondary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188",
+          "publisher": "Gizmodo",
+          "published_at": "2026-11-27",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-006",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-tomshardware-com-700903",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
+        "publisher": "Tom's Hardware",
+        "title": "Activists enter third day of hunger strike outside Anthropic's San Francisco HQ over recursive AI self-improvement (2026-11-27)",
+        "kind": "secondary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
+          "publisher": "Tom's Hardware",
+          "published_at": "2026-11-27",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-007",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-f90f9b",
+        "url": "https://x.com/mustafasuleyman/status/2125446171909136630",
+        "publisher": "Mustafa Suleyman (X)",
+        "title": "술레이만 X 글: ‘We are crossing a threshold. Safety and alignment work is the only thing that matters.’ (2026-11-24, 미 태평양 기준)",
+        "kind": "primary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/mustafasuleyman/status/2125446171909136630",
+          "publisher": "Mustafa Suleyman (X)",
+          "published_at": "2026-11-24",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-008",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-committees-parliament-uk-aba402",
+        "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+        "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+        "title": "Letter – BTC Chair to Anthropic on METR's R&D report (2026-11-27)",
+        "kind": "primary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+          "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+          "published_at": "2026-11-27",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-009",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-the-decoder-com-108d57",
+        "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "publisher": "The Decoder",
+        "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence (2026-11-28)",
+        "kind": "secondary",
+        "accessed_at": "2026-11-30",
+        "checked_in": "collect-2026-11-30"
+      },
+      "evidence": [
+        {
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "publisher": "The Decoder",
+          "published_at": "2026-11-28",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-11-30-010",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-09-16-lecun-sciences-po-pause",
+        "date_start": "2026-09-16",
+        "date_end": null,
+        "date_label": "2026.09.16",
+        "title": "르쿤, 시앙스포 대담서 ‘일시정지’에 “좋게 보지 않는다”… “아모데이가 시작하고 올트먼·머스크가 따른 건 윤리의 겉옷, 규제로 시장 포획하려”, 연구개발 아닌 배포를 규제해야",
+        "summary": "얀 르쿤은 9월 16일 파리 시앙스포 대담에서 AI 개발 ‘일시정지(pause)’를 어떻게 보느냐는 첫 질문에 ‘좋게 보지 않는다’고 답하고, 일시정지를 주장하는 이들이 일관성이 없다고 비판했습니다.",
+        "camp": "optimist",
+        "people_ids": [
+          "yann-lecun",
+          "dario-amodei",
+          "sam-altman"
+        ],
+        "background": "나흘 전인 9월 12일 아모데이가 ‘We Must Pace the Frontier’를 내고 올트먼이 X에서 ‘프런티어 속도를 조절해야 한다는 데 동의한다’고 했습니다. 사회자는 ‘지난 이틀 신문을 읽었다면’ 일시정지 문제를 다룰 수밖에 없다며 질문을 시작했습니다.",
+        "confirmed": "시앙스포 공식 유튜브 영상(9월 17일 게시)의 프랑스어 자막에 따르면 르쿤은 일시정지 옹호자들이 ‘다소 일관성이 없다’며 ‘특히 이를 시작한 다리오 아모데이, 그 뒤를 따른 샘 올트먼과 일론 머스크’를 들었습니다. 그는 이것이 ‘우리는 돈을 벌려고 진보 속도를 극대화할 수도 있지만 책임감이 있어서 늦추기로 했다’고 보여 주려는 ‘일종의 윤리적 외피’이고 ‘꼭 정직하지는 않다’고 했습니다. 2019년 GPT‑2 비공개 결정을 조롱했던 일을 언급하며, 아모데이가 여러 정부에 ‘AI는 위험하니 오픈소스를 금지하되 우리는 규제하지 말라’고 말하는 것은 ‘규제를 통해 시장을 포획하려는 의지’이고 ‘AI가 본질적으로 위험하다는 건 틀렸다’고 했습니다. 대담 후반에는 자율주행 보조·의료 영상처럼 AI를 배포하는 분야별로 독립 기관의 검증을 거치게 하는 ‘배포 규제’가 필요하다면서, AI 연구개발 자체를 사전 규제하는 데는 ‘전혀 믿지 않는다’고 했습니다.",
+        "unknown": "인용은 시앙스포 공식 영상의 자동 생성 프랑스어 자막을 번역한 것이며, 공식 녹취록은 확인하지 못했습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-youtube-com-cc493f"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=Y4s8NadbZfU",
+          "publisher": "Sciences Po (YouTube)",
+          "published_at": "2026-09-17",
+          "quote": "Pas du bien. Euh les gens qui se font les les avocats de la pause euh sont un peu incohérents dans les opinions qu'ils expriment. Euh donc en particulier Dario Amodei qui est un peu à l'origine de ça euh un peu suivi par Sam Altman et Elon Musk (10:02~10:20, 자동 자막)",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Y4s8NadbZfU",
+          "publisher": "Sciences Po (YouTube)",
+          "published_at": "2026-09-17",
+          "quote": "une volonté de capturer le marché par la régulation en convainquant les gouvernements de par le monde que l'IA est intrinsèquement dangereuse et c'est faux (14:20~14:30, 자동 자막)",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Y4s8NadbZfU",
+          "publisher": "Sciences Po (YouTube)",
+          "published_at": "2026-09-17",
+          "quote": "on pourrait être tenté de réguler la recherche et le développement en IA. Et moi je n'y crois pas du tout. (59:35~59:45, 자동 자막)",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "11/27 회차 보류(p-2026-11-27-019)를 원영상 자막으로 확인해 해제하는 항목",
+        "자동 자막 기준(군말 포함) — 따옴표 문구는 원문 직접 인용 번역, 요약은 의역",
+        "9/16 공개분으로 지난 회차들에서 빠진 것",
+        "머스크는 사이트 인물이 아님 — 연결 없음"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 11/27 보류 사유(원영상 미확인)를 시앙스포 공식 유튜브 자막으로 해소해 검증됨. 기존 10/12 서울·11/22 X 사건과 발언 맥락이 달라(9/12 아모데이·올트먼 속도 조절 제안 직후 반응) 별도 사건. 르쿤 진영 관례대로 낙관"
+    },
+    {
+      "id": "p-2026-11-30-011",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-19-hinton-ero-rational-to-stop",
+        "date_start": "2026-11-19",
+        "date_end": null,
+        "date_label": "2026.11.19",
+        "title": "힌턴, 실존위험관측소 행사서 “지금 멈추고 초지능을 안전하게 만들 수 있는지 연구하는 게 완벽히 합리적”… “아모데이는 속도 조절 말했지만 저커버그 반대·미중 경쟁에 일어나지 않을 것”",
+        "summary": "제프리 힌턴은 네덜란드 비영리단체 실존위험관측소(ERO)가 샌프란시스코 커먼웰스 클럽에서 연 ‘AI 실존위험 시나리오 8가지’ 행사에 원격으로 참여해, 지금 개발을 멈추고 초지능을 안전하게 만들 수 있는지 연구하는 것이 ‘완벽히 합리적’이지만 경쟁 때문에 그렇게 되지는 않을 것이라고 말했습니다.",
+        "camp": "safety",
+        "people_ids": [
+          "geoffrey-hinton",
+          "dario-amodei"
+        ],
+        "background": "힌턴은 11월 10일 LBC 인터뷰에서도 개발 중단은 미·중 경쟁 때문에 ‘일어나지 않을 것’이라고 했고, 같은 날(11/19) 앤트로픽이 나스닥에 상장했습니다. 질문자 데이비드 크루거(몬트리올대·Evitable)는 AI 칩을 없애 AI를 멈추는 ‘하드웨어 일시정지’ 논문을 언급하며 견해가 바뀌었는지 물었습니다.",
+        "confirmed": "실존위험관측소 공식 유튜브 영상 자막(27:50~28:45)에 따르면 힌턴은 ‘지금 멈추고, 초지능을 안전하게 개발할 수 있는지 많이 연구하고, 안전하게 개발할 방법을 찾지 못하면 개발하지 않는 것이 완벽히 합리적’이라고 했습니다. 이어 ‘미국과 중국, 대기업들 사이 경쟁이 있다’며 ‘다리오가 최근 프런티어 속도를 조절해야 한다, 선두 기업들이 늦춰야 한다고 했고 모든 선두 기업이 동의하면 괜찮겠지만 마크 저커버그가 동의하지 않았다’고 했고, 미국은 국가안보·사이버 공격 때문에 중국이 늦추지 않으면 늦추지 않을 것이며 트럼프 행정부에서 합의는 어렵다고 봤습니다. ‘늦추거나 심지어 멈추는 것이 합리적일지라도 그렇게 되지는 않을 것’이라고 했고, 초지능 개발은 핵실험보다 검증이 훨씬 어렵다고 덧붙였습니다.",
+        "unknown": "인용은 공식 영상의 자동 자막 기준입니다. 행사 날짜는 후드라인 보도(앤트로픽 상장일과 같은 날) 기준이며, 영상은 11월 20일(미 태평양 기준) 게시됐습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-youtube-com-798c69",
+          "src-hoodline-com-f88bdd"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=Ooa81dvNAf4",
+          "publisher": "Existential Risk Observatory (YouTube)",
+          "published_at": "2026-11-20",
+          "quote": "Oh I think it would be perfectly rational to stop now, do lots of research on whether we can develop super intelligence safely and not develop it unless we can figure out a way to develop it safely. (27:50, 자동 자막)",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ooa81dvNAf4",
+          "publisher": "Existential Risk Observatory (YouTube)",
+          "published_at": "2026-11-20",
+          "quote": "even though it might be rational to slow down or even stop make developing it until we know how to make it safe, I don't think that's going to happen. (28:37, 자동 자막)",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://hoodline.com/2026/11/nobel-laureate-hinton-warns-san-francisco-crowd-ai-could-end-humanity/",
+          "publisher": "Hoodline",
+          "published_at": "2026-11-29",
+          "quote": "The gathering landed on the same day Anthropic made its Wall Street debut",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "11/19 행사분으로 지난 회차들에서 빠진 것",
+        "요약은 의역, 따옴표 문구는 영상 자막 직접 인용 번역",
+        "크루거·저커버그는 사이트 인물이 아님 — 연결 없음, 아모데이는 발언 속 언급으로 연결"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 공식 유튜브 영상 자막으로 발언을 직접 확인해 검증됨. 날짜는 보도 기준 11/19. 기존 힌턴 사건들과 발언이 다름(‘멈추는 게 합리적이나 안 될 것’)"
+    },
+    {
+      "id": "p-2026-11-30-012",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-23-callender-hunger-strike-anthropic",
+        "date_start": "2026-11-23",
+        "date_end": null,
+        "date_label": "2026.11.23~",
+        "title": "앤트로픽 샌프란시스코 본사 앞 ‘RSI 중단’ 단식 농성… 캘린더 “RSI를 멈추거나 ‘AI가 모두를 죽일 수 있다’고 경고하라”, 엿새째 이어져",
+        "summary": "활동가 엘리엇 캘린더가 11월 23일부터 앤트로픽 샌프란시스코 본사 앞에서 단식 농성을 시작해, 회사가 재귀적 자기개선(RSI)을 멈추거나 모든 제품에 실존위험 경고문을 붙이라고 요구했습니다.",
+        "camp": "safety",
+        "people_ids": [],
+        "background": "나흘 전 앤트로픽 상장일(11/19)에도 같은 본사 앞에서 ‘RSI 금지’ 시위가 열렸습니다.",
+        "confirmed": "캘린더는 11월 23일 X에 ‘앤트로픽 앞 단식 1일째’라며 앤트로픽이 ‘RSI를 멈추고, 양자 간 AI 조약을 위한 로비에 돈을 쏟고, 사용자에게 직접 경고해야 한다’고 썼습니다. 농성을 끝낼 조건으로 앤트로픽의 모든 AI 연구개발·훈련 중단과 현금·매출 80% 이상의 조약 로비 투입, AI 연구개발·훈련을 멈추는 조약 비준, 캘리포니아나 연방 정부의 행정권을 통한 국내 RSI 중단, ‘AI가 모두를 죽일 수 있다’는 제목의 경고문 게시 등을 들었습니다. 톰스하드웨어는 그가 ‘40일 넘게’ 버틸 수 있으며 이후 OpenAI 앞에서도 시위하겠다고 했다고 전했고, 기즈모도는 추수감사절(11/26)에 여러 명이 연대해 함께했으며 앤트로픽이 논평 요청에 바로 답하지 않았다고 보도했습니다. 캘린더는 11월 28일 X에 ‘6일째’라고 올렸습니다.",
+        "unknown": "11월 30일 기준 농성 종료 여부와 앤트로픽의 공식 반응은 확인하지 못했습니다. 참가 인원은 본인 게시물 기준입니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-x-com-39c286",
+          "src-gizmodo-com-1a33b8",
+          "src-tomshardware-com-700903"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/ElliotC1/status/2124974551838974403",
+          "publisher": "Elliot Callender (X)",
+          "published_at": "2026-11-23",
+          "quote": "Today is day 1 of my hunger strike outside of Anthropic. They should stop doing RSI, put all of their money into lobbying for a bilateral AI treaty, and directly warn their users about their product.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
+          "publisher": "Tom's Hardware",
+          "published_at": "2026-11-27",
+          "quote": "It would be bad press for Anthropic if I had to go 40+ days to pressure them.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188",
+          "publisher": "Gizmodo",
+          "published_at": "2026-11-27",
+          "quote": "Anthropic did not immediately respond to a request for comment on the protest.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://x.com/ElliotC1/status/2126811580944015726",
+          "publisher": "Elliot Callender (X)",
+          "published_at": "2026-11-28",
+          "quote": "Day 6 hunger striking in front of Anthropic. More people have joined!",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "캘린더는 사이트 인물이 아님 — 인물 연결 없음(11/19 시위 사건처럼 사건만 기록)",
+        "진행 중인 농성 — 종료일 미정"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 본인 X 원 게시물과 기즈모도·톰스하드웨어 보도를 직접 열어 확인해 검증됨. RSI 중단 요구 직접 행동이라 속도 논쟁 관련성 충분. 시위 사건 관례대로 안전 진영"
+    },
+    {
+      "id": "p-2026-11-30-013",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-24-suleyman-x-crossing-threshold",
+        "date_start": "2026-11-24",
+        "date_end": null,
+        "date_label": "2026.11.24",
+        "title": "술레이만, X에 “우리는 문턱을 넘고 있다… 안전과 정렬 작업만이 중요하다”",
+        "summary": "마이크로소프트 AI CEO 무스타파 술레이만은 11월 24일(미 태평양 기준) X에 ‘우리는 문턱을 넘고 있다. 안전과 정렬 작업만이 중요하다’고 썼습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "mustafa-suleyman"
+        ],
+        "background": "같은 날 악시오스가 ‘앤트로픽·OpenAI 직원들이 미공개 내부 모델이 너무 강력해 안전하게 공개할 수 없다고 우려한다’고 보도했습니다. 술레이만은 11월 17일 야후 파이낸스 인터뷰에서 ‘더 빨리 가려면 더 천천히 가야 할 수도’라고 했습니다.",
+        "confirmed": "술레이만의 X 원 게시물(2026-11-25 04:27 UTC, 미 태평양 기준 11/24 저녁)에는 ‘We are crossing a threshold. Safety and alignment work is the only thing that matters.’ 두 문장만 있습니다.",
+        "unknown": "글은 특정 회사·보도·사건을 언급하지 않아, 악시오스 보도에 대한 반응인지는 확인되지 않습니다. 무엇의 ‘문턱’인지도 밝히지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-x-com-f90f9b"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/mustafasuleyman/status/2125446171909136630",
+          "publisher": "Mustafa Suleyman (X)",
+          "published_at": "2026-11-24",
+          "quote": "We are crossing a threshold. Safety and alignment work is the only thing that matters.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "11/24 게시분으로 지난 회차들에서 빠진 것",
+        "짧은 글 — 악시오스 보도와의 연관은 시점 일치뿐이라 단정하지 않음"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. X 원 게시물을 직접 읽어 검증됨. 술레이만 진영 관례대로 중간"
+    },
+    {
+      "id": "p-2026-11-30-014",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-27-uk-bist-byrne-letter-metr-unredacted",
+        "date_start": "2026-11-27",
+        "date_end": null,
+        "date_label": "2026.11.27",
+        "title": "영국 하원 기업·혁신·과학·무역위원장 번, 앤트로픽에 “METR ‘AI 연구개발 가속’ 보고서 무삭제본 내고 삭제 근거 설명하라”… 12월 4일 시한",
+        "summary": "영국 하원 기업·혁신·과학·무역위원회의 리엄 번 위원장은 11월 27일 앤트로픽 영국·아일랜드 대표 핍 화이트에게 서한을 보내, METR가 11월 5일 공개한 ‘앤트로픽의 AI 연구개발 가속’ 평가 보고서의 무삭제본을 요구했습니다.",
+        "camp": "middle",
+        "people_ids": [],
+        "background": "METR는 11월 5일 앤트로픽 모델 능력 향상 속도가 빨라졌다는 평가를 내면서, 앤트로픽이 보고서의 상당 부분을 공개 전에 삭제했다고 밝혔습니다. 위원회는 11월 18일 보고서에서 위험한 훈련·시험을 멈출 권한을 가진 규제기관을 두라고 권고했습니다.",
+        "confirmed": "위원회 홈페이지에 공개된 서한에 따르면 번 위원장은 ‘METR가 앤트로픽이 공개 전 보고서의 상당 부분을, 가장 유익하다고 본 증거의 대부분을 포함해 삭제했다고 공개적으로 밝혔다’며, 위원회의 AI 안전 작업을 위해 무삭제 보고서 사본이나 공개본에서 빠진 자료를 제출하고 삭제 근거를 설명해 달라고 요청했습니다. 회신 시한은 12월 4일(금)입니다. 더 디코더도 11월 28일 같은 내용을 보도했습니다.",
+        "unknown": "11월 30일 기준 앤트로픽의 회신 여부는 확인하지 못했습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-committees-parliament-uk-aba402",
+          "src-the-decoder-com-108d57",
+          "src-metr-org-505afe"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+          "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+          "published_at": "2026-11-27",
+          "quote": "I would be grateful if you could provide the Committee with a copy of the unredacted report or otherwise make available the material omitted from the published version, and explain the basis on which the redactions were made.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "publisher": "The Decoder",
+          "published_at": "2026-11-28",
+          "quote": "Byrne wants the redacted material by December 4, along with an explanation of why it was redacted.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "번·화이트는 사이트 인물이 아님 — 인물 연결 없음",
+        "서한은 아모데이를 지목하지 않음"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 위원회 공개 서한 원문(PDF)을 직접 열어 검증됨. 기존 영국 BIST 사건 관례대로 중간 진영"
+    },
+    {
+      "id": "p-2026-11-30-015",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "title": "테그마크, 팟 세이브 아메리카(존 러벳) 출연 — 프런티어 랩 안전 소홀·의회 조치 촉구(11/28)"
+      },
+      "evidence": [
+        {
+          "url": "https://crooked.com/podcast/how-democracy-can-save-itself-from-runaway-ai/",
+          "publisher": "Crooked Media",
+          "published_at": "2026-11-28",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "medium",
+      "risk": [
+        "에피소드 소개문만 확인, 발언 원문(녹취·자막) 미확인",
+        "요약 사이트의 ‘킬 스위치·엄격 책임’ 주장은 원문으로 확인하지 못함"
+      ],
+      "review": {
+        "state": "pending",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-11-30"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 보류. 원 음성·영상 자막으로 발언을 확인한 뒤 다음 회차에 재검토"
+    }
+  ]
+}

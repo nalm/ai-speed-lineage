@@ -6052,5 +6052,131 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-11-27"
     }
+  },
+  {
+    "id": "src-youtube-com-798c69",
+    "url": "https://www.youtube.com/watch?v=Ooa81dvNAf4",
+    "publisher": "Existential Risk Observatory (YouTube)",
+    "title": "How can AI kill us all? Eight existential risk scenarios with Prof. Geoffrey Hinton (2026-11-20 게시)",
+    "kind": "primary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-hoodline-com-f88bdd",
+    "url": "https://hoodline.com/2026/11/nobel-laureate-hinton-warns-san-francisco-crowd-ai-could-end-humanity/",
+    "publisher": "Hoodline",
+    "title": "Nobel Laureate Hinton Warns San Francisco Crowd AI Could End Humanity (2026-11-29)",
+    "kind": "secondary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-youtube-com-cc493f",
+    "url": "https://www.youtube.com/watch?v=Y4s8NadbZfU",
+    "publisher": "Sciences Po (YouTube)",
+    "title": "Yann Le Cun : où va l’intelligence artificielle ? (2026-09-16 대담, 2026-09-17 게시)",
+    "kind": "primary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-x-com-39c286",
+    "url": "https://x.com/ElliotC1/status/2124974551838974403",
+    "publisher": "Elliot Callender (X)",
+    "title": "캘린더 X 글: ‘Today is day 1 of my hunger strike outside of Anthropic…’ (2026-11-23)",
+    "kind": "primary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-gizmodo-com-1a33b8",
+    "url": "https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188",
+    "publisher": "Gizmodo",
+    "title": "A Hunger Strike Against Self-Improving AI Is Happening Outside of Anthropic’s San Francisco Headquarters (2026-11-27)",
+    "kind": "secondary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-tomshardware-com-700903",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
+    "publisher": "Tom's Hardware",
+    "title": "Activists enter third day of hunger strike outside Anthropic's San Francisco HQ over recursive AI self-improvement (2026-11-27)",
+    "kind": "secondary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-x-com-f90f9b",
+    "url": "https://x.com/mustafasuleyman/status/2125446171909136630",
+    "publisher": "Mustafa Suleyman (X)",
+    "title": "술레이만 X 글: ‘We are crossing a threshold. Safety and alignment work is the only thing that matters.’ (2026-11-24, 미 태평양 기준)",
+    "kind": "primary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-committees-parliament-uk-aba402",
+    "url": "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+    "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+    "title": "Letter – BTC Chair to Anthropic on METR's R&D report (2026-11-27)",
+    "kind": "primary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
+    "id": "src-the-decoder-com-108d57",
+    "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+    "publisher": "The Decoder",
+    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence (2026-11-28)",
+    "kind": "secondary",
+    "accessed_at": "2026-11-30",
+    "checked_in": "collect-2026-11-30",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
   }
 ]
