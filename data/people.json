@@ -1169,6 +1169,40 @@
     }
   },
   {
+    "id": "elon-musk",
+    "ko": "일론 머스크",
+    "en": "Elon Musk",
+    "short": "머스크",
+    "aliases": [],
+    "camp": "middle",
+    "field": null,
+    "country": null,
+    "role": "Tesla CEO · SpaceX CEO·최고기술책임자·이사회 의장 · xAI 창업자 · OpenAI 공동창업자(2018 이사회 사임)",
+    "stance": "2023년 첨단 AI 훈련 일시정지 공개서한에 서명했으나, 같은 해 xAI를 세워 초지능 개발 경쟁에 나서며 위험 경고와 가속을 함께 주장",
+    "moment": "2026년 9월 29일 백악관 ‘초지능 협약’에 xAI 수장으로 서명",
+    "portrait": {
+      "path": "assets/portraits/elon-musk.jpg",
+      "author": "Debbie Rowe / The Royal Society",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "crop": "정사각형 크롭",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg"
+    },
+    "verification": "verified",
+    "source_ids": [
+      "src-sec-gov-d06008",
+      "src-futureoflife-org-d6f158",
+      "src-x-ai-b846f8",
+      "src-openai-com-9f01cd"
+    ],
+    "factcheck_ids": [],
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-11-30"
+    }
+  },
+  {
     "id": "daron-acemoglu",
     "ko": "다론 아제모글루",
     "en": "Daron Acemoglu",

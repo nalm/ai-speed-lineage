@@ -241,6 +241,14 @@
       "person_id": "alexandr-wang",
       "label": "왕",
       "sub": "Meta 초지능 · 통제 경고"
+    },
+    {
+      "id": "n-elon-musk",
+      "lane": "openai-split",
+      "order": 6,
+      "person_id": "elon-musk",
+      "label": "머스크",
+      "sub": "xAI · 경고와 가속"
     }
   ],
   "edges": [
