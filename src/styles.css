@@ -74,8 +74,8 @@ button { color: inherit; }
   border-bottom: 1px solid var(--line-strong);
 }
 .draft-line { margin: 0 0 12px; color: var(--muted); font-size: .88rem; font-weight: 650; letter-spacing: .02em; }
-h1 { margin: 0; max-width: 850px; font-size: clamp(2.25rem, 6vw, 5.7rem); line-height: .98; letter-spacing: -.055em; font-weight: 700; }
-.hero-copy { margin: 22px 0 0; max-width: 770px; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.22rem); }
+h1 { margin: 0; max-width: 850px; font-size: clamp(2.75rem, 4vw, 3.75rem); line-height: 1.06; letter-spacing: -.04em; font-weight: 700; }
+.hero-copy { margin: 18px 0 0; max-width: 770px; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.22rem); }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .stat { padding: 18px 12px; }
 .stat + .stat { border-left: 1px solid var(--line); }
@@ -275,7 +275,7 @@ h2 { margin: 0; font-size: clamp(1.65rem, 3vw, 2.7rem); line-height: 1.16; lette
 @media (max-width: 560px) {
   .page { padding-inline: 14px; padding-bottom: 48px; }
   .hero { gap: 24px; padding-bottom: 26px; }
-  h1 { font-size: clamp(2.2rem, 15vw, 4.15rem); }
+  h1 { font-size: clamp(2rem, 10vw, 2.75rem); }
   .stats { grid-template-columns: repeat(3, 1fr); }
   .update-board { grid-template-columns: 1fr; }
   .stat { padding: 14px 8px; }
