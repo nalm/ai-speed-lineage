@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-12-01T14:00:00+09:00",
+  "collector": "daily-collect (2026-11-30~12-01 보도 대상, 보류분 11/28 테그마크 포함)",
+  "notes": [
+    "sources 항목을 앞에 둠. evidence.opened=true는 직접 열어 본 URL. source id 규칙은 도메인+URL sha1 앞 6자리",
+    "편집 판단(grok-bot, nalm 위임): 새 사건 3건 승인(아모데이 ‘Pace the Frontier, Part 2’ 11/30, 올트먼·브록먼 ‘사람이 미래를 통제해야’ 11/30, 테그마크 팟 세이브 아메리카 11/28 — 모두 검증됨), 로드맵 사건의 ‘미확인 사항’ 갱신 1건. 11/30 회차 보류 테그마크 출연은 에피소드 전사 원문으로 해소",
+    "제외(제안 항목 미작성): TechCrunch·Axios·AP·CNBC·Ars Technica 등 11/30 아모데이·OpenAI 글 해설 기사(원문을 직접 확인해 중복), 테그마크 11/28 유튜브판(같은 에피소드), 지난 회차에서 다룬 11/3 힌턴 가디언 등 기존 사건 재인용",
+    "계속 확인: 앤트로픽의 워런 의원 답신 — 11/3 시한 후 공개 답신 못 찾음. OpenAI의 하원 서한 답신 — 못 찾음. 르쿤 메타 퇴사 시점 — 새 1차 자료 없음, ‘2025년 말’ 유지. 상주 평가자 정책 제안(12/15)·개발 속도 정책 틀(2027/1/15) — 아직 별도 공개 확인 못 함(11/30 글은 입법 원칙으로 관련 내용을 제시하나 로드맵 문서로 명시하지 않음). 영국 하원 위원회의 앤트로픽 METR 무삭제본 요구(12/4 시한) — 12/1 기준 공개 회신 없음(검색 결과 기준), 다음 회차에서 재확인",
+    "인물 소속·직함 변화: 새로 확인된 것 없음"
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-01-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-darioamodei-com-e357ea",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "publisher": "Dario Amodei",
+        "title": "We Must Pace the Frontier, Part 2 (2026-11-30)",
+        "kind": "primary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "collect-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publisher": "Dario Amodei",
+          "published_at": "2026-11-30",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-002",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-openai-com-42e75c",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "publisher": "OpenAI",
+        "title": "People must remain in control of the future (2026-11-30)",
+        "kind": "primary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "collect-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "publisher": "OpenAI",
+          "published_at": "2026-11-30",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-podcasts-happyscribe-com-2908ef",
+        "url": "https://podcasts.happyscribe.com/pod-save-america/how-democracy-can-save-itself-from-runaway-ai",
+        "publisher": "Happy Scribe (Pod Save America 전사)",
+        "title": "How Democracy Can Save Itself from Runaway AI — Pod Save America 전사 (2026-11-28)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "collect-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://podcasts.happyscribe.com/pod-save-america/how-democracy-can-save-itself-from-runaway-ai",
+          "publisher": "Happy Scribe (Pod Save America 전사)",
+          "published_at": "2026-11-28",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-004",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-30-altman-brockman-people-in-control",
+        "date_start": "2026-11-30",
+        "date_end": null,
+        "date_label": "2026.11.30",
+        "title": "올트먼·브록먼 ‘사람이 미래를 통제해야 한다’… “초지능의 지능에 사람 대비 진화하는 한도를”, 역량 문턱 넘으려면 안전장치 입증, 9월 최고 역량 모델 훈련·평가 중단 언급",
+        "summary": "OpenAI는 11월 30일 샘 올트먼·그레그 브록먼 명의 글에서 초지능이 사람보다 얼마나 똑똑해질 수 있는지에 ‘진화하는 한도’를 두고, 단계별 역량 문턱을 넘으려면 충분한 안전장치를 입증해야 한다는 두 원칙을 제안했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "sam-altman"
+        ],
+        "background": "OpenAI는 9월 9일 개발을 언제·어떻게 늦추거나 멈출지 정하는 공동 안전 기준이 필요하다고 밝혔고, 올트먼은 10월 21일 스탠퍼드 강연에서 진보 속도 조절 방식을 바꿔야 한다고 했습니다. 같은 날 아모데이가 사전훈련 연기와 ‘속도 제한’을 담은 글을 냈습니다.",
+        "confirmed": "OpenAI 공식 글(11월 30일)은 ‘더 똑똑한 AI를 계속 만드는 것이 필수’이면서 ‘초지능이 사람보다 얼마나 똑똑해지는지에 한도를 두는 것’도 이유라고 하고, 두 원칙을 제안했습니다. 첫째 ‘사람 대비 초지능의 지능에 진화하는 한도’(안전·보안·정렬 기법에 대한 확신과 인간 능력에 따라 변동), 둘째 ‘연속된 역량 문턱을 넘는 진보에는 충분한 안전장치 입증’. 기준 지표로는 모델 IQ의 근사치인 ‘퍼플렉시티’를 다른 평가와 함께 쓰는 방안을 들었고, 첫 문턱을 넘는 기준은 ‘모니터링 가능성’에 둬야 한다고 했습니다. 퍼플렉시티 진행 상황을 시간에 걸쳐 공개하겠다고 했고, ‘9월에 가장 유능한 모델의 훈련·평가를 안전·보안 작업을 위해 중단했다’고 밝히며 ‘초지능을 인류가 통제권을 내주는 방식으로 만드느니 아예 만들지 않겠다’는 약속을 모든 프런티어 랩이 해야 한다고 썼습니다.",
+        "unknown": "한도의 구체적 수치·집행 방식은 글에 없습니다. 9월 중단이 지금도 이어지는지는 글에 없고, TechCrunch가 OpenAI에 문의 중이라고만 전해 확인하지 못했습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-openai-com-42e75c"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "publisher": "OpenAI",
+          "published_at": "2026-11-30",
+          "quote": "there should be evolving limits on how smart superintelligence becomes relative to people",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "publisher": "OpenAI",
+          "published_at": "2026-11-30",
+          "quote": "in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "9월 중단 지속 여부 미확인"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. OpenAI 공식 글 원문 확인. 9/9 정책 글·10/21 올트먼 강연과 달리 ‘초지능 지능 한도·역량 문턱 안전 입증·퍼플렉시티 기준’이라는 새 제안이라 별도 사건. 올트먼 진영 관례대로 중간. 브록먼은 사이트 인물이 아니라 연결하지 않음"
+    },
+    {
+      "id": "p-2026-12-01-005",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-30-amodei-pace-frontier-part2",
+        "date_start": "2026-11-30",
+        "date_end": null,
+        "date_label": "2026.11.30",
+        "title": "아모데이, ‘We Must Pace the Frontier, Part 2’… 차기 모델 사전훈련 최소 6주 연기, 신규 프런티어 모델은 14일간 후속 모델 개발에 쓰지 않는 ‘속도 제한’ 실험, 입법엔 60~90일 대기 기간·훈련 차단 권한 제안",
+        "summary": "다리오 아모데이는 11월 30일 글에서 앤트로픽이 다음 모델의 사전훈련을 11월에서 내년 1월로 최소 6주 늦췄다고 밝히고, 재귀적 자기개선(RSI)을 막는 ‘속도 제한’으로 14일 대기 기간을 실험하겠다고 했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "dario-amodei"
+        ],
+        "background": "아모데이는 9월 12일 ‘We Must Pace the Frontier’에서 상주 평가자·민주국가 협조·국제 협조 3단계를 제안했고, 11월 19일 나스닥 상장 첫날 연설에서 필요한 만큼 속도를 조절하겠다고 밝혔습니다. 앤트로픽은 10월 19일 로드맵에 상주 평가자 정책 제안(12월 15일)과 개발 속도 정책 틀(2027년 1월 15일)을 목표로 올려 두었습니다.",
+        "confirmed": "아모데이 공식 글(‘2026년 11월’ 표기, 로이터·AP·악시오스가 30일 월요일 공개로 보도)에 따르면 ① 입법 5원칙(위험평가 의무, 시험·감사, 직원급 접근을 가진 상주 평가자, RSI 속도 제한, 프런티어 속도 조절)을 제안했고, 속도 제한으로 ‘처음엔 60~90일 정도’의 대기 기간(자격 있는 기관이 대폭 늘릴 재량)을, 속도 조절로는 역량 문턱을 넘고 안전·보안 요건이 없는 모델의 훈련·배포를 자격 있는 기관(예: CAISSI)이 막는 방식을 제안했습니다. ② 앤트로픽은 자발적 조치로 ‘프런티어를 넓히는 각 모델을 훈련한 뒤 14일간은 그 모델을 후속 모델 역량 연구에 쓰지 않겠다’는 대기 기간을 실험으로 도입하고(‘일수를 늘릴 수 있다’), 다음 모델 사전훈련을 ‘11월에서 1월로 최소 6주’ 늦췄다고 밝혔습니다. 지연은 ‘안전·보안 사고나 그 우려 때문이 아니라 선제적’이며 1월까지 진전에 만족하지 못하면 연장하겠다고 했습니다. ③ 일반 출시 중단(분류기 개선 때까지)과 내부 전면 배치 지연, 역량 팀 인력 수십 명(추가 100여 명)의 정렬·보안 이동, 가중치 보호용 제한 클러스터, 1만 8천 건 넘는 보안 취약점 수정도 밝혔습니다. 글은 이 조치들 대부분이 ‘영구 약속이 아니라 실험’이며 책임확장정책 갱신 등으로 정식화하겠다고 했고, OpenAI의 퍼플렉시티 지표 공개를 환영했습니다.",
+        "unknown": "앤트로픽이 10월 19일 로드맵에 올린 ‘상주 평가자 정책 제안(12/15)’·‘개발 속도 정책 틀(2027/1/15)’ 문서가 이 글로 갈음된 것인지는 글에 명시돼 있지 않아 확인하지 못했습니다. 글의 날짜 표기는 ‘2026년 11월’뿐이며 30일 공개는 언론 보도를 따랐습니다. 14일 대기·사전훈련 연기의 이행 여부와 1월 이후 연장 여부는 확인할 수 없습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-darioamodei-com-e357ea"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publisher": "Dario Amodei",
+          "published_at": "2026-11-30",
+          "quote": "we will not apply that model to research aimed at improving the capabilities of future AI models",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publisher": "Dario Amodei",
+          "published_at": "2026-11-30",
+          "quote": "We therefore delayed the pretraining of our next model by at least six weeks, from November to January",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "글 날짜는 ‘2026년 11월’ 표기뿐, 30일 공개는 로이터·AP·악시오스 보도 기준(검색 결과 확인, 직접 열지는 않음)",
+        "로드맵 12/15·1/15 목표와의 관계 미확인"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 아모데이 공식 글 원문 확인. 9/12 글·11/19 연설과 다른 새 조치(사전훈련 연기·14일 대기·입법 5원칙)라 별도 사건. 진영 관례대로 중간"
+    },
+    {
+      "id": "p-2026-12-01-006",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-28-tegmark-pod-save-america",
+        "date_start": "2026-11-28",
+        "date_end": null,
+        "date_label": "2026.11.28",
+        "title": "테그마크, 팟 세이브 아메리카 출연 “AI 일시정지냐는 틀이 잘못… 제약·식품처럼 규제해야”·“정렬이 곧 통제는 아니다”·“그들은 ‘기계 신’을 만들고 싶어 한다”",
+        "summary": "맥스 테그마크는 11월 28일 공개된 팟캐스트 ‘팟 세이브 아메리카’에서 AI 기업을 제약사·식당과 같은 수준으로 규제해야 하며, 일시정지 여부 논쟁은 생명공학에서 하지 않는 잘못된 틀이라고 주장했습니다.",
+        "camp": "safety",
+        "people_ids": [
+          "max-tegmark"
+        ],
+        "background": "테그마크는 지난 회차들에서 노바라 인터뷰(11/24 ‘통제 없는 정렬’ 비판) 등으로 빠른 개발에 반대하는 입장을 거듭 밝혀 왔습니다. 11월 27일 회차에서 에피소드 소개문만 확인되어 보류했습니다.",
+        "confirmed": "해피스크라이브가 공개한 에피소드 전사(자동 생성)에 따르면 테그마크는 ‘사람들이 AI를 멈출지 말지 이야기하지만 생명공학을 멈출지는 논쟁하지 않는다, 그건 어리석은 틀’이라며 ‘미국 정부가 AI 기업을 적어도 제약사나 샌드위치 가게와 같은 종류의 규제로 다루도록 아주 시급히 해야 한다’고 했습니다. 또 ‘회사들이 RSI로 달려가는 시간표에서 유망한 정렬 해법은 근처에도 없다’고 했고, ‘정렬이 곧 통제라고 하는 사람은 거짓말’이라며 앤트로픽 사람들이 공개적으로는 달리 말해도 ‘초지능, 기계 신을 만들고 싶어 한다’고 주장했습니다. 호스트의 요약은 FDA식 사전 시험, 책임 규정, 정지 요건을 논의했다고 소개합니다.",
+        "unknown": "자동 생성 전사를 근거로 했고 오디오 원본은 직접 듣지 못했습니다. 앤트로픽 직원·익명의 다른 AI 회사 CEO에 관한 발언은 테그마크의 전언으로 독립 확인되지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-podcasts-happyscribe-com-2908ef"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://podcasts.happyscribe.com/pod-save-america/how-democracy-can-save-itself-from-runaway-ai",
+          "publisher": "Happy Scribe",
+          "published_at": "2026-11-28",
+          "quote": "we never argue about whether we should pause biotech because it's a dumb way of framing the whole questions",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://podcasts.happyscribe.com/pod-save-america/how-democracy-can-save-itself-from-runaway-ai",
+          "publisher": "Happy Scribe",
+          "published_at": "2026-11-28",
+          "quote": "very urgently make sure that the US government treats the AI companies with at least the same kind of regulation that we use for pharma companies and sandwich shops",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "medium",
+      "risk": [
+        "자동 생성 전사 기준",
+        "오디오 원본 미청취"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 11/27 보류 사유(발언 원문 미확인)를 에피소드 전사 원문으로 해소. 테그마크 진영 관례대로 안전. 전사 근거라 인용은 영어 원문 그대로"
+    },
+    {
+      "id": "p-2026-12-01-007",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-19-anthropic-roadmap-pace-policy-goals",
+      "kind": "수정(미확인 사항 갱신)",
+      "before": {
+        "unknown": "두 문서는 아직 나오지 않았습니다(11월 27일 기준). 속도 정책 틀은 제안 대신 ‘내지 않기로 한 이유’를 공개하는 것으로 갈음할 수 있습니다. 로드맵 본문의 목표별 기한 표기는 갱신 기록의 날짜를 따랐습니다."
+      },
+      "after": {
+        "unknown": "두 문서는 아직 나오지 않았습니다(11월 27일 기준). 속도 정책 틀은 제안 대신 ‘내지 않기로 한 이유’를 공개하는 것으로 갈음할 수 있습니다. 로드맵 본문의 목표별 기한 표기는 갱신 기록의 날짜를 따랐습니다. 11월 30일 아모데이 ‘Pace the Frontier, Part 2’는 상주 평가자와 속도 제한을 입법 원칙으로 제시했으나, 로드맵의 두 문서가 이 글로 갈음됐다고는 밝히지 않았습니다(12월 1일 기준)."
+      },
+      "source_ids": [
+        "src-darioamodei-com-e357ea"
+      ],
+      "evidence": [
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publisher": "Dario Amodei",
+          "published_at": "2026-11-30",
+          "quote": "Anthropic has already begun the work of granting embedded evaluators employee-like access.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 12/15·1/15 문서의 공개 여부 확인 결과(미공개·미확인)를 미확인 사항에 반영. 검증 상태는 그대로"
+    }
+  ]
+}

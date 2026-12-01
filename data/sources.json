@@ -6234,5 +6234,47 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-11-30"
     }
+  },
+  {
+    "id": "src-darioamodei-com-e357ea",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "publisher": "Dario Amodei",
+    "title": "We Must Pace the Frontier, Part 2 (2026-11-30)",
+    "kind": "primary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "collect-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-openai-com-42e75c",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "publisher": "OpenAI",
+    "title": "People must remain in control of the future (2026-11-30)",
+    "kind": "primary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "collect-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-podcasts-happyscribe-com-2908ef",
+    "url": "https://podcasts.happyscribe.com/pod-save-america/how-democracy-can-save-itself-from-runaway-ai",
+    "publisher": "Happy Scribe (Pod Save America 전사)",
+    "title": "How Democracy Can Save Itself from Runaway AI — Pod Save America 전사 (2026-11-28)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "collect-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
   }
 ]
