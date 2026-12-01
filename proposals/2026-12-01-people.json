@@ -1,0 +1,1624 @@
+{
+  "generated_at": "2026-12-01T15:20:00+09:00",
+  "collector": "people-add (nalm 승인: 파호츠키·브록먼·저커버그·뉴섬·리헤인·샌더스·워런)",
+  "notes": [
+    "nalm이 2026-12-01 인물 7명 추가를 승인했습니다.",
+    "기존 사건만 연결하고, 새 사건은 만들지 않았습니다.",
+    "뉴섬·리헤인·샌더스·워런은 기존 6개 계보 갈래에 맞지 않아 인물만 추가했습니다.",
+    "사건 본문의 ‘그레그 브로크먼’은 ‘그레그 브록먼’으로 고쳤습니다."
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-01-people-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-openai-com-1f9889",
+        "url": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist/",
+        "publisher": "OpenAI",
+        "title": "Ilya Sutskever to leave OpenAI, Jakub Pachocki announced as Chief Scientist (2024-05-14)",
+        "kind": "primary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "edit-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist/",
+          "publisher": "OpenAI",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 인물 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-people-002",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-yna-co-kr-ab9887",
+        "url": "https://www.yna.co.kr/view/AKR20260712002100091",
+        "publisher": "연합뉴스",
+        "title": "올트먼에 가려졌던 브록먼, 오픈AI 2인자 굳히며 실권 장악 (2026-07-12)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "edit-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260712002100091",
+          "publisher": "연합뉴스",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 인물 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-people-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-meta-com-24b1e7",
+        "url": "https://www.meta.com/about/leadership/mark-zuckerberg/",
+        "publisher": "Meta",
+        "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer (Meta 리더십 소개)",
+        "kind": "primary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "edit-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://www.meta.com/about/leadership/mark-zuckerberg/",
+          "publisher": "Meta",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 인물 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-people-004",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-yna-co-kr-854d87",
+        "url": "https://www.yna.co.kr/view/AKR20260918001800091",
+        "publisher": "연합뉴스",
+        "title": "젠슨황·저커버그·머스크, 트럼프 설득해 AI규제기구 무산 (2026-09-18)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "edit-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260918001800091",
+          "publisher": "연합뉴스",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 인물 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-people-005",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-yna-co-kr-6ed404",
+        "url": "https://www.yna.co.kr/view/AKR20260824001900091",
+        "publisher": "연합뉴스",
+        "title": "주별 규제 안된다더니…오픈AI, 캘리포니아에 AI규제 강화 요구 (2026-08-24)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "edit-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260824001900091",
+          "publisher": "연합뉴스",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 인물 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-people-006",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-sanders-senate-gov-aa8ead",
+        "url": "https://www.sanders.senate.gov/",
+        "publisher": "U.S. Senate (Bernie Sanders)",
+        "title": "Senator Bernie Sanders of Vermont — 공식 상원 페이지",
+        "kind": "primary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "edit-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://www.sanders.senate.gov/",
+          "publisher": "U.S. Senate (Bernie Sanders)",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 인물 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-people-007",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-warren-senate-gov-fa6c5d",
+        "url": "https://www.warren.senate.gov/",
+        "publisher": "U.S. Senate (Elizabeth Warren)",
+        "title": "Senator Elizabeth Warren of Massachusetts — 공식 상원 페이지",
+        "kind": "primary",
+        "accessed_at": "2026-12-01",
+        "checked_in": "edit-2026-12-01"
+      },
+      "evidence": [
+        {
+          "url": "https://www.warren.senate.gov/",
+          "publisher": "U.S. Senate (Elizabeth Warren)",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 인물 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-01-people-008",
+      "op": "add",
+      "target": "people",
+      "kind": "추가(인물)",
+      "after": {
+        "id": "jakub-pachocki",
+        "ko": "야쿠프 파호츠키",
+        "en": "Jakub Pachocki",
+        "short": "파호츠키",
+        "aliases": [
+          "자쿠브 파초키"
+        ],
+        "camp": "middle",
+        "field": null,
+        "country": null,
+        "role": "OpenAI 수석과학자(Chief Scientist)",
+        "stance": "퍼플렉시티 등 측정치에 기초한 업계 ‘공동 개발 상한’을 두자고 제안하고, 감시 능력이 이정표에 닿을 때까지 그 선을 넘지 말자고 주장",
+        "moment": "2026년 11월 22일 퍼플렉시티 기준 ‘공동 개발 상한’을 제안했고, 올트먼이 ‘최근 OpenAI가 낸 가장 중요한 글’이라며 지지",
+        "portrait": {
+          "path": "assets/portraits/jakub-pachocki.jpg",
+          "author": "Bartosz Szreder / ICPCNews",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "crop": "정사각형 크롭",
+          "commons_url": "https://commons.wikimedia.org/wiki/File:Jakub_Pachocki_in_2012_(standing).jpg"
+        },
+        "verification": "verified",
+        "source_ids": [
+          "src-openai-com-1f9889",
+          "src-openai-com-b0ef78"
+        ],
+        "factcheck_ids": []
+      },
+      "source_ids": [
+        "src-openai-com-1f9889",
+        "src-openai-com-b0ef78"
+      ],
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 계보는 OpenAI 분파, 진영은 중간. 한글 표기는 사이트 기존 용례와 연합뉴스 권영전 특파원 기사(2026-09-07)를 따라 ‘야쿠프 파호츠키’로 통일했고, 다른 연합뉴스 표기 ‘자쿠브 파초키’는 별칭으로 넣었습니다."
+    },
+    {
+      "id": "p-2026-12-01-people-009",
+      "op": "add",
+      "target": "people",
+      "kind": "추가(인물)",
+      "after": {
+        "id": "greg-brockman",
+        "ko": "그레그 브록먼",
+        "en": "Greg Brockman",
+        "short": "브록먼",
+        "aliases": [
+          "브로크먼"
+        ],
+        "camp": "middle",
+        "field": null,
+        "country": null,
+        "role": "OpenAI 공동창업자·사장",
+        "stance": "올트먼과 함께 초지능의 지능에 사람 대비 ‘진화하는 한도’를 두고, 역량 문턱을 넘으려면 안전장치를 먼저 입증해야 한다고 제안하며 사람이 미래의 통제권을 쥐어야 한다고 주장",
+        "moment": "2026년 11월 30일 올트먼과 공동 명의로 ‘사람이 미래를 통제해야 한다’를 공개",
+        "portrait": {
+          "path": "assets/portraits/greg-brockman.jpg",
+          "author": "Steve Jennings / TechCrunch",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "crop": "정사각형 크롭",
+          "commons_url": "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838200316)_(cropped).jpg"
+        },
+        "verification": "verified",
+        "source_ids": [
+          "src-yna-co-kr-ab9887",
+          "src-openai-com-42e75c"
+        ],
+        "factcheck_ids": []
+      },
+      "source_ids": [
+        "src-yna-co-kr-ab9887",
+        "src-openai-com-42e75c"
+      ],
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 계보는 OpenAI 분파, 진영은 중간. 한글 표기는 2026년 연합뉴스를 따라 ‘그레그 브록먼’으로 통일하고, 기존 사건 본문의 ‘브로크먼’도 같이 고쳤습니다."
+    },
+    {
+      "id": "p-2026-12-01-people-010",
+      "op": "add",
+      "target": "people",
+      "kind": "추가(인물)",
+      "after": {
+        "id": "mark-zuckerberg",
+        "ko": "마크 저커버그",
+        "en": "Mark Zuckerberg",
+        "short": "저커버그",
+        "aliases": [],
+        "camp": "optimist",
+        "field": null,
+        "country": null,
+        "role": "Meta 창업자·이사회 의장·최고경영자(CEO)",
+        "stance": "초지능 개발을 이끌면서, 개별 회사가 스스로 개발 속도를 정할 수 있다고 보고 업계 규제기구 구상에는 반대해 온 편",
+        "moment": "2026년 9월 29일 백악관 ‘초지능 협약’에 메타 수장으로 서명",
+        "portrait": {
+          "path": "assets/portraits/mark-zuckerberg.jpg",
+          "author": "Xavier Lejeune / European Union",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "crop": "정사각형 크롭",
+          "commons_url": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2020)_(cropped).jpg"
+        },
+        "verification": "verified",
+        "source_ids": [
+          "src-meta-com-24b1e7",
+          "src-presidency-ucsb-edu-867d18",
+          "src-yna-co-kr-854d87"
+        ],
+        "factcheck_ids": []
+      },
+      "source_ids": [
+        "src-meta-com-24b1e7",
+        "src-presidency-ucsb-edu-867d18",
+        "src-yna-co-kr-854d87"
+      ],
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 계보는 가속 인프라, 진영은 낙관. 한글 표기는 연합뉴스와 기존 사건 표기를 따라 ‘마크 저커버그’입니다."
+    },
+    {
+      "id": "p-2026-12-01-people-011",
+      "op": "add",
+      "target": "people",
+      "kind": "추가(인물)",
+      "after": {
+        "id": "gavin-newsom",
+        "ko": "개빈 뉴섬",
+        "en": "Gavin Newsom",
+        "short": "뉴섬",
+        "aliases": [],
+        "camp": "safety",
+        "field": null,
+        "country": null,
+        "role": "캘리포니아 주지사",
+        "stance": "재귀적 자기개선(RSI) 상한 권한, 긴급 중단 명령, 의무적 제3자 감독 등 주 차원의 안전 규제 강화를 추진",
+        "moment": "2026년 11월 18일 RSI 상한·긴급 중단·제3자 감독을 담은 안전 규제 강화안 공개",
+        "portrait": {
+          "path": "assets/portraits/gavin-newsom.jpg",
+          "author": "Charles Ommanney / Office of the Governor of California",
+          "license": "Public domain",
+          "crop": "정사각형 크롭",
+          "commons_url": "https://commons.wikimedia.org/wiki/File:Governor_of_California_Gavin_Newsom,_2026_Official_Portrait_2_(cropped).jpg"
+        },
+        "verification": "verified",
+        "source_ids": [
+          "src-gov-ca-gov-9e7425"
+        ],
+        "factcheck_ids": []
+      },
+      "source_ids": [
+        "src-gov-ca-gov-9e7425"
+      ],
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 기존 6개 계보 갈래에 넣지 않고 인물만 추가했습니다. 진영은 안전. 한글 표기는 연합뉴스 ‘개빈 뉴섬’입니다."
+    },
+    {
+      "id": "p-2026-12-01-people-012",
+      "op": "add",
+      "target": "people",
+      "kind": "추가(인물)",
+      "after": {
+        "id": "chris-lehane",
+        "ko": "크리스 리헤인",
+        "en": "Chris Lehane",
+        "short": "리헤인",
+        "aliases": [
+          "르헤인"
+        ],
+        "camp": "middle",
+        "field": null,
+        "country": null,
+        "role": "OpenAI 최고대외협력책임자(CGAO)",
+        "stance": "연방 의회와 백악관이 프런티어 AI 규칙 제정을 이끌어야 하며, 안전이 요구하면 속도를 늦추거나 멈출 수 있어야 한다고 주장. OpenAI의 ‘속도 제한’ 정책 논의를 대외적으로 전달",
+        "moment": "2026년 10월 19일 “규칙은 어느 한 회사가 쓰면 안 돼… 필요하면 속도 늦추거나 멈출 것”이라고 씀",
+        "portrait": {
+          "path": "assets/portraits/chris-lehane.jpg",
+          "author": "David Shankbone",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "crop": "정사각형 크롭",
+          "commons_url": "https://commons.wikimedia.org/wiki/File:Chris_Lehane_2012_Shankbone.JPG"
+        },
+        "verification": "verified",
+        "source_ids": [
+          "src-yna-co-kr-6ed404",
+          "src-linkedin-com-bf963d"
+        ],
+        "factcheck_ids": []
+      },
+      "source_ids": [
+        "src-yna-co-kr-6ed404",
+        "src-linkedin-com-bf963d"
+      ],
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 정책·대외협력 책임자라 기존 6개 계보 갈래에는 넣지 않고 인물만 추가했습니다. 진영은 중간. 한글 표기는 2026년 연합뉴스와 기존 사건 표기를 따라 ‘크리스 리헤인’이고, 2024년 연합뉴스 표기 ‘르헤인’은 별칭으로 넣었습니다."
+    },
+    {
+      "id": "p-2026-12-01-people-013",
+      "op": "add",
+      "target": "people",
+      "kind": "추가(인물)",
+      "after": {
+        "id": "bernie-sanders",
+        "ko": "버니 샌더스",
+        "en": "Bernie Sanders",
+        "short": "샌더스",
+        "aliases": [],
+        "camp": "safety",
+        "field": null,
+        "country": null,
+        "role": "미국 상원의원(버몬트)",
+        "stance": "첨단 AI 개발을 지금 멈추고 초지능을 규제해야 한다고 주장. 힌턴의 의회 브리핑을 초청했고, 초지능 금지법의 공동 발의자",
+        "moment": "2026년 11월 25일 악시오스 보도 뒤 “의회가 지금 첨단 AI 개발을 멈춰야”라고 주장",
+        "portrait": {
+          "path": "assets/portraits/bernie-sanders.jpg",
+          "author": "United States Congress",
+          "license": "Public domain",
+          "crop": "정사각형 크롭",
+          "commons_url": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders.jpg"
+        },
+        "verification": "verified",
+        "source_ids": [
+          "src-sanders-senate-gov-aa8ead",
+          "src-x-com-85ab6c"
+        ],
+        "factcheck_ids": []
+      },
+      "source_ids": [
+        "src-sanders-senate-gov-aa8ead",
+        "src-x-com-85ab6c"
+      ],
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 기존 6개 계보 갈래에 넣지 않고 인물만 추가했습니다. 진영은 안전. 한글 표기는 기존 사건과 같이 ‘버니 샌더스’입니다."
+    },
+    {
+      "id": "p-2026-12-01-people-014",
+      "op": "add",
+      "target": "people",
+      "kind": "추가(인물)",
+      "after": {
+        "id": "elizabeth-warren",
+        "ko": "엘리자베스 워런",
+        "en": "Elizabeth Warren",
+        "short": "워런",
+        "aliases": [],
+        "camp": "safety",
+        "field": null,
+        "country": null,
+        "role": "미국 상원의원(매사추세츠)",
+        "stance": "프런티어 기업이 상장·개발을 밀어붙이기 전에 AI 위험을 더 따져봐야 한다고 보고, 의회가 첨단 AI 개발 안전장치를 마련해야 한다고 주장",
+        "moment": "2026년 10월 28일 아모데이에게 IPO 전에 AI 위험을 더 따져보라는 서한을 보냄",
+        "portrait": {
+          "path": "assets/portraits/elizabeth-warren.jpg",
+          "author": "U.S. Senate Photographic Studio / Renee Bouchard",
+          "license": "Public domain",
+          "crop": "정사각형 크롭",
+          "commons_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren--Official_113th_Congressional_Portrait--.jpg"
+        },
+        "verification": "verified",
+        "source_ids": [
+          "src-warren-senate-gov-fa6c5d",
+          "src-business-cch-com-ed5467"
+        ],
+        "factcheck_ids": []
+      },
+      "source_ids": [
+        "src-warren-senate-gov-fa6c5d",
+        "src-business-cch-com-ed5467"
+      ],
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 기존 6개 계보 갈래에 넣지 않고 인물만 추가했습니다. 진영은 안전. 한글 표기는 기존 사건과 같이 ‘엘리자베스 워런’입니다. 중간선거 이후 상원 은행위원회 직함(간사/위원장)은 확인하지 못해 상원의원으로만 적었습니다."
+    },
+    {
+      "id": "p-2026-12-01-people-015",
+      "op": "add",
+      "target": "lineage.nodes",
+      "kind": "추가(계보 노드)",
+      "after": {
+        "id": "n-greg-brockman",
+        "lane": "openai-split",
+        "order": 7,
+        "person_id": "greg-brockman",
+        "label": "브록먼",
+        "sub": "사장 · 통제권 원칙"
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 기존 갈래에 노드만 추가"
+    },
+    {
+      "id": "p-2026-12-01-people-016",
+      "op": "add",
+      "target": "lineage.nodes",
+      "kind": "추가(계보 노드)",
+      "after": {
+        "id": "n-jakub-pachocki",
+        "lane": "openai-split",
+        "order": 8,
+        "person_id": "jakub-pachocki",
+        "label": "파호츠키",
+        "sub": "수석과학자 · 공동 상한"
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 기존 갈래에 노드만 추가"
+    },
+    {
+      "id": "p-2026-12-01-people-017",
+      "op": "add",
+      "target": "lineage.nodes",
+      "kind": "추가(계보 노드)",
+      "after": {
+        "id": "n-mark-zuckerberg",
+        "lane": "acceleration",
+        "order": 6,
+        "person_id": "mark-zuckerberg",
+        "label": "저커버그",
+        "sub": "Meta · 속도 자율"
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 기존 갈래에 노드만 추가"
+    },
+    {
+      "id": "p-2026-12-01-people-018",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-22-openai-pachocki-perplexity-limits",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "sam-altman"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "jakub-pachocki",
+          "sam-altman"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-019",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-19-madry-returns-openai",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "sam-altman"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "sam-altman",
+          "jakub-pachocki"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-020",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-17-openai-gpt62-astra-high-self-improvement",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": []
+      },
+      "after": {
+        "people_ids": [
+          "jakub-pachocki"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-021",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-20-riemann-hypothesis-claude-lean-certified",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "terence-tao"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "terence-tao",
+          "jakub-pachocki"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-022",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-24-axios-unreleased-models-too-unsafe",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": []
+      },
+      "after": {
+        "people_ids": [
+          "jakub-pachocki"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-023",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-30-altman-brockman-people-in-control",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "sam-altman"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "sam-altman",
+          "greg-brockman"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-024",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-18-altman-dealbook-handover",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "sam-altman"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "sam-altman",
+          "greg-brockman"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-025",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-09-29-white-house-accord",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "dario-amodei",
+          "jensen-huang",
+          "elon-musk"
+        ],
+        "confirmed": "협약문은 기업마다 ① 훈련·배포 중 모델의 능력과 정렬을 감시하는 내부 통제 ② 이를 점검하는 내부 팀 ③ 독립 외부 감사·평가 기관 ④ 이사회 독립위원회의 감독을 두고, 참여 기업이 정기적으로 만나 표준을 정하자고 적었습니다. ‘시간이 지나면 이 단계를 법이나 규정으로 만드는 것이 타당할 수 있다’는 문구도 있습니다. 서명자는 트럼프 대통령과 순다르 피차이(구글), 다리오 아모데이(Anthropic), 마크 저커버그(Meta), 그레그 브로크먼(OpenAI), 일론 머스크(xAI), 젠슨 황(엔비디아)입니다. CBS에 따르면 트럼프는 구속력을 묻자 ‘도덕적으로 구속력이 있다’고 답했고, 황은 ‘혁신·기술과 안전 사이에 충돌은 없다’고 말했습니다."
+      },
+      "after": {
+        "people_ids": [
+          "dario-amodei",
+          "mark-zuckerberg",
+          "greg-brockman",
+          "elon-musk",
+          "jensen-huang"
+        ],
+        "confirmed": "협약문은 기업마다 ① 훈련·배포 중 모델의 능력과 정렬을 감시하는 내부 통제 ② 이를 점검하는 내부 팀 ③ 독립 외부 감사·평가 기관 ④ 이사회 독립위원회의 감독을 두고, 참여 기업이 정기적으로 만나 표준을 정하자고 적었습니다. ‘시간이 지나면 이 단계를 법이나 규정으로 만드는 것이 타당할 수 있다’는 문구도 있습니다. 서명자는 트럼프 대통령과 순다르 피차이(구글), 다리오 아모데이(Anthropic), 마크 저커버그(Meta), 그레그 브록먼(OpenAI), 일론 머스크(xAI), 젠슨 황(엔비디아)입니다. CBS에 따르면 트럼프는 구속력을 묻자 ‘도덕적으로 구속력이 있다’고 답했고, 황은 ‘혁신·기술과 안전 사이에 충돌은 없다’고 말했습니다."
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 협약 서명자 저커버그·브록먼을 연결하고, 본문 표기 ‘브로크먼’을 ‘브록먼’으로 고침"
+    },
+    {
+      "id": "p-2026-12-01-people-026",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-03-hinton-guardian-chornobyl",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "geoffrey-hinton",
+          "sam-altman",
+          "elon-musk"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "geoffrey-hinton",
+          "sam-altman",
+          "elon-musk",
+          "mark-zuckerberg"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-027",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-05-hinton-ipaper-hurtling",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "geoffrey-hinton",
+          "sam-altman",
+          "elon-musk"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "geoffrey-hinton",
+          "sam-altman",
+          "elon-musk",
+          "mark-zuckerberg"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-028",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-19-hinton-ero-rational-to-stop",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "geoffrey-hinton",
+          "dario-amodei"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "geoffrey-hinton",
+          "dario-amodei",
+          "mark-zuckerberg"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-029",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-22-wang-superintelligence-arriving",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "alexandr-wang"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "alexandr-wang",
+          "mark-zuckerberg"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-030",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-18-newsom-rsi-cap-shutdown",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": []
+      },
+      "after": {
+        "people_ids": [
+          "gavin-newsom"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-031",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-20-openai-newsom-sb53",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": []
+      },
+      "after": {
+        "people_ids": [
+          "gavin-newsom"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-032",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-15-anthropic-newsom-court-suspension",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "dario-amodei"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "dario-amodei",
+          "gavin-newsom"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-033",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-19-openai-lehane-congress-must-lead",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": []
+      },
+      "after": {
+        "people_ids": [
+          "chris-lehane",
+          "gavin-newsom"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-034",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-21-altman-berman-rsi-speed-limits",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "sam-altman"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "sam-altman",
+          "gavin-newsom"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-035",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-09-09-openai-ai-policy-window",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": []
+      },
+      "after": {
+        "people_ids": [
+          "chris-lehane"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-036",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-01-openai-lehane-speed-limits-push",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "sam-altman"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "chris-lehane",
+          "sam-altman"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-037",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-25-senators-pause-call-after-axios",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": []
+      },
+      "after": {
+        "people_ids": [
+          "bernie-sanders"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-038",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-04-ansari-day-one-pause-asi-ban",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [],
+        "unknown": "머스크의 ‘It’s a Brave New World’ 인용, 카사르의 지지 글, 법안 번호(H.R.10538·S.5493)는 2차 보도로만 봤고 원문은 확인하지 못했습니다. 55명 인물 중 직접 연결되는 사람이 없습니다."
+      },
+      "after": {
+        "people_ids": [
+          "bernie-sanders"
+        ],
+        "unknown": "머스크의 ‘It’s a Brave New World’ 인용, 카사르의 지지 글, 법안 번호(H.R.10538·S.5493)는 2차 보도로만 봤고 원문은 확인하지 못했습니다. 샌더스는 글이 언급한 초지능 금지법 공동 발의자여서 연결했습니다."
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 글이 언급한 초지능 금지법 공동 발의자 샌더스를 연결하고, 인물 수 문구를 고침"
+    },
+    {
+      "id": "p-2026-12-01-people-039",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-23-tegmark-replacement-species",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "max-tegmark"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "max-tegmark",
+          "bernie-sanders"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-040",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-09-16-hinton-capitol-briefing-one-year",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "geoffrey-hinton"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "geoffrey-hinton",
+          "bernie-sanders",
+          "elizabeth-warren"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-041",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-10-28-warren-anthropic-ipo-letter",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "dario-amodei"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "elizabeth-warren",
+          "dario-amodei"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    },
+    {
+      "id": "p-2026-12-01-people-042",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-02-anthropic-s1a-ai-rd-threshold",
+      "kind": "수정(사건 인물 연결)",
+      "before": {
+        "people_ids": [
+          "dario-amodei"
+        ]
+      },
+      "after": {
+        "people_ids": [
+          "dario-amodei",
+          "elizabeth-warren"
+        ]
+      },
+      "evidence": [
+        {
+          "url": "",
+          "publisher": "",
+          "published_at": null,
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-01"
+      },
+      "note": "편집 판단(grok-bot, nalm 요청 승인): 새로 넣은 인물을 기존 사건에 연결"
+    }
+  ]
+}

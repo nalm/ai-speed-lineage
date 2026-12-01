@@ -6276,5 +6276,103 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-01"
     }
+  },
+  {
+    "id": "src-openai-com-1f9889",
+    "url": "https://openai.com/index/jakub-pachocki-announced-as-chief-scientist/",
+    "publisher": "OpenAI",
+    "title": "Ilya Sutskever to leave OpenAI, Jakub Pachocki announced as Chief Scientist (2024-05-14)",
+    "kind": "primary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "edit-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-yna-co-kr-ab9887",
+    "url": "https://www.yna.co.kr/view/AKR20260712002100091",
+    "publisher": "연합뉴스",
+    "title": "올트먼에 가려졌던 브록먼, 오픈AI 2인자 굳히며 실권 장악 (2026-07-12)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "edit-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-meta-com-24b1e7",
+    "url": "https://www.meta.com/about/leadership/mark-zuckerberg/",
+    "publisher": "Meta",
+    "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer (Meta 리더십 소개)",
+    "kind": "primary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "edit-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-yna-co-kr-854d87",
+    "url": "https://www.yna.co.kr/view/AKR20260918001800091",
+    "publisher": "연합뉴스",
+    "title": "젠슨황·저커버그·머스크, 트럼프 설득해 AI규제기구 무산 (2026-09-18)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "edit-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-yna-co-kr-6ed404",
+    "url": "https://www.yna.co.kr/view/AKR20260824001900091",
+    "publisher": "연합뉴스",
+    "title": "주별 규제 안된다더니…오픈AI, 캘리포니아에 AI규제 강화 요구 (2026-08-24)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "edit-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-sanders-senate-gov-aa8ead",
+    "url": "https://www.sanders.senate.gov/",
+    "publisher": "U.S. Senate (Bernie Sanders)",
+    "title": "Senator Bernie Sanders of Vermont — 공식 상원 페이지",
+    "kind": "primary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "edit-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
+  },
+  {
+    "id": "src-warren-senate-gov-fa6c5d",
+    "url": "https://www.warren.senate.gov/",
+    "publisher": "U.S. Senate (Elizabeth Warren)",
+    "title": "Senator Elizabeth Warren of Massachusetts — 공식 상원 페이지",
+    "kind": "primary",
+    "accessed_at": "2026-12-01",
+    "checked_in": "edit-2026-12-01",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-01"
+    }
   }
 ]
