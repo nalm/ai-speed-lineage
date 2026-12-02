@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-02T14:00:00+09:00",
+  "collector": "daily-collect (2026-12-01~12-02 보도 대상)",
+  "notes": [
+    "편집 판단(grok-bot, nalm 위임): 새 사건 1건 승인(술레이만 악시오스 쇼 11/30 — 악시오스 기사 직접 열람, 검증됨)",
+    "제외: 데이비드 색스의 앤트로픽 입법 초안 비판(사이트 인물 아님·2차 보도만 열람), 에일리 리플랜드 등 AI Futures 반응 글(사이트 인물 아님), 11/30 아모데이·OpenAI 글 해설 재인용, METR·영국 하원 서한 재보도(기존 사건과 중복)",
+    "계속 확인: 앤트로픽의 워런 의원 답신 — 공개 답신 못 찾음. OpenAI의 하원 서한 답신(시한 11/11) — 못 찾음(최근 공개 답신은 8/31자). 르쿤 메타 퇴사 시점 — 새 1차 자료 없음, ‘2025년 말’ 유지. 상주 평가자 정책(12/15)·개발 속도 정책 틀(2027/1/15) — 별도 공개 확인 못 함. 영국 하원 BIST 위원회 METR 무삭제본 요구(12/4 시한) — 12/2 기준 앤트로픽 공개 회신 없음, 다음 회차 재확인",
+    "인물 소속·직함 변화: 새로 확인된 것 없음"
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-02-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-axios-com-c7af5c",
+        "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+        "publisher": "Axios",
+        "title": "The Axios Show: Microsoft exec sets red line on AI control (2026-12-01)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-02",
+        "checked_in": "collect-2026-12-02"
+      },
+      "evidence": [
+        {
+          "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+          "publisher": "Axios",
+          "published_at": "2026-12-01",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-02"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-02-002",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-30-suleyman-axios-show-stop-entirely",
+        "date_start": "2026-11-30",
+        "date_end": null,
+        "date_label": "2026.11.30",
+        "title": "술레이만, 악시오스 쇼서 “정렬할 수 없다면 만들지 말아야… 안전을 보장 못 하면 완전히 멈춰야”",
+        "summary": "마이크로소프트 AI CEO 무스타파 술레이만은 11월 30일(월) 악시오스 인터뷰에서 사람보다 똑똑한 AI를 정렬할 수 없다면 만들지 말아야 하며, 안전을 보장할 수 없다면 ‘완전히 멈춰야 한다’고 말했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "mustafa-suleyman"
+        ],
+        "background": "술레이만은 10월 29일 아이작슨 대담에서 ‘10% 파멸 확률이면 멈춰야’ 한다고 했고, 11월 17일 야후 파이낸스 인터뷰에서 재귀적 자기개선을 분명 위험한 능력이라 했으며, 11월 24일 X에 ‘우리는 문턱을 넘고 있다’고 썼습니다.",
+        "confirmed": "악시오스(12월 1일자 기사)에 따르면 술레이만은 월요일(11월 30일) 악시오스의 이나 프리드와의 인터뷰에서 사람보다 똑똑한 AI가 인류에 이롭도록 하려면 어떻게 해야 하느냐는 질문에 “정렬할 수 없다면, 만들지 말아야 한다(If we can't align it, we should not build it)”고 답했고, 기업이 모델의 안전을 보장할 수 없다면 “완전히 멈추는 것이 아주 단순한 답(we should stop entirely)”이라며 목표는 인류 복지 향상이라고 했습니다. 또 “개선에 실질적 제약이 없다는 걸 사람들이 깨닫고 있다”며, 속도를 늦추거나 안전하게 계속 개발할 수 있다고 확신하려면 실제 위험에 대한 더 정밀한 측정이 필요하다고 했습니다. 의료·과학·수학처럼 인류에 도움 되는 열매는 계속 따고 위험이 너무 큰 것은 두자고도 했습니다. 인용은 악시오스 기사의 직접 인용입니다.",
+        "unknown": "인터뷰 영상·전문은 직접 확인하지 못했고 악시오스 기사(원 보도)에 실린 발언만 근거로 했습니다. ‘멈춘다’의 구체적 기준·집행 방식, 마이크로소프트 공식 정책 여부는 기사에 없습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-axios-com-c7af5c"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+          "publisher": "Axios",
+          "published_at": "2026-12-01",
+          "quote": "If we can't align it, we should not build it",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+          "publisher": "Axios",
+          "published_at": "2026-12-01",
+          "quote": "It's very straightforward that we should stop entirely because the goal here is to improve human wellbeing",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "인터뷰 원본(영상) 미확인, 악시오스 기사 인용에 의존"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-02"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 악시오스 기사 원문 직접 확인. 기존 10/20·10/29·11/17·11/24 술레이만 사건과 달리 ‘정렬 못 하면 만들지 말고 완전히 멈춰야’라는 새 발언이라 별도 사건. 진영은 기존 술레이만 사건 관례대로 중간"
+    }
+  ]
+}

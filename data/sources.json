@@ -6374,5 +6374,19 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-01"
     }
+  },
+  {
+    "id": "src-axios-com-c7af5c",
+    "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+    "publisher": "Axios",
+    "title": "The Axios Show: Microsoft exec sets red line on AI control (2026-12-01)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-02",
+    "checked_in": "collect-2026-12-02",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-02"
+    }
   }
 ]
