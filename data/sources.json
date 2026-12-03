@@ -6430,5 +6430,19 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-03"
     }
+  },
+  {
+    "id": "src-gov-uk-1039ac",
+    "url": "https://www.gov.uk/government/people/andy-burnham",
+    "publisher": "GOV.UK",
+    "title": "The Rt Hon Andy Burnham MP — 공식 인물 페이지 (2026-07-20 총리 취임)",
+    "kind": "primary",
+    "accessed_at": "2026-12-03",
+    "checked_in": "edit-2026-12-03",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-03"
+    }
   }
 ]

@@ -2049,5 +2049,37 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-01"
     }
+  },
+  {
+    "id": "andy-burnham",
+    "ko": "앤디 버넘",
+    "en": "Andy Burnham",
+    "short": "버넘",
+    "aliases": [],
+    "camp": "safety",
+    "field": null,
+    "country": null,
+    "role": "영국 총리",
+    "stance": "AI가 재귀적 자기개선(RSI)으로 사람 통제 없이 스스로를 만드는 ‘위험한 전환점’에 다가가고 있다며, ‘사람이 항상 AI 시스템을 통제한다’는 원칙 아래 국제 합의(맨체스터 협약)를 추진",
+    "moment": "2026년 11월 30일 의회 연락위원회에서 ‘선을 긋자… 사람이 항상 AI를 통제해야 한다’고 밝히고, 내년 G20 의장국으로서 ‘맨체스터 협약’을 추진하겠다고 함",
+    "portrait": {
+      "path": "assets/portraits/andy-burnham.jpg",
+      "author": "House of Commons",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "crop": "정사각형 크롭",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_crop_3.jpg"
+    },
+    "verification": "verified",
+    "source_ids": [
+      "src-gov-uk-1039ac",
+      "src-gov-uk-ab4635"
+    ],
+    "factcheck_ids": [],
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-03"
+    }
   }
 ]
