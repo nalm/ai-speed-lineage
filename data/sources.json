@@ -6388,5 +6388,47 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-02"
     }
+  },
+  {
+    "id": "src-gov-uk-ab4635",
+    "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+    "publisher": "GOV.UK",
+    "title": "Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI (2026-11-30)",
+    "kind": "primary",
+    "accessed_at": "2026-12-03",
+    "checked_in": "collect-2026-12-03",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-03"
+    }
+  },
+  {
+    "id": "src-sanders-senate-gov-c0176f",
+    "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+    "publisher": "U.S. Senate (Bernie Sanders)",
+    "title": "PREPARED REMARKS: Sanders Declares a National Emergency on AI (2026-12-02)",
+    "kind": "primary",
+    "accessed_at": "2026-12-03",
+    "checked_in": "collect-2026-12-03",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-03"
+    }
+  },
+  {
+    "id": "src-axios-com-6c8843",
+    "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+    "publisher": "Axios",
+    "title": "AI leaders beg: Stop us, please! (2026-12-02)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-03",
+    "checked_in": "collect-2026-12-03",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-03"
+    }
   }
 ]
