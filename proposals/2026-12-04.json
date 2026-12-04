@@ -1,0 +1,388 @@
+{
+  "generated_at": "2026-12-04T13:40:00+09:00",
+  "collector": "daily-collect (2026-12-03~12-04 보도 대상)",
+  "notes": [
+    "편집 판단(grok-bot, nalm 위임): 새 사건 3건 승인(시프 상원의원 12/3 ‘MONITOR 법’ 발의, 테그마크 11/30 아모데이에게 ‘일곱 가지 질문’ — 이전 회차 누락분, 마커스 등 외부 전문가의 12/3 기업 감속 회의론 — 모두 원출처 직접 열람, 검증됨), 기존 사건 1건 수정(11/30 버넘 사건: 허사비스 지지 X 원문 확인으로 미확인 사항 해소, 술레이만 지지 글 확인·인물 연결 추가)",
+    "제외: 젠슨 황 12/3 상원 은행위 청문회·워런의 위증 형사 회부 추진(수출통제·칩 밀반출 사안으로 개발 속도 논쟁과 관련 약함), 벤지오 12/3 논문 ‘보상 최적화는 들키지 않는 위반을 부른다’(정렬 기술 연구로 속도 논쟁과 직접 관련 약함), 테그마크 12/3 X ‘AI 법인격 금지’ 글(법인격 논점, 관련 약함), 워런 12/2·12/3 X 짧은 글(구체 내용 없는 일반론), 교황 레오 14세 12/2 노벨평화상 수상자 회의 연설(평화·존엄 일반론), 올트먼 12/1 AWS re:Invent ‘변화 속도가 놀랍다’(역량 발언, 관련 약함), 힌턴 영상의학 예측 정정(일자리 논점, 관련 약함), 술레이만 악시오스 12/2자 기사(기존 11/30 사건과 같은 인터뷰, 중복), 하정우 12/3 소프트웨이브 기조연설(산업 정책, 관련 약함)",
+    "계속 확인: 앤트로픽의 워런 의원 답신(시한 11/3) — 공개 답신 못 찾음(워런 11/18 성명은 ‘답하지 않았다’ 취지). OpenAI의 하원 서한 답신(시한 11/11) — 못 찾음(최근 공개 답신은 8/31자 카사르·마쓰이 의원 답신). 르쿤 메타 퇴사 시점 — 새 1차 자료 없음, ‘2025년 말’ 유지(로이터 2025-11-19 ‘연말에 떠날 계획’). 앤트로픽 상주 평가자 정책(12/15 목표)·개발 속도 정책 틀(1/15 목표) — 12/4 로드맵 페이지에 여전히 ‘Target’으로만 표시, 공개 안 됨. 영국 하원 BIST 위원회 METR 무삭제본 요구(12/4 시한) — 12/4 13시(KST, 영국 시각 12/4 새벽) 기준 의회 공개 문서·앤트로픽 뉴스룸·METR 블로그에 회신 없음, 시한 당일이라 다음 회차 재확인",
+    "인물 소속·직함 변화: 새로 확인된 것 없음(젠슨 황 복귀·하정우 부위원장은 이미 반영)"
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-04-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-schiff-senate-gov-62ad6d",
+        "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+        "publisher": "U.S. Senate (Adam Schiff)",
+        "title": "NEWS: Sen. Schiff Introduces Major AI Safety Package to Place Guardrails on Frontier Development (2026-12-03)",
+        "kind": "primary",
+        "accessed_at": "2026-12-04",
+        "checked_in": "collect-2026-12-04"
+      },
+      "evidence": [
+        {
+          "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+          "publisher": "U.S. Senate (Adam Schiff)",
+          "published_at": "2026-12-03",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-04-002",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-03-schiff-monitor-act",
+        "date_start": "2026-12-03",
+        "date_end": null,
+        "date_label": "2026.12.03",
+        "title": "애덤 시프 상원의원 ‘MONITOR 법’ 발의… 프런티어 AI 연구실에 정부 지정 독립 감시인 상주, ‘언제 개발·내부 사용을 멈출지’ 담은 안전계획 의무, 긴급 시 훈련 중단 명령권",
+        "summary": "애덤 시프(민주·캘리포니아) 상원의원이 12월 3일 대형 프런티어 AI 개발사 안에 정부가 지정한 독립 감시인을 두고, 위험 역량에 다가갈 때 개발·내부 사용·배포를 멈출 조건을 담은 안전계획을 내게 하며, 급박한 위험 때는 규제기관이 훈련 중단·모델 회수를 명령할 수 있게 하는 ‘MONITOR 법’을 발의한다고 밝혔습니다.",
+        "camp": "safety",
+        "people_ids": [],
+        "background": "아모데이는 11월 30일 ‘Pace the Frontier, Part 2’에서 직원급 접근을 가진 상주 평가자와 RSI 속도 제한을 입법 원칙으로 제안했고, 샌더스는 12월 2일 상원 연설에서 첨단 AI 일시중지 법안을 촉구했습니다. 하원에서는 11월 24일 연구개발 자동화 비율 공개를 요구하는 ‘RSI 안전법’이 발의됐습니다.",
+        "confirmed": "시프 상원의원실 보도자료(12월 3일)에 따르면 법안은 ① 상무부에 ‘AI 보증국’을 신설하고 NIST의 CAISSI가 기술 표준·평가를 맡으며 ② 프런티어 개발사가 특정 위험 분야에서 위험 역량에 다가가는 문턱과 ‘개발·내부 사용·배포를 멈출 조건’을 담은 안전계획을 제출하게 하고 ③ 내부 시스템에 상시 접근하는 면허 받은 독립 감시인을 회사 안에 두되(업계가 낸 연방 기금으로 보수 지급, 이해충돌 방지 냉각기간) ④ 화학·생물·방사능·핵무기, 사이버 공격, 자동화된 AI 연구, 통제 상실 위험에 한정한 배포 전 독립 시험과 국장 승인을 요구하고 ⑤ 중대 안전사고는 24~72시간 안에, AI 연구개발 현황은 분기마다 보고하게 하며 ⑥ 위반 하루당 최대 100만 달러 민사 제재금과, 심각한 피해가 임박하면 훈련 중단·배포 모델 회수를 명령하는 긴급 권한(90일 뒤 만료, 갱신·이의제기 가능)을 주고 ⑦ 주가 더 강한 보호를 둘 수 있는 연방 하한선을 정합니다. 시프는 “업계의 자발적 약속이 아니라 집행 가능한 연방 틀이 필요하다”고 했습니다(보도자료 의역). ARI·Encode AI가 지지했습니다.",
+        "unknown": "보도자료 기준이며 법안 번호·공동 발의자·회부 위원회는 확인하지 못했습니다. 법안 원문과 조항별 요약 PDF는 직접 열리지 않았습니다. 앤트로픽·OpenAI 등 대상 기업의 공식 반응은 찾지 못했습니다. 일시중지 자체를 의무화하지는 않고, 멈출 조건은 기업이 안전계획에 정하는 구조입니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-schiff-senate-gov-62ad6d"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-04"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+          "publisher": "U.S. Senate (Adam Schiff)",
+          "published_at": "2026-12-03",
+          "quote": "Americans deserve a commonsense and enforceable federal framework – not voluntary commitments from an industry under increasing pressure to increase profits.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "보도자료 기준, 법안 원문 미열람"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 상원의원실 보도자료 직접 확인. 상주 감시인·멈출 조건·훈련 중단 명령권으로 개발 속도 논쟁과 직접 관련. 시프는 사이트 인물이 아니라 인물 연결 없음(11/24 RSI 안전법 사건과 같은 관례). 진영은 같은 관례대로 안전"
+    },
+    {
+      "id": "p-2026-12-04-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-808e8c",
+        "url": "https://x.com/tegmark/status/2127471851932643609",
+        "publisher": "Max Tegmark (X)",
+        "title": "테그마크 X 글: ‘SEVEN QUESTIONS FOR DARIO’ (2026-11-30)",
+        "kind": "primary",
+        "accessed_at": "2026-12-04",
+        "checked_in": "collect-2026-12-04"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/tegmark/status/2127471851932643609",
+          "publisher": "Max Tegmark (X)",
+          "published_at": "2026-11-30",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-04-004",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-11-30-tegmark-seven-questions-dario",
+        "date_start": "2026-11-30",
+        "date_end": null,
+        "date_label": "2026.11.30",
+        "title": "테그마크, 아모데이 ‘Pace the Frontier Part 2’에 ‘일곱 가지 질문’… “옳은 방향이지만 턱없이 부족, 경쟁을 엉뚱한 곳으로 늦출 뿐”·“무엇이 RSI 추진을 멈추게 하나”·“RSI 금지 법 지지하나”",
+        "summary": "맥스 테그마크는 11월 30일 X에 아모데이의 새 글을 ‘옳은 방향의 한 걸음이지만 턱없이 부족하다’고 평가하며, 통제 계획·경쟁자 저지·RSI 중단 조건·차단 스위치·AI 법인격·RSI 금지법·규제 반대 이력에 관한 일곱 가지 질문을 던졌습니다.",
+        "camp": "safety",
+        "people_ids": [
+          "max-tegmark"
+        ],
+        "background": "아모데이는 같은 날 ‘Pace the Frontier, Part 2’에서 입법 5원칙과 다음 모델 사전훈련 6주 연기를 밝혔습니다. 테그마크는 11월 25일에도 아모데이에게 사람이 계속 통제할 구체적 계획을 공개하라고 요구했습니다.",
+        "confirmed": "테그마크의 X 글(11월 30일, 미 동부 기준)에 따르면 그는 아모데이의 글을 “옳은 방향의 소중한 한 걸음이지만 턱없이 부족하다(not nearly enough)”며 “더 나은 길로 바꾸는 대신 경쟁을 엉뚱한 곳으로 늦추자고 한다”고 했습니다. 질문은 ① 재귀적 자기개선(RSI)이 낳을 AI를 사람이 계속 통제할 상세 계획을 왜 공개하지 않나 ② 다른 회사·나라가 초지능을 만드는 것을 어떻게 막을 건가 ③ 구체적으로 무엇이 RSI 추진을 멈추게 하나(9월 12일 글 이후 13일 안에 주요 모델 세 개를 낸 점도 지적) ④ 강력한 AI의 신속한 차단 장치를 의무화하는 법을 지지하나 ⑤ AI 법인격 금지를 지지하나 ⑥ 안전·통제 가능성에 대한 폭넓은 과학적 합의와 대중 동의가 있을 때까지 RSI를 금지하는 법을 지지하나 ⑦ 시간이 충분할 때는 왜 규제에 반대했나입니다. 인용은 원문 의역입니다.",
+        "unknown": "아모데이·앤트로픽의 답변은 찾지 못했습니다. ‘앤트로픽 정렬 과학 책임자가 2036년까지 인류 멸종 위험을 10%로 본다’, ‘비공개적으로 너무 늦었다고 말한다’ 등 글 속 주장은 테그마크의 주장으로 독립 확인하지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-x-com-808e8c"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-04"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/tegmark/status/2127471851932643609",
+          "publisher": "Max Tegmark (X)",
+          "published_at": "2026-11-30",
+          "quote": "I view it as a valuable step in the right direction, but not nearly enough: IMHO, it advocates slowing down the race to the wrong place instead of switching to a better path.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "11/30 게시물로 이전 회차 누락분",
+        "글 속 제3자 관련 주장은 미확인"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. X 원문(API로 전문 확인). 11/30 아모데이 글에 대한 직접 반응으로 11/25 테그마크 요구와는 별개 게시물. 이전 회차 누락분. 인물 연결은 발언 주체인 테그마크만(아모데이는 질문 대상일 뿐, 샌더스 연설 관례). 진영 안전"
+    },
+    {
+      "id": "p-2026-12-04-005",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-sfexaminer-com-357930",
+        "url": "https://www.sfexaminer.com/news/technology/anthropic-openai-pauses-draw-skepticism-from-ai-experts/article_89fbead4-f83b-4721-92ea-87b993e15d3d.html",
+        "publisher": "San Francisco Examiner",
+        "title": "Why AI experts are skeptical of OpenAI, Anthropic pauses, limits (2026-12-03)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-04",
+        "checked_in": "collect-2026-12-04"
+      },
+      "evidence": [
+        {
+          "url": "https://www.sfexaminer.com/news/technology/anthropic-openai-pauses-draw-skepticism-from-ai-experts/article_89fbead4-f83b-4721-92ea-87b993e15d3d.html",
+          "publisher": "San Francisco Examiner",
+          "published_at": "2026-12-03",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-04-006",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-03-marcus-sfexaminer-pause-skepticism",
+        "date_start": "2026-12-03",
+        "date_end": null,
+        "date_label": "2026.12.03",
+        "title": "마커스 등 외부 전문가, 앤트로픽·OpenAI ‘속도 조절’에 회의론… “무엇이 홍보고 무엇이 진짜인지 알기 어렵다”, 바깥에서 지연을 확인할 방법 없어",
+        "summary": "샌프란시스코 이그재미너는 12월 3일 앤트로픽·OpenAI가 내세운 개발 지연·일시중지를 외부에서 검증할 수 없다는 전문가들의 회의론을 전하며, 게리 마커스가 “이 회사들에서 나오는 것 중 무엇이 홍보고 무엇이 진짜인지 알기 어렵다”고 했다고 보도했습니다.",
+        "camp": "safety",
+        "people_ids": [
+          "gary-marcus"
+        ],
+        "background": "아모데이는 11월 30일 다음 모델 사전훈련 6주 연기와 14일 대기 기간을, 올트먼·브록먼은 초지능 지능 한도를 제안했습니다. 마커스는 11월 24일 인터넷 접근 에이전트를 회수하라고 요구했습니다.",
+        "confirmed": "이그재미너 기사(12월 3일, 트로이 울버턴)에 따르면 마커스(NYU 명예교수)는 “이 회사들에서 나오는 것 중 무엇이 홍보고 무엇이 진짜인지 알기 어렵다”고 했습니다(직접 인용). 기사는 전문가들이 두 회사가 시행했다는 개발 지연을 바깥에서 감시할 방법이 없다고 지적했다고 전했고, 분산AI연구소의 알렉스 해나는 ‘큰 소금 한 줌을 곁들여 들어야 한다’, 스탠퍼드 HAI의 제임스 랜데이는 초지능 통제 상실론은 ‘아직 공상과학’이라며 투명성을 요구했다고 썼습니다. 생명의미래연구소 앤서니 아길레 CEO는 감속 조치가 ‘없는 것보다 낫지만’ 충분하지 않다며 앤트로픽의 14일 대기가 폭주를 막는지 외부에선 알 수 없다고 했습니다. 앤트로픽·OpenAI는 논평 요청에 답하지 않았습니다.",
+        "unknown": "마커스 발언은 짧은 인터뷰 인용 한 줄이며 발언 전체 맥락은 기사에 없습니다. 기사에 등장한 해나·랜데이·아길레는 사이트 인물이 아니라 연결하지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-sfexaminer-com-357930"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-04"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.sfexaminer.com/news/technology/anthropic-openai-pauses-draw-skepticism-from-ai-experts/article_89fbead4-f83b-4721-92ea-87b993e15d3d.html",
+          "publisher": "San Francisco Examiner",
+          "published_at": "2026-12-03",
+          "quote": "It’s hard to know what is PR and what is real coming from these companies",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "medium",
+      "risk": [
+        "언론 인터뷰 한 줄 인용",
+        "단일 출처(취재 매체가 직접 인터뷰)"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 기사 원문 직접 열람, 매체의 직접 인터뷰 인용이라 검증됨. 기업 자발 감속의 검증 가능성이라는 속도 논쟁 쟁점과 직접 관련. 인물 연결은 사이트 인물인 마커스만. 진영 안전(기존 마커스 관례)"
+    },
+    {
+      "id": "p-2026-12-04-007",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-323d1e",
+        "url": "https://x.com/demishassabis/status/2127511081652568507",
+        "publisher": "Demis Hassabis (X)",
+        "title": "허사비스 X 글: ‘Important statement from the PM…’ (2026-11-30)",
+        "kind": "primary",
+        "accessed_at": "2026-12-04",
+        "checked_in": "collect-2026-12-04"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/demishassabis/status/2127511081652568507",
+          "publisher": "Demis Hassabis (X)",
+          "published_at": "2026-11-30",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-04-008",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-e8e16c",
+        "url": "https://x.com/mustafasuleyman/status/2127548496731664427",
+        "publisher": "Mustafa Suleyman (X)",
+        "title": "술레이만 X 글: ‘Great statement from the PM…’ (2026-11-30)",
+        "kind": "primary",
+        "accessed_at": "2026-12-04",
+        "checked_in": "collect-2026-12-04"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/mustafasuleyman/status/2127548496731664427",
+          "publisher": "Mustafa Suleyman (X)",
+          "published_at": "2026-11-30",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-04-009",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-30-uk-burnham-line-in-the-sand",
+      "kind": "수정(미확인 사항 확인·인물 연결 추가)",
+      "before": {
+        "summary": "앤디 버넘 영국 총리는 11월 30일 의회 연락위원회에서 AI가 사람 없이 스스로를 만드는 ‘위험한 전환점’에 다가가고 있다며 ‘사람이 AI 시스템을 항상 통제한다’는 원칙 아래 국제 합의를 촉구했습니다. 허사비스는 이를 지지한다고 밝혔습니다.",
+        "people_ids": [
+          "andy-burnham",
+          "dario-amodei",
+          "demis-hassabis"
+        ],
+        "confirmed": "영국 정부 발표(11월 30일)에 따르면 버넘 총리는 연락위원회에서 AI가 ‘재귀적 자기개선(RSI)’으로 사람 통제 없이 스스로를 만드는 ‘위험한 전환점’에 다가가고 있다고 경고하고, ‘국가들이 선을 긋고 사람이 항상 AI 시스템을 통제한다는 원칙 아래 모여야 한다’고 했습니다. 영국이 내년 G20 의장국으로서 AI를 의제 맨 위에 올려 ‘맨체스터 협약’을 추진하고, 네 가지 안전장치(AI가 원하는 대로 작동하고 잘못되면 개입할 수 있을 것·위험과 사고를 정부와 대중에 알릴 것·독립 전문가가 점검할 것·공익에 쓰이고 악용을 막을 것)에 대한 국제 합의를 요구했습니다. AI안전연구소(AISI)가 국제 표준안을 내고, 총리가 의장인 AI 내각위원회도 신설한다고 했습니다. 총리는 토요일(11월 28일) 아모데이와 허사비스와 통화해 연구에서 보는 것과 진보 속도에 대한 우려를 물었고, 올트먼과는 ‘며칠 안에’ 통화할 예정이라고 정부는 밝혔습니다. 악시오스(12월 2일자)는 구글 딥마인드 공동창업자 허사비스가 버넘의 ‘사람이 항상 AI를 통제’ 원칙의 글로벌 협약 제안을 지지하며 ‘정부와 함께 균형을 잡을 수 있기를 기대한다’고 했다고 전했습니다.",
+        "unknown": "허사비스의 지지는 악시오스 보도로만 확인했고 본인 게시물 원문은 직접 열어 보지 못했습니다. 아모데이·허사비스와의 통화 내용은 정부 발표 요약뿐이며, 올트먼과의 통화 여부·내용은 확인하지 못했습니다. ‘맨체스터 협약’의 구체적 내용·구속력은 아직 없습니다."
+      },
+      "after": {
+        "summary": "앤디 버넘 영국 총리는 11월 30일 의회 연락위원회에서 AI가 사람 없이 스스로를 만드는 ‘위험한 전환점’에 다가가고 있다며 ‘사람이 AI 시스템을 항상 통제한다’는 원칙 아래 국제 합의를 촉구했습니다. 허사비스와 술레이만은 같은 날 X에 이를 지지하는 글을 올렸습니다.",
+        "people_ids": [
+          "andy-burnham",
+          "dario-amodei",
+          "demis-hassabis",
+          "mustafa-suleyman"
+        ],
+        "confirmed": "영국 정부 발표(11월 30일)에 따르면 버넘 총리는 연락위원회에서 AI가 ‘재귀적 자기개선(RSI)’으로 사람 통제 없이 스스로를 만드는 ‘위험한 전환점’에 다가가고 있다고 경고하고, ‘국가들이 선을 긋고 사람이 항상 AI 시스템을 통제한다는 원칙 아래 모여야 한다’고 했습니다. 영국이 내년 G20 의장국으로서 AI를 의제 맨 위에 올려 ‘맨체스터 협약’을 추진하고, 네 가지 안전장치(AI가 원하는 대로 작동하고 잘못되면 개입할 수 있을 것·위험과 사고를 정부와 대중에 알릴 것·독립 전문가가 점검할 것·공익에 쓰이고 악용을 막을 것)에 대한 국제 합의를 요구했습니다. AI안전연구소(AISI)가 국제 표준안을 내고, 총리가 의장인 AI 내각위원회도 신설한다고 했습니다. 총리는 토요일(11월 28일) 아모데이와 허사비스와 통화해 연구에서 보는 것과 진보 속도에 대한 우려를 물었고, 올트먼과는 ‘며칠 안에’ 통화할 예정이라고 정부는 밝혔습니다. 악시오스(12월 2일자)는 구글 딥마인드 공동창업자 허사비스가 버넘의 ‘사람이 항상 AI를 통제’ 원칙의 글로벌 협약 제안을 지지하며 ‘정부와 함께 균형을 잡을 수 있기를 기대한다’고 했다고 전했습니다. 허사비스는 11월 30일(미 동부 기준) X에 “총리의 중요한 성명”이라며 “AI 진보가 빨라질수록 사람의 감독과 역동적인 안전·보안 기준이 위험을 관리하는 데 결정적”이고 “정부와 함께 균형을 잡기를 기대한다”고 썼고, 술레이만도 같은 날 X에 “총리의 훌륭한 성명”이라며 ‘사람이 항상 AI를 통제해야 한다’는 총리 발언을 인용했습니다(두 글 모두 원문 직접 확인, 의역).",
+        "unknown": "아모데이·허사비스와의 통화 내용은 정부 발표 요약뿐이며, 올트먼과의 통화 여부·내용은 확인하지 못했습니다. ‘맨체스터 협약’의 구체적 내용·구속력은 아직 없습니다."
+      },
+      "source_ids": [
+        "src-x-com-323d1e",
+        "src-x-com-e8e16c"
+      ],
+      "evidence": [
+        {
+          "url": "https://x.com/demishassabis/status/2127511081652568507",
+          "publisher": "Demis Hassabis (X)",
+          "published_at": "2026-11-30",
+          "quote": "As AI progress accelerates, human oversight and dynamic safety & security standards are critical to manage potential risks while unlocking AI’s incredible potential.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://x.com/mustafasuleyman/status/2127548496731664427",
+          "publisher": "Mustafa Suleyman (X)",
+          "published_at": "2026-11-30",
+          "quote": "Great statement from the PM.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-04"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 기존 미확인 사항(허사비스 지지는 악시오스 보도로만 확인)을 X 원문으로 해소. 술레이만의 같은 날 지지 글도 원문 확인되어 인물 연결 추가(술레이만은 사이트 인물). 검증 상태는 그대로(검증됨)"
+    }
+  ]
+}

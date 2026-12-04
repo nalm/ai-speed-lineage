@@ -6444,5 +6444,75 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-03"
     }
+  },
+  {
+    "id": "src-schiff-senate-gov-62ad6d",
+    "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+    "publisher": "U.S. Senate (Adam Schiff)",
+    "title": "NEWS: Sen. Schiff Introduces Major AI Safety Package to Place Guardrails on Frontier Development (2026-12-03)",
+    "kind": "primary",
+    "accessed_at": "2026-12-04",
+    "checked_in": "collect-2026-12-04",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-04"
+    }
+  },
+  {
+    "id": "src-x-com-808e8c",
+    "url": "https://x.com/tegmark/status/2127471851932643609",
+    "publisher": "Max Tegmark (X)",
+    "title": "테그마크 X 글: ‘SEVEN QUESTIONS FOR DARIO’ (2026-11-30)",
+    "kind": "primary",
+    "accessed_at": "2026-12-04",
+    "checked_in": "collect-2026-12-04",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-04"
+    }
+  },
+  {
+    "id": "src-sfexaminer-com-357930",
+    "url": "https://www.sfexaminer.com/news/technology/anthropic-openai-pauses-draw-skepticism-from-ai-experts/article_89fbead4-f83b-4721-92ea-87b993e15d3d.html",
+    "publisher": "San Francisco Examiner",
+    "title": "Why AI experts are skeptical of OpenAI, Anthropic pauses, limits (2026-12-03)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-04",
+    "checked_in": "collect-2026-12-04",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-04"
+    }
+  },
+  {
+    "id": "src-x-com-323d1e",
+    "url": "https://x.com/demishassabis/status/2127511081652568507",
+    "publisher": "Demis Hassabis (X)",
+    "title": "허사비스 X 글: ‘Important statement from the PM…’ (2026-11-30)",
+    "kind": "primary",
+    "accessed_at": "2026-12-04",
+    "checked_in": "collect-2026-12-04",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-04"
+    }
+  },
+  {
+    "id": "src-x-com-e8e16c",
+    "url": "https://x.com/mustafasuleyman/status/2127548496731664427",
+    "publisher": "Mustafa Suleyman (X)",
+    "title": "술레이만 X 글: ‘Great statement from the PM…’ (2026-11-30)",
+    "kind": "primary",
+    "accessed_at": "2026-12-04",
+    "checked_in": "collect-2026-12-04",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-04"
+    }
   }
 ]
