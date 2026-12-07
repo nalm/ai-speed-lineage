@@ -1,0 +1,1295 @@
+{
+  "generated_at": "2026-12-07T14:30:00+09:00",
+  "collector": "daily-collect (2026-12-04~12-07 보도 대상)",
+  "notes": [
+    "편집 판단(grok-bot, nalm 위임): 새 사건 9건 승인(12/2~5 AI 암호 약점·NSA 암호 연구 일시중지 요청 보도·OpenAI·앤트로픽 공동성명, 12/3 게이츠 의회 공개서한, 12/3~5 투펙치 ‘일시중지는 더 나쁘게 만들 수도’, 12/4 카플란 ‘손실 기반 속도 한도’ 글, 12/4 앤트로픽 METR 무삭제본 제출 거절·번 재요청, 12/4 노벨평화상 수상자 ‘RSI 즉시 동결’ 선언, 12/5 MI6 국장 ‘RSI 임박’, 12/5 탈린 BBC ‘훈련 모라토리엄’, 12/6 올트먼 a16z ‘유감스러운 결론, 공동 한도 필요’ — 모두 원출처 직접 열람, 검증됨), 기존 사건 1건 수정(11/27 번 위원장 서한 사건: 회신 미확인 해소)",
+    "보류: 비 매코이 OpenAI 퇴사 글·색스 ‘규제 포획’ 글(사이트 인물 아님, X 원문 미열람). 제외: 파텔 90일 공개 제안(요약 기사만), 워런 12/3 청문회(12/4 제외분과 중복), Apollo 상주 평가 범위 논쟁(관련 약함·원문 미열람), NPR 캘리포니아 보도(2024년 SB 1047 내용과 같아 시점 불일치)",
+    "계속 확인: 앤트로픽의 워런 답신(시한 11/3) — 공개 답신 못 찾음. OpenAI의 하원 서한 답신(시한 11/11) — 못 찾음. 르쿤 메타 퇴사 시점 — 새 1차 자료 없음(MIT 테크놀로지 리뷰 2026-01-22 인터뷰는 ‘최근 메타를 떠났다’고만 씀), ‘2025년 말’ 유지. 앤트로픽 상주 평가자 정책(12/15)·개발 속도 정책 틀(1/15) — 12/7 로드맵에 여전히 ‘Target’, 공개 안 됨(12/4 카플란 글은 별개 연구 글). 영국 하원 METR 무삭제본(12/4 시한) — 앤트로픽이 12/4 거절, 번 위원장이 비공개 제출을 12/11까지 재요청(반영)",
+    "인물 소속·직함 변화: 새로 확인된 것 없음"
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-07-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-cisa-gov-55f107",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "publisher": "CISA (ONCD·NSA·CISA)",
+        "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (2026-12-02)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "publisher": "CISA (ONCD·NSA·CISA)",
+          "published_at": "2026-12-02",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-002",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-openai-com-71f52e",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "publisher": "OpenAI",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography (2026-12-05)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-bitcoinmagazine-com-e270e5",
+        "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+        "publisher": "Bitcoin Magazine",
+        "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report (2026-12-03)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+          "publisher": "Bitcoin Magazine",
+          "published_at": "2026-12-03",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-004",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-csmonitor-com-eb0640",
+        "url": "https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security",
+        "publisher": "The Christian Science Monitor",
+        "title": "AI’s breakthroughs are raising alarms about encryption. Here’s why. (2026-12-03)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security",
+          "publisher": "The Christian Science Monitor",
+          "published_at": "2026-12-03",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-005",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-02-ai-cryptography-weakness-nsa-pause",
+        "date_start": "2026-12-02",
+        "date_end": "2026-12-05",
+        "date_label": "2026.12.02—05",
+        "title": "미 정부 “프런티어 모델이 일부 암호의 보안에 영향 주는 발견”… NSA가 OpenAI·앤트로픽에 ‘암호 연구 일시중지’ 요청했다는 보도, 두 회사는 공동성명서 “정당한 연구를 늦춰도 적의 발견은 못 막는다”",
+        "summary": "미국 국가사이버국장실·NSA·CISA는 12월 2일 미국 AI 기업들이 현재 쓰이는 일부 암호의 보안에 영향을 주는 발견을 알려 왔다며 양자내성암호 전환을 서두르겠다고 밝혔습니다. OpenAI와 앤트로픽은 12월 5일 공동성명에서 미공개 모델 시험 중 인터넷 암호의 약점을 각각 찾았다고 확인했습니다.",
+        "camp": "middle",
+        "people_ids": [],
+        "background": "OpenAI는 11월 22일 파호츠키의 글에서 퍼플렉시티 0.8 아래에서 사이버보안·수학의 변혁적 능력이 나타났다고 밝혔고, 11월 20일에는 앤트로픽 수학자가 Claude와 함께 만든 리만 가설 증명이 형식 검증을 받았습니다. AI가 찾은 취약점으로 웹사이트가 잇따라 임시 폐쇄된 10월 사건 이후 ‘위험 역량 연구를 멈춰야 하나’가 속도 논쟁의 한 갈래가 됐습니다.",
+        "confirmed": "세 기관의 공동성명(12월 2일)에 따르면 미국의 최신 ‘SI(초지능) 프런티어 모델’이 수학의 난제를 풀 수 있음을 보였고 이는 암호 체계에 실제 함의가 있으며, 미국 SI 기업들이 ‘현재 쓰이는 일부 암호의 보안에 영향을 주는 발견’을 알려 왔습니다. 정부는 ‘즉각적이고 광범위한 위협은 아니다’라고 평가하면서도 산업계와 함께 디지털 기반시설을 신속히 업그레이드하겠다고 했습니다. 크리스천 사이언스 모니터와 비트코인 매거진(12월 3일)은 뉴욕타임스를 인용해 NSA가 최근 몇 주 사이 OpenAI와 앤트로픽에 암호 연구를 멈추고 이후 작업은 NSA와 긴밀히 조율하는 소규모 전담팀으로 제한해 달라고 요청했다고 전했습니다. OpenAI·앤트로픽 공동성명(12월 5일)은 두 회사 연구자들이 미공개 모델을 시험하다 인터넷을 보호하는 일부 암호의 수학적 약점을 각각 찾아 정부에 즉시 알렸고, NIST 양자내성 표준에는 영향이 없으며 대중에 대한 즉각적 위협은 아니라고 했습니다. 두 회사는 자사 시스템의 전환을 2027년 상반기로 앞당기고, 발견 내용 접근을 제한하고 방법과 정확한 발견 시점은 공개하지 않으며, 모델이 새 암호 공격 개발을 돕지 못하게 안전장치를 늘리겠다고 했습니다. 또 튜링상 수상자 샤피 골드와서의 글을 들어 “정당한 연구를 늦춰도 적이 비슷한 발견을 하는 것을 막지 못한다”고 썼습니다(의역).",
+        "unknown": "NSA의 일시중지 요청은 뉴욕타임스 보도를 전한 2차 보도로만 확인했고, 뉴욕타임스 원문과 NSA·두 회사의 공식 확인은 찾지 못했습니다. 어떤 암호 알고리즘이 영향을 받는지, 두 회사가 실제로 암호 연구를 멈추거나 제한했는지는 공개되지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-cisa-gov-55f107",
+          "src-openai-com-71f52e",
+          "src-bitcoinmagazine-com-e270e5",
+          "src-csmonitor-com-eb0640"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "publisher": "CISA",
+          "published_at": "2026-12-02",
+          "quote": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-05",
+          "quote": "slowing legitimate research will not prevent adversaries from making similar discoveries.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+          "publisher": "Bitcoin Magazine",
+          "published_at": "2026-12-03",
+          "quote": "The National Security Agency asked OpenAI and Anthropic in recent weeks to pause their cryptography research, The New York Times reported Thursday",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security",
+          "publisher": "The Christian Science Monitor",
+          "published_at": "2026-12-03",
+          "quote": "The NSA has asked OpenAI and Anthropic to pause cryptography research and limit future work to small teams coordinating with the agency, The New York Times reported Thursday.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "NSA 요청은 NYT 인용 2차 보도"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 정부 공동성명·두 회사 공동성명 원문 직접 확인. 위험 역량 연구를 ‘멈출지’를 두고 정부 요청과 회사 입장이 갈린 사건이라 속도 논쟁과 직접 관련. 성명 명의가 회사라 인물 연결 없음. 12/2~12/3 일은 이전 회차 누락분. 진영은 정부·기업 성명 관례대로 중간"
+    },
+    {
+      "id": "p-2026-12-07-006",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-gatesnotes-com-815d6f",
+        "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+        "publisher": "Gates Notes (Bill Gates)",
+        "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days (2026-12-03)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+          "publisher": "Gates Notes (Bill Gates)",
+          "published_at": "2026-12-03",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-007",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-03-gates-open-letter-congress",
+        "date_start": "2026-12-03",
+        "date_end": null,
+        "date_label": "2026.12.03",
+        "title": "게이츠, 새 의회에 공개서한 “늘 기술이 최대한 빨리 가길 바랐지만 AI는 다르다… 더 느리면 훨씬 쉬울 것”, 프런티어 모델 출시 전 안전평가 정부 공유 의무화·아모데이·올트먼 제안 “전적으로 지지”",
+        "summary": "빌 게이츠는 12월 3일(미국 시각) 게이츠 노트에 제120대 의회 의원·당선인에게 보내는 공개서한을 올려 AI를 최우선 과제로 삼으라며 첫 100일 일곱 가지 과제를 제안했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "bill-gates"
+        ],
+        "background": "게이츠는 11월 FT 행사에서 AI 생물무기 위험을 경고했습니다. 11월 30일 아모데이는 ‘Pace the Frontier, Part 2’를, 올트먼·브록먼은 ‘사람이 미래를 통제해야 한다’를 냈습니다.",
+        "confirmed": "게이츠 노트의 공개서한에 따르면 게이츠는 “기술 진보가 가능한 한 빨리 가기를 늘 바랐지만 AI에 대해서는 생각이 다르다”며 “기술이 더 느린 속도로 발전한다면 이익을 극대화하고 문제를 막기가 훨씬 쉬울 것”이지만 “위험은 이미 나타나고 있고 몇 년 안에 큰 해를 끼칠 수 있다”고 했습니다. 새 모델이 스스로 작업을 점검하고 개선하는 능력이 좋아지면서 곧 대부분의 일에서 사람보다 상당히 나아질 것이라고 봤습니다. 일곱 과제 가운데 하나로 프런티어 개발사가 가장 앞선 모델을 내기 전 생물·통제 상실·사이버 위험 안전평가를 정부와 공유하게 하고, 일정 역량 이상의 모델은 안전장치를 제거할 수 있는 형태로 내지 못하게 하며, 연방 규제기관에 검토·제한 권한을 주고 중대 사고 보고를 표준화하라고 했습니다. 아모데이의 ‘We Must Pace the Frontier, Part 2’와 올트먼·브록먼의 ‘People must remain in control of the future’에 “전적으로 동의하며 두 글의 제안을 모두 지지한다”고 썼습니다. 인용은 원문 의역입니다.",
+        "unknown": "서한 페이지에 정확한 게시 날짜가 표시되지 않아 날짜는 페이지 추적 코드(2026-12-03)와 보도(폭스뉴스 ‘목요일 밤’) 기준입니다. 의회의 반응은 확인하지 못했습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-gatesnotes-com-815d6f"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+          "publisher": "Gates Notes",
+          "published_at": "2026-12-03",
+          "quote": "As someone who believes deeply in the power of innovation to improve people’s lives, I have always wanted technological advances to go as fast as possible. With AI, my feelings are different.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "게시일 표기 없음(추적 코드·보도 기준)"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 게이츠 노트 원문 직접 확인. ‘더 느리면 쉬울 것’·출시 전 안전평가 의무화·아모데이·올트먼 제안 지지로 속도 논쟁과 직접 관련. 지지 대상인 아모데이·올트먼·브록먼은 연결하지 않음(테그마크 질문 사건과 같은 관례). 진영은 게이츠 기존 관례대로 중간"
+    },
+    {
+      "id": "p-2026-12-07-008",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-8b2f16",
+        "url": "https://x.com/zeynep/status/2128563992801235412",
+        "publisher": "Zeynep Tufekci (X)",
+        "title": "투펙치 X 글: ‘This “pause” would save the IPO, sink the world.’ (2026-12-03)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/zeynep/status/2128563992801235412",
+          "publisher": "Zeynep Tufekci (X)",
+          "published_at": "2026-12-03",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-009",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-7591ca",
+        "url": "https://x.com/zeynep/status/2128568533743174139",
+        "publisher": "Zeynep Tufekci (X)",
+        "title": "투펙치 X 글: ‘a “pause” or a vague “pacing the frontier” empowers attackers…’ (2026-12-03)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/zeynep/status/2128568533743174139",
+          "publisher": "Zeynep Tufekci (X)",
+          "published_at": "2026-12-03",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-010",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-x-com-e60e8f",
+        "url": "https://x.com/zeynep/status/2129202777473589714",
+        "publisher": "Zeynep Tufekci (X)",
+        "title": "투펙치 X 글: ‘My NYT piece on the latest encryption rumor freakout.’ (2026-12-05)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/zeynep/status/2129202777473589714",
+          "publisher": "Zeynep Tufekci (X)",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-011",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-03-tufekci-pause-encryption-worse",
+        "date_start": "2026-12-03",
+        "date_end": "2026-12-05",
+        "date_label": "2026.12.03—05",
+        "title": "투펙치, 암호 약점 논란에 “이 ‘일시중지’는 IPO를 살리고 세계를 가라앉힐 것”… “‘프런티어 속도 조절’이나 ‘일시중지’는 해법 아니고 더 나쁘게 만들 수도”, 뉴욕타임스 칼럼",
+        "summary": "제이넵 투펙치는 12월 3~5일 X에서 AI가 찾은 암호 약점을 이유로 한 첨단 AI ‘일시중지’ 요구가 공격자를 돕고 해법을 늦추며 큰 AI 기업의 이익만 키운다고 반박했고, 12월 5일 같은 취지의 뉴욕타임스 칼럼을 알렸습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "zeynep-tufekci"
+        ],
+        "background": "미 정부는 12월 2일 AI 기업들이 일부 암호의 보안에 영향을 주는 발견을 알려 왔다고 밝혔고, 이를 계기로 압둘 엘사예드 등이 X에서 첨단 연구 일시중지를 요구했습니다. 투펙치는 10월 PHP 취약점 사태 때도 AI 보안 문제를 짚었습니다.",
+        "confirmed": "투펙치의 X 글에 따르면 그는 12월 3일 엘사예드의 일시중지 요구 글을 인용해 “이 ‘일시중지’는 IPO를 살리고 세계를 가라앉힐 것”이라며 “암호는 핵분열 물질 접근을 막아 통제하는 핵무기와 다르다”, “일시중지를 원하는 이들은 선의일 수 있지만 안전을 희생해 중앙집중 기업의 사업 모델을 떠받친다”고 썼습니다. 같은 날 “우리 암호가 생각보다 약하다면 ‘일시중지’나 모호한 ‘프런티어 속도 조절’은 공격자에게 힘을 주고 해법을 늦추며 경쟁을 막아 큰 AI 기업의 이익을 돕는다”고 했습니다. 12월 5일에는 뉴욕타임스 칼럼(‘The Fake A.I. Freakout We Fall for Every Time’)을 알리며 “문제는 있다. 하지만 ‘프런티어 속도 조절’이나 ‘일시중지’는 많은 이가 바라는 해법이 아니고 오히려 더 나쁘게 만들 수 있다. 규제는 기술적 근거가 있고 똑똑해야 한다”고 썼고, OpenAI·앤트로픽 공동성명을 두고 “모호한 일시중지가 도움이 안 된다는 데 누가 또 ‘공동으로’ 동의하는지 보라”고 했습니다. 인용은 원문 의역입니다.",
+        "unknown": "뉴욕타임스 칼럼 본문은 접속이 막혀 직접 확인하지 못했고, 제목과 요지는 투펙치의 X 글 기준입니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-x-com-8b2f16",
+          "src-x-com-7591ca",
+          "src-x-com-e60e8f"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://x.com/zeynep/status/2128563992801235412",
+          "publisher": "Zeynep Tufekci (X)",
+          "published_at": "2026-12-03",
+          "quote": "This “pause” would save the IPO, sink the world.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://x.com/zeynep/status/2128568533743174139",
+          "publisher": "Zeynep Tufekci (X)",
+          "published_at": "2026-12-03",
+          "quote": "a “pause” or  a vague “pacing the frontier” empowers attackers, hinders solutions, and helps big AI company profits by hindering competition.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://x.com/zeynep/status/2129202777473589714",
+          "publisher": "Zeynep Tufekci (X)",
+          "published_at": "2026-12-05",
+          "quote": "But “pacing the frontier” or a “pause” is not the solution many hope for, and, yes, may even make things worse.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "NYT 칼럼 본문 미열람"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. X 원문 3건 직접 확인(X 공개 읽기). 사이트 인물이 일시중지·속도 조절 자체를 반박한 발언이라 속도 논쟁과 직접 관련. 진영은 감속 반대이나 가속론은 아니라 중간"
+    },
+    {
+      "id": "p-2026-12-07-012",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-anthropic-com-ed911e",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "publisher": "Anthropic",
+        "title": "Measuring model capabilities for pacing the frontier (Jared Kaplan, 2026-12-04)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "publisher": "Anthropic",
+          "published_at": "2026-12-04",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-013",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-04-anthropic-kaplan-loss-pacing",
+        "date_start": "2026-12-04",
+        "date_end": null,
+        "date_label": "2026.12.04",
+        "title": "앤트로픽 공동창업자 카플란, 사전훈련 손실 곡선 첫 공개하며 파호츠키 ‘공동 상한’ 제안에 응답… “사람 감독 없는 재귀적 자기개선은 피해야”, 손실만으론 한도 기준 부족·RL로 쏠릴 위험",
+        "summary": "앤트로픽 최고과학책임자 재러드 카플란은 12월 4일 회사 연구 글에서 OpenAI 파호츠키가 제안한 손실(퍼플렉시티) 기반 공동 상한에 화답해 앤트로픽의 사전훈련 손실 곡선을 공개하고, 손실만으로는 속도 조절 기준으로 부족하다며 여러 지표와 상주 평가자를 함께 쓰자고 했습니다.",
+        "camp": "middle",
+        "people_ids": [],
+        "background": "파호츠키는 11월 22일 퍼플렉시티 기준 ‘공동 개발 상한’을 제안했고, 올트먼·브록먼은 11월 30일 퍼플렉시티를 공동 기준의 바탕으로 들었습니다. 아모데이는 같은 날 새 프런티어 모델을 일정 기간 능력 연구에 쓰지 않는 ‘대기 기간’을 제안했습니다.",
+        "confirmed": "앤트로픽 글(12월 4일)에 따르면 카플란은 “정렬에 대한 불확실성을 고려하면 사람의 감독 없는 재귀적 자기개선은 피해야 한다”며, 손실은 훌륭한 연구 도구지만 한도 기준으로는 ① 대규모 강화학습(RL)이 가져온 능력 향상을 거의 반영하지 못하고 ② 조작하기 쉬우며 ③ 사전훈련만 제한하면 회사들이 더 위험할 수 있는 RL 확대로 옮겨 간다는 세 약점이 있다고 했습니다. 올해 앤트로픽이 낸 Claude 모델 대부분이 1e26 FLOPs 미만 컴퓨트로 훈련됐다고 밝혔습니다. 사후훈련 능력 지표, 감시 회피 시험, ‘AI가 AI 연구를 얼마나 빠르게 하고 사람이 얼마나 관여하는지’를 함께 봐야 하며, 직원급 접근을 가진 상주 평가자가 ‘가장 중요한 일 중 하나’이고, 아모데이의 대기 기간 제안은 지표와 함께 쓸 수 있는 유망한 방식이라고 했습니다. 인용은 원문 의역입니다.",
+        "unknown": "OpenAI·파호츠키의 답변은 찾지 못했습니다. 앤트로픽이 로드맵에 올린 ‘개발 속도 정책 틀(2027년 1월 15일 목표)’과의 관계는 글에 나오지 않습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-anthropic-com-ed911e"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "publisher": "Anthropic",
+          "published_at": "2026-12-04",
+          "quote": "Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 앤트로픽 원문 직접 확인. 업계 공동 속도 한도 기준을 두고 두 회사가 데이터를 공개하며 주고받은 사건이라 직접 관련. 카플란은 사이트 인물이 아니고, 응답 대상인 파호츠키와 언급된 아모데이는 연결하지 않음(테그마크 질문 사건 관례). 진영은 기업 제안 관례대로 중간"
+    },
+    {
+      "id": "p-2026-12-07-014",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-api-parliament-uk-0836dd",
+        "url": "https://api.parliament.uk/committees/publications/56190",
+        "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+        "title": "Letter from Anthropic relating to the letter of 27 November from the Committee on the METR report (2026-12-04)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://api.parliament.uk/committees/publications/56190",
+          "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+          "published_at": "2026-12-04",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-015",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-api-parliament-uk-adf4af",
+        "url": "https://api.parliament.uk/committees/publications/56191",
+        "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+        "title": "Letter to Anthropic relating to the confidential disclosure to the Committee of the full unredacted METR report (2026-12-04)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://api.parliament.uk/committees/publications/56191",
+          "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+          "published_at": "2026-12-04",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-016",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-04-anthropic-declines-metr-unredacted",
+        "date_start": "2026-12-04",
+        "date_end": null,
+        "date_label": "2026.12.04",
+        "title": "앤트로픽, 영국 하원 위원회에 METR 보고서 무삭제본 제출 거절 “경쟁사를 가속할 수 있는 민감 정보”… 번 위원장 같은 날 “비공개로라도 12월 11일까지 내라” 재요청",
+        "summary": "앤트로픽은 시한인 12월 4일 영국 하원 기업·혁신·과학·무역위원회에 METR ‘AI 연구개발 가속’ 보고서의 무삭제본과 삭제된 정보를 낼 수 없다고 회신했고, 리엄 번 위원장은 같은 날 비공개 제출을 12월 11일까지 다시 요청했습니다.",
+        "camp": "middle",
+        "people_ids": [],
+        "background": "번 위원장은 11월 27일 METR가 ‘가장 유익한 증거 대부분이 삭제됐다’고 밝힌 보고서의 무삭제본과 삭제 근거를 12월 4일까지 내라고 요청했습니다. 버넘 총리는 11월 30일 ‘사람이 항상 AI를 통제해야 한다’고 했습니다.",
+        "confirmed": "위원회가 공개한 앤트로픽 회신(핍 화이트 영국·아일랜드 대표, 12월 4일)에 따르면 앤트로픽은 METR가 앤트로픽이 잘 정의된 과제에서 모델을 2024년 3월~2025년 10월보다 ‘약 두 배 속도’로 개선하고 있을 가능성이 높고 그 대부분이 AI를 연구개발에 쓴 덕분이라고 본 결론에 ‘대체로 동의한다’고 했습니다. 삭제된 부분은 ‘다른 AI 개발사를 가속할 수 있는 매우 민감한 영업 정보’라 무삭제본도 삭제된 정보도 낼 수 없다며 “다른 이들이 METR의 작업을 검증하기 어렵게 된다는 점을 인정한다. 이는 절충이며 계속 따져 보겠다”고 했습니다. 번 위원장은 같은 날 답장에서 보고서가 프런티어 AI 진보 속도와 AI가 자기 개선에 기여하는 정도라는 중대한 공익 문제를 다룬다며, 공개를 막을 사유가 의회 위원회에 대한 비공개 제출까지 막지는 않는다고 하고 12월 11일(금)까지 비공개로 무삭제본을 내 달라고 요청했습니다. 앤트로픽의 논리가 ‘프런티어 기업들이 공공 안전보다 경쟁을 앞세운다는 우려를 키운다’고도 했습니다. 인용은 원문 의역입니다.",
+        "unknown": "두 서한은 요청이며 위원회가 제출을 강제할 권한을 쓴다는 내용은 없습니다. 12월 11일 시한에 대한 앤트로픽의 답은 아직 없습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-api-parliament-uk-0836dd",
+          "src-api-parliament-uk-adf4af"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://api.parliament.uk/committees/publications/56190",
+          "publisher": "UK Parliament (Anthropic letter)",
+          "published_at": "2026-12-04",
+          "quote": "Given the sensitivity of this information, we are not able to provide the Committee with the unredacted report or with the omitted information. We accept that this makes it hard for others to verify METR’s work.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://api.parliament.uk/committees/publications/56191",
+          "publisher": "UK Parliament (BIST Chair letter)",
+          "published_at": "2026-12-04",
+          "quote": "I would be grateful if you could provide the Committee with a copy of the unredacted report on a confidential basis by Friday 11 December.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "서한 PDF는 의회 위원회 공식 API로 열람"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 위원회 공개 서한 두 건 원문(PDF) 직접 확인. 11/27 사건의 후속이며 ‘계속 확인’ 항목 해소. 인물 연결 없음(11/27 사건 관례), 진영 중간"
+    },
+    {
+      "id": "p-2026-12-07-017",
+      "op": "update",
+      "target": "events",
+      "target_id": "2026-11-27-uk-bist-byrne-letter-metr-unredacted",
+      "kind": "수정(미확인 사항 확인)",
+      "before": {
+        "confirmed": "위원회 홈페이지에 공개된 서한에 따르면 번 위원장은 ‘METR가 앤트로픽이 공개 전 보고서의 상당 부분을, 가장 유익하다고 본 증거의 대부분을 포함해 삭제했다고 공개적으로 밝혔다’며, 위원회의 AI 안전 작업을 위해 무삭제 보고서 사본이나 공개본에서 빠진 자료를 제출하고 삭제 근거를 설명해 달라고 요청했습니다. 회신 시한은 12월 4일(금)입니다. 더 디코더도 11월 28일 같은 내용을 보도했습니다. 앤트로픽은 시한인 12월 4일 무삭제본과 삭제된 정보를 낼 수 없다고 회신했고, 번 위원장은 같은 날 비공개 제출을 12월 11일까지 다시 요청했습니다(12월 4일 사건).",
+        "unknown": ""
+      },
+      "after": {
+        "confirmed": "위원회 홈페이지에 공개된 서한에 따르면 번 위원장은 ‘METR가 앤트로픽이 공개 전 보고서의 상당 부분을, 가장 유익하다고 본 증거의 대부분을 포함해 삭제했다고 공개적으로 밝혔다’며, 위원회의 AI 안전 작업을 위해 무삭제 보고서 사본이나 공개본에서 빠진 자료를 제출하고 삭제 근거를 설명해 달라고 요청했습니다. 회신 시한은 12월 4일(금)입니다. 더 디코더도 11월 28일 같은 내용을 보도했습니다. 앤트로픽은 시한인 12월 4일 무삭제본과 삭제된 정보를 낼 수 없다고 회신했고, 번 위원장은 같은 날 비공개 제출을 12월 11일까지 다시 요청했습니다(12월 4일 사건). 앤트로픽은 시한인 12월 4일 무삭제본과 삭제된 정보를 낼 수 없다고 회신했고, 번 위원장은 같은 날 비공개 제출을 12월 11일까지 다시 요청했습니다(12월 4일 사건).",
+        "unknown": ""
+      },
+      "source_ids": [
+        "src-api-parliament-uk-0836dd",
+        "src-api-parliament-uk-adf4af"
+      ],
+      "evidence": [
+        {
+          "url": "https://api.parliament.uk/committees/publications/56190",
+          "publisher": "UK Parliament (Anthropic letter)",
+          "published_at": "2026-12-04",
+          "quote": "we are not able to provide the Committee with the unredacted report or with the omitted information.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. ‘11월 30일 기준 회신 여부 미확인’을 위원회 공개 회신으로 해소하고 후속 사건을 가리킴"
+    },
+    {
+      "id": "p-2026-12-07-018",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-rome-nobelpeacesummit-com-0ffd1b",
+        "url": "https://rome.nobelpeacesummit.com/en/final-declaration-2026/",
+        "publisher": "World Summit of Nobel Peace Laureates",
+        "title": "Final Declaration of the 20th World Summit of Nobel Laureates for Peace (2026-12-04 발표)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://rome.nobelpeacesummit.com/en/final-declaration-2026/",
+          "publisher": "World Summit of Nobel Peace Laureates",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-019",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-religionnews-com-6b2784",
+        "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
+        "publisher": "Religion News Service",
+        "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace (2026-12-04)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
+          "publisher": "Religion News Service",
+          "published_at": "2026-12-04",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-020",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-04-nobel-peace-laureates-rsi-freeze",
+        "date_start": "2026-12-04",
+        "date_end": null,
+        "date_label": "2026.12.04",
+        "title": "노벨평화상 수상자 정상회의 최종 선언 “재귀적 자기개선·프런티어 기술의 개발·시험·사용 즉시 동결”… 유엔 조약으로 ‘완전한 RSI’ 금지·AI 능력 상한 요구",
+        "summary": "로마·바티칸에서 12월 1~4일 열린 제20차 노벨평화상 수상자 세계정상회의는 폐막 선언에서 독립 제3자에게 안전이 입증되지 않는 한 재귀적 자기개선(RSI)과 프런티어 기술의 개발·시험·사용을 즉시 동결하라고 촉구했습니다.",
+        "camp": "safety",
+        "people_ids": [],
+        "background": "교황 레오 14세는 12월 2일 정상회의 참가자들을 접견하며 AI가 ‘평화의 도구’가 되도록 해 달라고 당부했습니다. 샌더스는 같은 날 상원에서 첨단 AI 일시중지를 촉구했습니다.",
+        "confirmed": "정상회의 누리집에 실린 최종 선언에 따르면 수상자들은 AI 기업들이 ‘군비 경쟁’ 사고에 갇혀 ‘안전이 아니라 속도가 최우선’이 됐고 스스로 규제할 능력이 없음을 보였다며, ‘안전이 독립 제3자에게 입증되지 않는 한 재귀적 자기개선과 다른 프런티어 기술의 개발·시험·사용을 즉시 동결’하라고 요구했습니다. 또 유엔 주도로 AI 레드라인 조약 협상을 열어 독립적 안전 입증, 최종 승인 전 인터넷 격리, AI 능력의 엄격한 상한, 완전한 재귀적 자기개선 금지와 이를 검증·집행할 국제기구를 두자고 했습니다. 사전예방 원칙, 군사·감시용 AI 중단, 자율살상무기·생물무기 개발 금지, CERN식 공공 AI 안전 연구도 촉구했습니다. 릴리전 뉴스 서비스(12월 4일)도 선언이 자기개선 AI의 즉시 중단을 요구했다고 전했습니다. 인용은 원문 의역입니다.",
+        "unknown": "선언에 서명한 수상자 명단과 수는 확인하지 못했습니다. 교황은 선언 서명자가 아니며, 선언 누리집 게시일은 12월 5일입니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-rome-nobelpeacesummit-com-0ffd1b",
+          "src-religionnews-com-6b2784"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://rome.nobelpeacesummit.com/en/final-declaration-2026/",
+          "publisher": "World Summit of Nobel Peace Laureates",
+          "published_at": "2026-12-05",
+          "quote": "We call for an immediate freeze on the development, testing and use of recursive self-improvement and other frontier technologies unless their safety can be demonstrated to an independent third party",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
+          "publisher": "Religion News Service",
+          "published_at": "2026-12-04",
+          "quote": "The Nobel laureates’ declaration calls for an immediate pause in developing, testing and using AI systems that can improve themselves and other cutting-edge technologies.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "서명자 명단 미확인"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 선언 원문 직접 확인. RSI 즉시 동결·능력 상한 요구로 속도 논쟁과 직접 관련. 교황 12/2 접견 연설은 12/4 회차에서 일반론으로 제외했으므로 교황은 연결하지 않음. 진영 안전"
+    },
+    {
+      "id": "p-2026-12-07-021",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-gov-uk-f61553",
+        "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+        "publisher": "GOV.UK (Secret Intelligence Service)",
+        "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "publisher": "GOV.UK (Secret Intelligence Service)",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-022",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-05-mi6-metreweli-imminent-rsi",
+        "date_start": "2026-12-05",
+        "date_end": null,
+        "date_label": "2026.12.05",
+        "title": "영국 MI6 국장 메트레웰리, 도하 포럼서 “재귀적 자기개선이 임박… AI 능력이 감독·통제 능력을 넘어 치솟지 않게 할 장치 있어야”, 개발사에 ‘출시 전 독립 평가’ 요구",
+        "summary": "영국 비밀정보부(MI6)의 블레이즈 메트레웰리 국장은 12월 5일 카타르 도하 포럼 연설에서 재귀적 자기개선이 임박했다며 AI 능력이 사람의 감독·통제 능력을 넘어서지 않도록 하는 장치가 필요하다고 했습니다.",
+        "camp": "middle",
+        "people_ids": [],
+        "background": "버넘 총리는 11월 30일 AI가 ‘위험한 전환점’에 다가가고 있다며 ‘사람이 항상 AI를 통제해야 한다’고 했고, 영국 하원 위원회는 앤트로픽에 METR 보고서 무삭제본을 요구해 왔습니다.",
+        "confirmed": "영국 정부가 공개한 연설문에 따르면 메트레웰리 국장은 “전례 없는 능력의 도약을 추적하고 있다. 재귀적 자기개선이 임박한 만큼 AI 능력이 우리의 감독·통제 능력을 넘어 치솟지 않도록 장치를 갖춰야 한다”며 “사람의 감독을 보장하겠다는 프런티어 연구소 리더들의 약속은 구체화돼야 한다”고 했습니다. MI6가 화학·생물·자율무기, 핵심 기반시설과 경제를 떠받치는 암호에 대한 공격 등 ‘잠재적으로 재앙적인’ 위험을 추적한다고 밝혔습니다. 실리콘밸리에서 상하이까지 개발사에 ① 항공기·신약처럼 출시 전 독립 평가자에게 시험을 열 것(오픈웨이트 모델 포함) ② 심각한 공격 능력이 있는 모델은 방어자를 우선할 것 ③ 시스템을 만들고 정렬하고 쓰는 결정 지점에 사람을 둘 것을 요구했고, 중국과도 ‘알고리즘이 아니라 사람이 통제해야 한다’는 이해를 공유할 수 있다고 했습니다. 인용은 원문 의역입니다.",
+        "unknown": "‘임박’의 근거나 시점은 연설에 구체적으로 나오지 않습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-gov-uk-f61553"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "publisher": "GOV.UK",
+          "published_at": "2026-12-05",
+          "quote": "With imminent recursive self-improvement we must have the mechanisms in place to ensure AI capabilities don’t surge beyond our ability to oversee or control them.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 정부 공개 연설문 직접 확인. RSI 임박·능력이 감독을 앞지르지 않게 하라는 정보기관장 발언으로 속도 논쟁과 직접 관련. 사이트 인물 아님, 진영은 정부 관례대로 중간"
+    },
+    {
+      "id": "p-2026-12-07-023",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-bbc-com-11d0aa",
+        "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+        "publisher": "BBC News",
+        "title": "Keep AI under human control or risk extinction, Anthropic investor warns (2026-12-05)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+          "publisher": "BBC News",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-024",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-05-tallinn-bbc-training-moratorium",
+        "date_start": "2026-12-05",
+        "date_end": null,
+        "date_label": "2026.12.05",
+        "title": "앤트로픽 투자자 얀 탈린, BBC 인터뷰서 “조치 없으면 몇 년 안에 멸종 예상… AI 능력이 더 많은 AI 능력을 만드는 과정은 멈춰야”, AI 훈련 모라토리엄 촉구",
+        "summary": "스카이프 공동창업자이자 앤트로픽 초기 투자자인 얀 탈린은 BBC 「선데이 위드 로라 쿤스버그」 인터뷰에서 AI가 사람의 통제를 벗어나지 않게 할 조치가 없으면 ‘몇 년 안에 멸종’을 예상한다며 AI 모델의 추가 훈련 모라토리엄을 촉구했습니다.",
+        "camp": "safety",
+        "people_ids": [],
+        "background": "앤트로픽은 11월 30일 차기 모델 사전훈련을 최소 6주 늦춘다고 밝혔습니다. BBC는 탈린이 케임브리지대 실존위험연구센터 공동 창립자이자 구글 딥마인드 초기 투자자라고 소개했습니다.",
+        "confirmed": "BBC 기사(12월 5일)에 따르면 탈린은 “AI 능력이 지금 기하급수적으로 가속하는 것은 바로 AI 능력이 더 많은 AI 능력을 더 빨리 만드는 데 되먹임되기 때문이고, 그 과정은 멈춰야 한다”며 AI 훈련 모라토리엄을 요구했고, 현재 모델은 계속 쓰면서 다음 단계를 더 신중하게 밟을 준비를 하자고 했습니다. “지구상 어떤 정부도 무언가 하지 않으면 앞으로 몇 년 안에 무슨 일이 일어날지 아직 깨닫지 못했다”고 했고, 트럼프 행정부가 앤트로픽의 가장 앞선 모델 하나의 공개 출시를 막은 것은 올바른 방향의 조치라고 했습니다. 인용은 기사 속 발언의 의역입니다.",
+        "unknown": "방송분 전체와 녹화 날짜는 확인하지 못했고, 날짜는 BBC 기사 게시일(12월 5일) 기준입니다(방송은 일요일 프로그램).",
+        "verification": "verified",
+        "source_ids": [
+          "src-bbc-com-11d0aa"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+          "publisher": "BBC News",
+          "published_at": "2026-12-05",
+          "quote": "AI capabilities were now \"accelerating exponentially, exactly because the AI capabilities themselves are feeding back into creating more AI capabilities and faster, so that process needs to stop\"",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "2차(인터뷰 매체 기사) 1건"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. BBC 기사 직접 확인(인터뷰한 매체의 기사). 훈련 모라토리엄 요구로 속도 논쟁과 직접 관련. 탈린은 사이트 인물이 아니라 연결 없음. 진영 안전"
+    },
+    {
+      "id": "p-2026-12-07-025",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-youtube-com-0e3737",
+        "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+        "publisher": "a16z (YouTube)",
+        "title": "Sam Altman on Why The Future is Getting Harder to Predict (2026-12-06)",
+        "kind": "primary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+          "publisher": "a16z (YouTube)",
+          "published_at": "2026-12-06",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-026",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-news-sulat-com-77f08d",
+        "url": "https://news.sulat.com/2026/12/07/altman-a16z-interview/",
+        "publisher": "Sulat AI & Tech News",
+        "title": "What Sam Altman told a16z about pacing AI (2026-12-07)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-07",
+        "checked_in": "collect-2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://news.sulat.com/2026/12/07/altman-a16z-interview/",
+          "publisher": "Sulat AI & Tech News",
+          "published_at": "2026-12-07",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인된 항목을 뒷받침하는 출처로 함께 승인"
+    },
+    {
+      "id": "p-2026-12-07-027",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-06-altman-a16z-regretful-cap",
+        "date_start": "2026-12-06",
+        "date_end": null,
+        "date_label": "2026.12.06",
+        "title": "올트먼, a16z 팟캐스트서 “나는 타고난 기술 가속주의자… 상한을 두자는 건 유감스러운 결론”·“완전한 RSI 버튼을 눌러도 괜찮을 거란 확신은 그리 높지 않아”, “얼마나 빨리·멀리 갈지 공동 한도 필요”",
+        "summary": "샘 올트먼은 12월 6일 공개된 a16z 팟캐스트에서 사람 대비 AI 지능에 한도를 두자는 OpenAI 제안을 설명하며, 가속주의자로서 내키지 않지만 완전한 재귀적 자기개선(RSI)이 얼마나 빨리·멀리 갈지에 공동 한도가 필요하다고 했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "sam-altman"
+        ],
+        "background": "올트먼·브록먼은 11월 30일 ‘사람 대비 초지능 지능의 진화하는 한도’를 제안했고, 파호츠키는 11월 22일 퍼플렉시티 기준 공동 상한을 내놨습니다. 팟캐스터 드와케시 파텔은 모델을 후속 모델 개발에 쓰기 전 최소 90일 공개 배포하자고 제안했습니다.",
+        "confirmed": "a16z 공식 유튜브 영상(12월 6일 공개)의 자막에 따르면 올트먼은 “나는 타고난 기술 가속주의자라 쉬운 입장이 아니다… 최대한 빨리 가길 원하지 않는다거나 상한을 두자는 것은 내게 유감스러운 결론”이지만 “사람들이 계속 번영하고 미래를 통제하는 것을 훨씬 더 중시한다”며 “완전한 RSI 버튼을 눌러도 사람에게 아무 일 없을 거라는 확신은 그리 높지 않다. 그래서 얼마나 빨리, 얼마나 멀리 갈 수 있는지에 공동 한도가 필요할 것”이라고 했습니다. 사람 대비 모델 지능 한도는 ‘우리가 다 이해할 수 없는 것은 통제하기도 어렵기’ 때문이며 ‘영원한 한도일 필요는 없다’고 했고, 파텔의 90일 공개 제안에는 “방법은 잘 모르겠지만 목표에는 동의한다”, OpenAI가 더 구체적인 제안을 만들고 있으며 합의에 대해 ‘꽤 낙관적’이라고 했습니다. 암호 문제에는 “임박한 즉각적 위기는 모른다”면서도 정부가 계획과 규칙을 정하는 것이 옳다고 했습니다. 인용은 자막 의역입니다.",
+        "unknown": "발언은 유튜브 자동 생성 자막으로 확인했으며 공식 녹취록과 대조하지 않았습니다. OpenAI의 ‘더 구체적인 제안’은 아직 공개되지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-youtube-com-0e3737",
+          "src-news-sulat-com-77f08d"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-07"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+          "publisher": "a16z (YouTube)",
+          "published_at": "2026-12-06",
+          "quote": "I am a natural born tech accelerationist. So this is not an easy position for me to take, saying like you know, we don't want it to go as fast as possible or we want some cap and we don't want to go beyond it. Like that is a that is a regretful conclusion for me.",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://news.sulat.com/2026/12/07/altman-a16z-interview/",
+          "publisher": "Sulat AI & Tech News",
+          "published_at": "2026-12-07",
+          "quote": "He said he's unsure about Dwarkesh Patel's 90-day public-use idea but agrees with its goal, and that OpenAI is working on a more specific proposal.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "자동 자막 기준"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. a16z 공식 영상 자막 직접 확인(노바라 미디어 사건과 같은 방식). 가속주의자 자처하며 RSI 공동 한도 필요를 밝혀 속도 논쟁과 직접 관련. 진영은 올트먼 기존 사건 관례대로 중간"
+    },
+    {
+      "id": "p-2026-12-07-028",
+      "op": "add",
+      "target": "events",
+      "kind": "추가(후보)",
+      "after": {
+        "summary": "OpenAI 연구원 비 매코이 12/4 X 퇴사 글 “지금 궤도는 사람이 (자애로운) 기계에 지배받는 끝으로 간다”·자발적 감속은 부족(2차 보도)"
+      },
+      "evidence": [
+        {
+          "url": "https://fullyaligned.ai/weeks/2026-w49/",
+          "publisher": "Fully Aligned",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "low",
+      "risk": [],
+      "review": {
+        "state": "pending",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 보류. 사이트 인물이 아니고 X 원문(2128999039001915859)을 직접 열어 확인하지 못함. 다음 회차에 원문 확인 뒤 재검토"
+    },
+    {
+      "id": "p-2026-12-07-029",
+      "op": "add",
+      "target": "events",
+      "kind": "추가(후보)",
+      "after": {
+        "summary": "데이비드 색스 11/30 X “규제 포획이 이보다 명백할 수 없다”(아모데이 법안 초안 비판, 2차 보도)"
+      },
+      "evidence": [
+        {
+          "url": "https://fullyaligned.ai/weeks/2026-w49/",
+          "publisher": "Fully Aligned",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        },
+        {
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+          "publisher": "Axios",
+          "published_at": "2026-12-02",
+          "quote": "Sacks wrote. \"It does not work at all for the long tail of small custom models proliferating in the enterprise.\"",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "low",
+      "risk": [],
+      "review": {
+        "state": "pending",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 보류. 사이트 인물이 아니고 X 원문을 직접 열지 못함. 가속 측 반론으로 의미는 있어 원문 확인 뒤 재검토"
+    },
+    {
+      "id": "p-2026-12-07-030",
+      "op": "add",
+      "target": "events",
+      "kind": "추가(후보)",
+      "after": {
+        "summary": "드와케시 파텔 12/2 ‘후속 모델 개발 전 최소 90일 공개 배포’ 제안(팟캐스트 요약 보도)"
+      },
+      "evidence": [
+        {
+          "url": "https://thefrontier.fm/article/2026/12/05/dwarkesh-patel-wants-public-testing-before",
+          "publisher": "The Frontier",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "low",
+      "risk": [],
+      "review": {
+        "state": "rejected",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 제외. 사이트 인물이 아니고 원문 대신 팟캐스트 요약 기사만 확인. 12/6 올트먼 사건 배경에 반영"
+    },
+    {
+      "id": "p-2026-12-07-031",
+      "op": "add",
+      "target": "events",
+      "kind": "추가(후보)",
+      "after": {
+        "summary": "워런 12/3 상원 은행위 청문회 모두발언 “AI의 무제한 개발을 억제해야”(2차 보도)"
+      },
+      "evidence": [
+        {
+          "url": "https://fullyaligned.ai/weeks/2026-w49/",
+          "publisher": "Fully Aligned",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "low",
+      "risk": [],
+      "review": {
+        "state": "rejected",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 제외. 12/4 회차에서 같은 청문회(수출통제·칩 밀반출)를 관련 약함으로 제외했고 새 사실 없음"
+    },
+    {
+      "id": "p-2026-12-07-032",
+      "op": "add",
+      "target": "events",
+      "kind": "추가(후보)",
+      "after": {
+        "summary": "Apollo Research 마인케 “OpenAI가 상주 평가 범위를 모델 하나 훈련의 일부로 해석”(TechCrunch 등 2차 보도)"
+      },
+      "evidence": [
+        {
+          "url": "https://fullyaligned.ai/weeks/2026-w49/",
+          "publisher": "Fully Aligned",
+          "published_at": "2026-12-05",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "low",
+      "risk": [],
+      "review": {
+        "state": "rejected",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 제외. 사이트 인물 아니고 원문 미열람, 개별 평가 계약 범위 논쟁으로 관련 약함"
+    },
+    {
+      "id": "p-2026-12-07-033",
+      "op": "add",
+      "target": "events",
+      "kind": "추가(후보)",
+      "after": {
+        "summary": "NPR 12/6자 ‘캘리포니아, 강력한 AI 모델 기준 첫 의무화 가능’(뉴섬 서명 여부 미정)"
+      },
+      "evidence": [
+        {
+          "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+          "publisher": "NPR",
+          "published_at": "2026-12-06",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "low",
+      "risk": [],
+      "review": {
+        "state": "rejected",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-07"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 제외. 내용(1억 달러 훈련비 기준·9월 30일 서명 시한·응 교수 발언)이 2024년 SB 1047 보도와 같아 게시일과 사건 시점이 맞지 않음. 사실 확인 불가"
+    }
+  ]
+}

@@ -1,5 +1,89 @@
 [
   {
+    "id": "2026-12-07-update",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    },
+    "approved_at": "2026-12-07",
+    "period": "2026년 12월 2일~7일 보도 반영 (2026-12-07 승인)",
+    "headline": "이번 재검증에서 달라진 점",
+    "note": "2026년 12월 7일까지의 보도를 반영해 새 사건 9건(모두 검증됨)을 더하고 기존 사건 1건의 미확인 사항을 확인했으며, 출처 17건을 더했습니다. 인물 수(63명)와 진영·직함은 바꾸지 않았습니다.",
+    "items": [
+      {
+        "title": "새 사건 9건",
+        "text": "① 미 정부가 12월 2일 AI 기업들이 일부 암호의 보안에 영향을 주는 발견을 알려 왔다고 밝히고, NSA가 OpenAI·앤트로픽에 암호 연구 일시중지를 요청했다는 보도가 나온 뒤 두 회사가 12월 5일 공동성명에서 ‘정당한 연구를 늦춰도 적의 발견은 못 막는다’고 한 일(중간·12월 2~3일분은 이전 회차에서 빠진 사건). ② 게이츠가 12월 3일 새 의회에 ‘AI는 더 느리면 훨씬 쉬울 것’이라며 출시 전 안전평가 공유 의무화와 아모데이·올트먼 제안 지지를 담은 공개서한을 낸 일(중간). ③ 투펙치가 12월 3~5일 ‘일시중지·속도 조절은 해법이 아니고 더 나쁘게 만들 수 있다’고 반박한 일(중간). ④ 앤트로픽 카플란이 12월 4일 사전훈련 손실 곡선을 공개하며 ‘사람 감독 없는 재귀적 자기개선은 피해야 하지만 손실만으로는 한도 기준이 부족하다’고 한 일(중간). ⑤ 앤트로픽이 12월 4일 영국 하원 위원회에 METR 보고서 무삭제본 제출을 거절하고, 번 위원장이 비공개 제출을 12월 11일까지 다시 요청한 일(중간). ⑥ 노벨평화상 수상자 정상회의가 12월 4일 재귀적 자기개선·프런티어 기술의 즉시 동결을 요구한 일(안전). ⑦ MI6 국장이 12월 5일 ‘재귀적 자기개선이 임박했다’며 출시 전 독립 평가를 요구한 일(중간). ⑧ 앤트로픽 투자자 얀 탈린이 12월 5일 BBC에서 AI 훈련 모라토리엄을 촉구한 일(안전). ⑨ 올트먼이 12월 6일 a16z에서 ‘가속주의자로서 유감스러운 결론이지만 공동 한도가 필요하다’고 한 일(중간). 정부·기업 성명, 게이츠 노트, X 원문, 위원회 공개 서한, 선언문, 정부 연설문, BBC 기사, a16z 공식 영상을 직접 열어 확인했습니다.",
+        "refs": [
+          "2026-12-02-ai-cryptography-weakness-nsa-pause",
+          "2026-12-03-gates-open-letter-congress",
+          "2026-12-03-tufekci-pause-encryption-worse",
+          "2026-12-04-anthropic-kaplan-loss-pacing",
+          "2026-12-04-anthropic-declines-metr-unredacted",
+          "2026-12-04-nobel-peace-laureates-rsi-freeze",
+          "2026-12-05-mi6-metreweli-imminent-rsi",
+          "2026-12-05-tallinn-bbc-training-moratorium",
+          "2026-12-06-altman-a16z-regretful-cap"
+        ],
+        "source_ids": [
+          "src-cisa-gov-55f107",
+          "src-openai-com-71f52e",
+          "src-bitcoinmagazine-com-e270e5",
+          "src-csmonitor-com-eb0640",
+          "src-gatesnotes-com-815d6f",
+          "src-x-com-8b2f16",
+          "src-x-com-7591ca",
+          "src-x-com-e60e8f",
+          "src-anthropic-com-ed911e",
+          "src-api-parliament-uk-0836dd",
+          "src-api-parliament-uk-adf4af",
+          "src-rome-nobelpeacesummit-com-0ffd1b",
+          "src-religionnews-com-6b2784",
+          "src-gov-uk-f61553",
+          "src-bbc-com-11d0aa",
+          "src-youtube-com-0e3737",
+          "src-news-sulat-com-77f08d"
+        ]
+      },
+      {
+        "title": "기존 사건 확인",
+        "text": "11월 27일 번 위원장 서한 사건의 ‘앤트로픽 회신 여부 미확인’을 위원회가 공개한 12월 4일 회신으로 확인해 지우고, 후속 사건을 가리키게 했습니다.",
+        "refs": [
+          "2026-11-27-uk-bist-byrne-letter-metr-unredacted"
+        ],
+        "source_ids": [
+          "src-api-parliament-uk-0836dd",
+          "src-api-parliament-uk-adf4af"
+        ]
+      },
+      {
+        "title": "편집 판단",
+        "text": "게이츠가 지지한 아모데이·올트먼·브록먼, 카플란이 응답한 파호츠키는 사건 당사자가 아니라 연결하지 않았습니다(테그마크 질문 사건과 같은 방식). 정부 성명·MI6·탈린·노벨평화상 수상자 선언·카플란 사건은 사이트 인물이 아니어서 인물을 연결하지 않았습니다. OpenAI 연구원 비 매코이의 퇴사 글과 데이비드 색스의 ‘규제 포획’ 글은 원문을 직접 열지 못해 보류했고, 드와케시 파텔의 90일 공개 제안(요약 기사만 확인), 워런의 12월 3일 청문회 발언(지난 회차 제외분과 중복), NPR의 캘리포니아 법안 보도(2024년 보도와 내용이 같아 시점 불일치)는 넣지 않았습니다. 앤트로픽의 워런 의원 답신, OpenAI의 하원 서한 답신은 공개된 것을 찾지 못했고, 앤트로픽 상주 평가자 정책(12/15)·개발 속도 정책 틀(1/15)은 여전히 ‘목표’로만 표시돼 있으며, 르쿤의 Meta 퇴사 시점은 새 1차 자료가 없어 ‘2025년 말’을 유지했습니다.",
+        "refs": [],
+        "source_ids": []
+      }
+    ],
+    "source_ids": [
+      "src-cisa-gov-55f107",
+      "src-openai-com-71f52e",
+      "src-bitcoinmagazine-com-e270e5",
+      "src-csmonitor-com-eb0640",
+      "src-gatesnotes-com-815d6f",
+      "src-x-com-8b2f16",
+      "src-x-com-7591ca",
+      "src-x-com-e60e8f",
+      "src-anthropic-com-ed911e",
+      "src-api-parliament-uk-0836dd",
+      "src-api-parliament-uk-adf4af",
+      "src-rome-nobelpeacesummit-com-0ffd1b",
+      "src-religionnews-com-6b2784",
+      "src-gov-uk-f61553",
+      "src-bbc-com-11d0aa",
+      "src-youtube-com-0e3737",
+      "src-news-sulat-com-77f08d"
+    ]
+  },
+  {
     "id": "2026-12-04-update",
     "review": {
       "state": "approved",

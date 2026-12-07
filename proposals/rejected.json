@@ -862,5 +862,117 @@
     },
     "note": "편집 판단(grok-bot, nalm 위임): 제외. 같은 발언을 원래 날짜(9/16)의 NBC·BI 보도로 새 사건에 넣었으므로 중복",
     "from": "2026-11-27.json"
+  },
+  {
+    "id": "p-2026-12-07-030",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "드와케시 파텔 12/2 ‘후속 모델 개발 전 최소 90일 공개 배포’ 제안(팟캐스트 요약 보도)"
+    },
+    "evidence": [
+      {
+        "url": "https://thefrontier.fm/article/2026/12/05/dwarkesh-patel-wants-public-testing-before",
+        "publisher": "The Frontier",
+        "published_at": "2026-12-05",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 제외. 사이트 인물이 아니고 원문 대신 팟캐스트 요약 기사만 확인. 12/6 올트먼 사건 배경에 반영",
+    "from": "2026-12-07.json"
+  },
+  {
+    "id": "p-2026-12-07-031",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "워런 12/3 상원 은행위 청문회 모두발언 “AI의 무제한 개발을 억제해야”(2차 보도)"
+    },
+    "evidence": [
+      {
+        "url": "https://fullyaligned.ai/weeks/2026-w49/",
+        "publisher": "Fully Aligned",
+        "published_at": "2026-12-05",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 제외. 12/4 회차에서 같은 청문회(수출통제·칩 밀반출)를 관련 약함으로 제외했고 새 사실 없음",
+    "from": "2026-12-07.json"
+  },
+  {
+    "id": "p-2026-12-07-032",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "Apollo Research 마인케 “OpenAI가 상주 평가 범위를 모델 하나 훈련의 일부로 해석”(TechCrunch 등 2차 보도)"
+    },
+    "evidence": [
+      {
+        "url": "https://fullyaligned.ai/weeks/2026-w49/",
+        "publisher": "Fully Aligned",
+        "published_at": "2026-12-05",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 제외. 사이트 인물 아니고 원문 미열람, 개별 평가 계약 범위 논쟁으로 관련 약함",
+    "from": "2026-12-07.json"
+  },
+  {
+    "id": "p-2026-12-07-033",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "NPR 12/6자 ‘캘리포니아, 강력한 AI 모델 기준 첫 의무화 가능’(뉴섬 서명 여부 미정)"
+    },
+    "evidence": [
+      {
+        "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+        "publisher": "NPR",
+        "published_at": "2026-12-06",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 제외. 내용(1억 달러 훈련비 기준·9월 30일 서명 시한·응 교수 발언)이 2024년 SB 1047 보도와 같아 게시일과 사건 시점이 맞지 않음. 사실 확인 불가",
+    "from": "2026-12-07.json"
   }
 ]

@@ -6514,5 +6514,243 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-04"
     }
+  },
+  {
+    "id": "src-cisa-gov-55f107",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "publisher": "CISA (ONCD·NSA·CISA)",
+    "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (2026-12-02)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-openai-com-71f52e",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "publisher": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography (2026-12-05)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-bitcoinmagazine-com-e270e5",
+    "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+    "publisher": "Bitcoin Magazine",
+    "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report (2026-12-03)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-csmonitor-com-eb0640",
+    "url": "https://www.csmonitor.com/Business/2026/1203/encryption-ai-nsa-math-security",
+    "publisher": "The Christian Science Monitor",
+    "title": "AI’s breakthroughs are raising alarms about encryption. Here’s why. (2026-12-03)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-gatesnotes-com-815d6f",
+    "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+    "publisher": "Gates Notes (Bill Gates)",
+    "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days (2026-12-03)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-x-com-8b2f16",
+    "url": "https://x.com/zeynep/status/2128563992801235412",
+    "publisher": "Zeynep Tufekci (X)",
+    "title": "투펙치 X 글: ‘This “pause” would save the IPO, sink the world.’ (2026-12-03)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-x-com-7591ca",
+    "url": "https://x.com/zeynep/status/2128568533743174139",
+    "publisher": "Zeynep Tufekci (X)",
+    "title": "투펙치 X 글: ‘a “pause” or a vague “pacing the frontier” empowers attackers…’ (2026-12-03)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-x-com-e60e8f",
+    "url": "https://x.com/zeynep/status/2129202777473589714",
+    "publisher": "Zeynep Tufekci (X)",
+    "title": "투펙치 X 글: ‘My NYT piece on the latest encryption rumor freakout.’ (2026-12-05)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-anthropic-com-ed911e",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "publisher": "Anthropic",
+    "title": "Measuring model capabilities for pacing the frontier (Jared Kaplan, 2026-12-04)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-api-parliament-uk-0836dd",
+    "url": "https://api.parliament.uk/committees/publications/56190",
+    "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+    "title": "Letter from Anthropic relating to the letter of 27 November from the Committee on the METR report (2026-12-04)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-api-parliament-uk-adf4af",
+    "url": "https://api.parliament.uk/committees/publications/56191",
+    "publisher": "UK House of Commons Business, Innovation, Science and Trade Committee",
+    "title": "Letter to Anthropic relating to the confidential disclosure to the Committee of the full unredacted METR report (2026-12-04)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-rome-nobelpeacesummit-com-0ffd1b",
+    "url": "https://rome.nobelpeacesummit.com/en/final-declaration-2026/",
+    "publisher": "World Summit of Nobel Peace Laureates",
+    "title": "Final Declaration of the 20th World Summit of Nobel Laureates for Peace (2026-12-04 발표)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-religionnews-com-6b2784",
+    "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
+    "publisher": "Religion News Service",
+    "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace (2026-12-04)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-gov-uk-f61553",
+    "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+    "publisher": "GOV.UK (Secret Intelligence Service)",
+    "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-bbc-com-11d0aa",
+    "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+    "publisher": "BBC News",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns (2026-12-05)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-youtube-com-0e3737",
+    "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+    "publisher": "a16z (YouTube)",
+    "title": "Sam Altman on Why The Future is Getting Harder to Predict (2026-12-06)",
+    "kind": "primary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
+  },
+  {
+    "id": "src-news-sulat-com-77f08d",
+    "url": "https://news.sulat.com/2026/12/07/altman-a16z-interview/",
+    "publisher": "Sulat AI & Tech News",
+    "title": "What Sam Altman told a16z about pacing AI (2026-12-07)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-07",
+    "checked_in": "collect-2026-12-07",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-07"
+    }
   }
 ]
