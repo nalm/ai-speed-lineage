@@ -6752,5 +6752,159 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-07"
     }
+  },
+  {
+    "id": "src-news-mit-edu-e5c74e",
+    "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+    "publisher": "MIT News",
+    "title": "What does it mean to be a scientist in a world with AI? — 허사비스·콘블루스 대담(12/3 행사, 2026-12-07 게재)",
+    "kind": "primary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-linkedin-com-cc0f45",
+    "url": "https://www.linkedin.com/pulse/california-can-build-its-lead-frontier-ai-safety-chris-lehane-0q3pc/",
+    "publisher": "Chris Lehane (LinkedIn)",
+    "title": "California can build on its lead in frontier AI safety — 크리스 리헤인 (2026-12-06)",
+    "kind": "primary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-sfstandard-com-c2fe9b",
+    "url": "https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/",
+    "publisher": "The San Francisco Standard",
+    "title": "California wants to put a speed limit on AI that builds smarter versions of itself (2026-12-07)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-x-com-c85093",
+    "url": "https://x.com/DarioAmodei/status/2129780817027379486",
+    "publisher": "Dario Amodei (X)",
+    "title": "아모데이 X 글: ‘Anthropic should not unilaterally pause… but if there was a truly global, verifiable pause that included China, then yes’ (2026-12-06 미국 시각)",
+    "kind": "primary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-investing-com-cdf844",
+    "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329",
+    "publisher": "Reuters (Investing.com 전재)",
+    "title": "Anthropic CEO says US should only pause AI development if China does too (2026-12-07)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-thenextweb-com-46115a",
+    "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+    "publisher": "The Next Web",
+    "title": "Anthropic’s Dario Amodei backs a global AI pause, but only if China joins (2026-12-07)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-sd13-senate-ca-gov-7a5706",
+    "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+    "publisher": "California State Senator Josh Becker",
+    "title": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation (2026-12-07)",
+    "kind": "primary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-sd05-senate-ca-gov-cfb741",
+    "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+    "publisher": "California State Senator Jerry McNerney",
+    "title": "McNerney to Introduce Bills to Pause Self-Improving AI, Strengthen Human Oversight of AI Development (2026-12-07)",
+    "kind": "primary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-calmatters-org-44da74",
+    "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/",
+    "publisher": "CalMatters",
+    "title": "Newsom plans executive order to fast-track AI safety laws — before they pass (2026-12-01)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-slotkin-senate-gov-72072c",
+    "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+    "publisher": "U.S. Senator Elissa Slotkin",
+    "title": "Slotkin Rolls Out AI Plan for Critical AI Oversight, an AI Bill of Rights, and Corporate Accountability (2026-12-07)",
+    "kind": "primary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
+  },
+  {
+    "id": "src-technologyreview-com-c3e2f9",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "publisher": "MIT Technology Review",
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point” — 파호츠키 인터뷰 (2026-12-07)",
+    "kind": "primary",
+    "accessed_at": "2026-12-08",
+    "checked_in": "collect-2026-12-08",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    }
   }
 ]

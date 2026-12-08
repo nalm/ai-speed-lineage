@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-08-update",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    },
+    "approved_at": "2026-12-08",
+    "period": "2026년 12월 3일~8일 보도 반영 (2026-12-08 승인)",
+    "headline": "이번 재검증에서 달라진 점",
+    "note": "2026년 12월 8일까지의 보도를 반영해 새 사건 6건(모두 검증됨)과 출처 11건을 더했습니다. 인물 수(63명)와 진영·직함은 바꾸지 않았습니다.",
+    "items": [
+      {
+        "title": "새 사건 6건",
+        "text": "① 허사비스가 12월 3일 MIT 대담에서 ‘가장 큰 걱정은 개발 속도’라며 ‘충분한 시간과 여유를 준다면 책임 있게 만들 수 있다’고 한 일(중간·이전 회차에서 빠진 사건). ② OpenAI 리헤인이 12월 6일 ‘모델이 사람 감독 없이 더 많은 일을 맡을수록 안전 규칙도 속도를 맞춰야’ 한다며 캘리포니아 새 회기에 ‘최강 모델이 얼마나 빨리 나아가야 할지’가 논의될 것이라고 한 일(중간). ③ 아모데이가 12월 6일(미국 시각) X에서 ‘일방적 일시중지는 안 되지만 중국을 포함한 검증 가능한 전 세계적 일시중지라면 해야 한다’고 한 일(중간). ④ 캘리포니아 새 회기 첫날인 12월 7일 베커 상원의원의 ‘AI 사람 통제 유지법’(컴퓨트 상한·주 비상서비스국의 개발 속도 조절)과 맥너니 상원의원의 RSI 한시 중단 법안(SB 11)·AI 안전법(SB 13)이 나오고 콕슨이 지지 발언을 한 일(안전). ⑤ 슬롯킨 상원의원이 12월 7일 프런티어 모델·재귀적 자기개선 개발의 즉시 일시중지를 촉구한 일(안전). ⑥ 파호츠키가 12월 7일 MIT 테크놀로지 리뷰 인터뷰에서 ‘멈출 지점을 정해야 한다’, ‘통제할 수 없는 것은 훈련하지 말아야’라고 한 일(중간). MIT 뉴스, 리헤인 본인 글, X 원문, 두 상원의원실 보도자료, 상원의원실 보도자료, 인터뷰 기사를 직접 열어 확인했습니다.",
+        "refs": [
+          "2026-12-03-hassabis-mit-speed-worry",
+          "2026-12-06-lehane-california-safety-keep-pace",
+          "2026-12-06-amodei-x-global-verifiable-pause",
+          "2026-12-07-california-rsi-bills-becker-mcnerney",
+          "2026-12-07-slotkin-ai-plan-pause",
+          "2026-12-07-pachocki-mittr-stopping-point"
+        ],
+        "source_ids": [
+          "src-news-mit-edu-e5c74e",
+          "src-linkedin-com-cc0f45",
+          "src-sfstandard-com-c2fe9b",
+          "src-x-com-c85093",
+          "src-investing-com-cdf844",
+          "src-thenextweb-com-46115a",
+          "src-sd13-senate-ca-gov-7a5706",
+          "src-sd05-senate-ca-gov-cfb741",
+          "src-calmatters-org-44da74",
+          "src-slotkin-senate-gov-72072c",
+          "src-technologyreview-com-c3e2f9"
+        ]
+      },
+      {
+        "title": "편집 판단",
+        "text": "캘리포니아 법안 사건에는 사이트 인물 가운데 기자회견에서 발언한 콕슨만 연결했고, 뉴섬 주지사의 12월 1일 행정명령 예고는 아직 발령이 확인되지 않아 배경으로만 적었습니다. 리헤인 글에 인용된 파호츠키·올트먼·브록먼은 연결하지 않았습니다. 머스크의 팀 풀 인터뷰는 자동 자막에 화자 구분이 없어 규제 반대 대목이 누구의 말인지 확인하지 못해 보류했고, OpenAI 연구원 비 매코이의 퇴사 글(사이트 인물 아님), 호로위츠가 전한 딥마인드 자기개선 중단(전언·원문 미확인), 힌턴 발언 발췌(맥락 미확인)는 넣지 않았습니다. 앤트로픽의 워런 의원 답신과 OpenAI의 하원 서한 답신은 공개된 것을 찾지 못했고, 앤트로픽 상주 평가자 정책(12/15)·개발 속도 정책 틀(2027/1/15)은 여전히 ‘목표’로만 표시돼 있으며, 영국 하원 위원회의 비공개 제출 재요청은 시한(12/11) 전입니다. 르쿤의 Meta 퇴사 시점은 새 1차 자료가 없어 ‘2025년 말’을 유지했습니다.",
+        "refs": [],
+        "source_ids": []
+      }
+    ],
+    "source_ids": [
+      "src-news-mit-edu-e5c74e",
+      "src-linkedin-com-cc0f45",
+      "src-sfstandard-com-c2fe9b",
+      "src-x-com-c85093",
+      "src-investing-com-cdf844",
+      "src-thenextweb-com-46115a",
+      "src-sd13-senate-ca-gov-7a5706",
+      "src-sd05-senate-ca-gov-cfb741",
+      "src-calmatters-org-44da74",
+      "src-slotkin-senate-gov-72072c",
+      "src-technologyreview-com-c3e2f9"
+    ]
+  },
+  {
     "id": "2026-12-07-update",
     "review": {
       "state": "approved",

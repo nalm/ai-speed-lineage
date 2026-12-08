@@ -974,5 +974,125 @@
     },
     "note": "편집 판단(grok-bot, nalm 위임): 제외. 내용(1억 달러 훈련비 기준·9월 30일 서명 시한·응 교수 발언)이 2024년 SB 1047 보도와 같아 게시일과 사건 시점이 맞지 않음. 사실 확인 불가",
     "from": "2026-12-07.json"
+  },
+  {
+    "id": "p-2026-12-08-019",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "OpenAI 연구원 비 매코이 12/4 X 퇴사 글 “영구적인 인간 무력화로 가는 궤도에 있다고 의심”(12/7 보류분 재검토)"
+    },
+    "evidence": [
+      {
+        "url": "https://x.com/viemccoy/status/2128999039001915859",
+        "publisher": "vie McCoy (X)",
+        "published_at": "2026-12-04",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 제외. X 원문을 열어 퇴사·‘영구적 인간 무력화 궤도’ 문구는 확인했으나, 사이트 인물이 아니고 개인 퇴사 소회로 개발 속도 정책 주장이 약하며, 2차 보도의 ‘자발적 감속은 부족’ 대목은 열어 본 원문에서 확인되지 않음",
+    "from": "2026-12-08.json"
+  },
+  {
+    "id": "p-2026-12-08-020",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "호로위츠 “허사비스가 딥마인드가 완전 자율 자기개선 작업을 당분간 멈췄다고 말했다”(이코노타임스 12/8)"
+    },
+    "evidence": [
+      {
+        "url": "https://econotimes.com/DeepMind-Paused-Fully-Autonomous-Self-Improvement-Work-for-Now-Horowitz-Says-1784356",
+        "publisher": "EconoTimes",
+        "published_at": "2026-12-08",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 제외. 제3자(호로위츠)가 전한 허사비스 발언으로 원 영상을 확인하지 못했고 딥마인드 공식 확인 없음. 사실 확인 불가",
+    "from": "2026-12-08.json"
+  },
+  {
+    "id": "p-2026-12-08-021",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "힌턴 “2030년까지 위험이 0이라는 말은 무책임”(Stance Point 정리, 12/4 팟캐스트)"
+    },
+    "evidence": [
+      {
+        "url": "https://getstancepoint.com/",
+        "publisher": "Stance Point",
+        "published_at": "2026-12-04",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 제외. 발언 모음 사이트의 발췌로 맥락(누구의 주장에 대한 반박인지)과 원 영상을 확인하지 못했고, 실존위험 일반론으로 기존 힌턴 사건들과 겹침",
+    "from": "2026-12-08.json"
+  },
+  {
+    "id": "p-2026-12-08-022",
+    "op": "add",
+    "target": "events",
+    "kind": "추가(후보)",
+    "after": {
+      "summary": "뉴섬 주지사 12/1 ‘다음 주 AI 안전 시행 가속 행정명령’ 예고(폴리티코 행사, KCRA·캘리메터스)"
+    },
+    "evidence": [
+      {
+        "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/",
+        "publisher": "CalMatters",
+        "published_at": "2026-12-01",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      },
+      {
+        "url": "https://www.kcra.com/article/california-gov-gavin-newsom-crashes-ai-summit-in-san-francisco-announces-executive-order/74581783",
+        "publisher": "KCRA",
+        "published_at": "2026-12-01",
+        "quote": "",
+        "quote_kind": "n/a",
+        "opened": true
+      }
+    ],
+    "confidence": "low",
+    "risk": [],
+    "review": {
+      "state": "rejected",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-08"
+    },
+    "note": "편집 판단(grok-bot, nalm 위임): 별도 사건으로는 제외. 예고 단계이고 12/8 기준 행정명령 발령이 확인되지 않아 12/7 캘리포니아 법안 사건의 배경으로만 기재. 발령되면 다음 회차에 사건으로 검토",
+    "from": "2026-12-08.json"
   }
 ]
