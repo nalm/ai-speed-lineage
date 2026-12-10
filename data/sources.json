@@ -6906,5 +6906,19 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-08"
     }
+  },
+  {
+    "id": "src-blogs-microsoft-com-1e4a7c",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "publisher": "The Official Microsoft Blog",
+    "title": "AI safety can’t wait—We need bold action now to protect the public — 브래드 스미스 (2026-12-08)",
+    "kind": "primary",
+    "accessed_at": "2026-12-10",
+    "checked_in": "collect-2026-12-10",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-10"
+    }
   }
 ]
