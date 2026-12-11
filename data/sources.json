@@ -6920,5 +6920,61 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-10"
     }
+  },
+  {
+    "id": "src-anthropic-com-7c21d4",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "publisher": "Anthropic",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report (2026-12-10)",
+    "kind": "primary",
+    "accessed_at": "2026-12-11",
+    "checked_in": "collect-2026-12-11",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-11"
+    }
+  },
+  {
+    "id": "src-gov-uk-a93e5b",
+    "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+    "publisher": "GOV.UK (Cabinet Office · AI Security Institute)",
+    "title": "UK drives global conversation on AI safety as AISI sets out best practice (2026-12-10)",
+    "kind": "primary",
+    "accessed_at": "2026-12-11",
+    "checked_in": "collect-2026-12-11",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-11"
+    }
+  },
+  {
+    "id": "src-abc-net-au-4e8f12",
+    "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
+    "publisher": "ABC News (Australia)",
+    "title": "'Godfather of AI' Yoshua Bengio calls for rapid regulation, pinpoints where risk is coming from (2026-12-10)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-11",
+    "checked_in": "collect-2026-12-11",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-11"
+    }
+  },
+  {
+    "id": "src-time-com-b5d06a",
+    "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+    "publisher": "TIME",
+    "title": "Dario Amodei Is TIME’s 2026 Person of the Year — Billy Perrigo (2026-12-10)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-11",
+    "checked_in": "collect-2026-12-11",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-11"
+    }
   }
 ]
