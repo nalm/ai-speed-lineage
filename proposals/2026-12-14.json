@@ -1,0 +1,289 @@
+{
+  "generated_at": "2026-12-14T13:40:00+09:00",
+  "collector": "daily-collect (2026-12-11~12-14 보도 대상, 12/11 회차 이후)",
+  "notes": [
+    "편집 판단(grok-bot, nalm 위임): 새 사건 3건 승인(12/11 뉴섬 행정명령, 12/13 버넘 G20 도착·AI 통제 합의 추진, 12/13 아모데이 CBS ‘60분’ — 모두 원문 직접 열람, 검증됨)",
+    "보류: 탈린 12/12 FT 인터뷰(‘절벽에서 뛰지 말고 걸어서 떨어지자는 것’·‘훈련을 멈춰야’) — FT 원문 유료로 열지 못함, investing.com 요약 보도뿐. 술레이만 블룸버그TV ‘모델이 숨은 메모로 안전장치 우회’ — 블룸버그 원 영상·기사 미확인, 2차 보도뿐. 힌턴 12/11 FLI 팟캐스트 — 쇼노트만 확인, 제목 문구가 힌턴 직접 발언인지 미확인",
+    "제외: 테크크런치 12/12 전 앤트로픽·OpenAI 안전 직원의 Encode 합류(사이트 인물 없음), 허사비스 12/11 ‘CEO 사임 뒤 연구 복귀’(직함은 8월 변경으로 이미 반영, 속도 논쟁 관련 약함)",
+    "계속 확인: 앤트로픽 워런 답신·OpenAI 하원 답신 — 공개 답신 못 찾음. 르쿤 메타 퇴사 — 새 1차 자료 없음. 상주 평가자 정책(12/15)·개발 속도 정책 틀(2027/1/15) — 아직 미공개. 영국 하원 METR 무삭제본 비공개 제출(12/11 시한) — 제출 여부 공개 기록 없음",
+    "인물 소속·직함 변화: 새로 확인된 것 없음"
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-14-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-gov-ca-gov-4b7e21",
+        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "publisher": "Office of Governor Gavin Newsom",
+        "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation (2026-12-11)",
+        "kind": "primary",
+        "accessed_at": "2026-12-14",
+        "checked_in": "collect-2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "publisher": "Office of Governor Gavin Newsom",
+          "published_at": "2026-12-11",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-14"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-14-002",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-11-newsom-executive-order-rsi-shutdown",
+        "date_start": "2026-12-11",
+        "date_end": null,
+        "date_label": "2026.12.11",
+        "title": "뉴섬, 행정명령 서명… 주 기관에 ‘재귀적 자기개선(RSI)’ 공개 지표 마련·비상 중단 절차 지침·암호체계 교체 지시 — “캘리포니아는 기술이 우리의 보호 능력을 앞지르게 두지 않겠다”",
+        "summary": "개빈 뉴섬 주지사가 12월 11일 행정명령을 내려, 의회가 심의 중인 새 AI 안전법을 곧바로 시행할 수 있도록 주 기관에 RSI 관련 공개 지표 정의, 위험한 AI의 비상 중단 절차 지침, AI 기반 공격에 대비한 암호체계 교체를 준비하라고 지시했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "gavin-newsom"
+        ],
+        "background": "뉴섬은 11월 18일 전문가 그룹 권고안(주 정부의 RSI 상한 권한·긴급 중단 명령권 등)을 공개했고, 12월 7일 캘리포니아 새 회기 첫날 베커·맥너니 의원의 RSI 속도 조절·일시중지 법안이 발의됐습니다.",
+        "confirmed": "주지사실 발표(12월 11일)에 따르면 행정명령은 주 기관에 ① 새 법의 빠른 시행을 위한 기술 지원·연구 조사·전문가 자문 준비, ② AI 개발사가 주에 공개해야 할 재귀적 자기개선(RSI) 관련 핵심 지표 정의, ③ ‘불량 AI’의 비상 중단 절차를 포함한 위험 봉쇄 지침 마련, ④ AI·양자컴퓨터 공격에 견디는 암호 방식으로의 교체, ⑤ AI 위험 평가 인력 확충을 지시했습니다. 발표는 이를 ‘RSI의 개발·사용에 상한을 둘 수 있는 능력’을 갖추기 위한 준비로 설명했습니다. 뉴섬은 “AI는 빠르게 움직이고 위험도 그렇다. 캘리포니아는 기술이 사람들을 보호할 우리의 능력을 앞지르게 가만두지 않겠다”고 말했습니다. 따옴표 안은 원문의 번역입니다.",
+        "unknown": "행정명령 자체가 개발사에 의무를 지우거나 RSI 상한을 정한 것은 아니며, 상한·중단 권한은 의회 입법에 달려 있습니다. 행정명령 원문(번호 포함)은 직접 열지 않았고 주지사실 발표로만 확인했습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-gov-ca-gov-4b7e21"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "publisher": "Office of Governor Gavin Newsom",
+          "published_at": "2026-12-11",
+          "quote": "AI is moving fast, and so are the dangers that come with it. California isn’t going to sit back and let the technology outpace our ability to protect people.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "행정명령 원문은 열지 않고 주지사실 발표로 확인"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-14"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 12/11 회차에서 ‘서명 확인 못 함’으로 제외했던 뉴섬 행정명령이 주지사실 공식 발표로 확인돼 검증됨. 11/18 권고안과 별개의 집행 조치라 새 사건으로 추가."
+    },
+    {
+      "id": "p-2026-12-14-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-lbc-co-uk-8d31f0",
+        "url": "https://www.lbc.co.uk/article/burnham-arrives-in-miami-to-push-for-global-ai-agreement-5HjdpMq_2/",
+        "publisher": "LBC",
+        "title": "Burnham arrives in Miami to push for global AI agreement as UK prepares to take over G20 (2026-12-13)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-14",
+        "checked_in": "collect-2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.lbc.co.uk/article/burnham-arrives-in-miami-to-push-for-global-ai-agreement-5HjdpMq_2/",
+          "publisher": "LBC",
+          "published_at": "2026-12-13",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-14"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-14-004",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-13-burnham-g20-miami-human-control",
+        "date_start": "2026-12-13",
+        "date_end": null,
+        "date_label": "2026.12.13",
+        "title": "버넘 총리, G20 마이애미 정상회의 도착… “AI를 사람의 통제 아래 두는” 국제 합의 논의 시작 추진, 2027년 11월 맨체스터 G20에서 합의 목표 — “중국을 끌어들이는 게 결정적”",
+        "summary": "앤디 버넘 영국 총리가 12월 13일 미국 마이애미 G20 정상회의에 도착해, 영국이 G20 의장국을 넘겨받는 것을 계기로 AI를 사람의 통제 아래 두기 위한 국제 합의 논의를 시작하고 2027년 11월 맨체스터 정상회의에서 합의를 이루겠다는 목표를 밝혔습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "andy-burnham"
+        ],
+        "background": "영국 AI안보연구소는 12월 10일 ‘AI 개발 속도의 투명성’을 원칙에 넣은 프런티어 AI 자발적 기술 모범관행 초안을 G20을 앞두고 공개했습니다. 버넘은 11월 30일 ‘레드라인’ 발언으로 국제 안전 합의를 촉구했습니다.",
+        "confirmed": "LBC 보도(12월 13일)에 따르면 버넘은 G20에서 AI 시스템에 대한 사람의 통제, 개발사의 투명성, 독립 검증, ‘좋은 일에 쓰는 기술’을 중심으로 논의를 이끌고 AI안보연구소의 안전 기준 초안을 가져가며, 영국 의장국 기간인 2027년 11월 맨체스터 정상회의에서 합의를 이루는 것을 목표로 합니다. 버넘은 의장국 인계를 “큰 순간”이라 했고, “중국을 어떤 합의에든 끌어들이는 것이 결정적”이라며 “정직한 대화를 원한다. 때로 의견이 다르겠지만 특히 AI에서는 함께 일하는 것이 중요하다”고 말했습니다. 보도는 트럼프 대통령이 미국 AI 기업의 성장을 제약할 수 있는 규칙에 반대해 왔다고 덧붙였습니다. 따옴표 안은 보도된 발언의 번역입니다.",
+        "unknown": "정상회의(12/14~15) 결과와 실제 합의 문구는 아직 확인되지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-lbc-co-uk-8d31f0"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.lbc.co.uk/article/burnham-arrives-in-miami-to-push-for-global-ai-agreement-5HjdpMq_2/",
+          "publisher": "LBC",
+          "published_at": "2026-12-13",
+          "quote": "We want to have an honest dialogue. We will disagree sometimes but I think it's important to work with them – and on AI particularly",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "언론 보도로 확인(총리실 원문 미확인)"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-14"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. LBC 원문을 직접 열어 확인해 검증됨(로이터 기사도 investing.com 전재본으로 내용 일치 확인). 국가 정상의 국제 AI 통제 합의 추진이라 속도 논쟁과 직결."
+    },
+    {
+      "id": "p-2026-12-14-005",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-cbsnews-com-c6a94e",
+        "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+        "publisher": "CBS News",
+        "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview (2026-12-13)",
+        "kind": "primary",
+        "accessed_at": "2026-12-14",
+        "checked_in": "collect-2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+          "publisher": "CBS News",
+          "published_at": "2026-12-13",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-14"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-14-006",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-13-amodei-60minutes-human-speed",
+        "date_start": "2026-12-13",
+        "date_end": null,
+        "date_label": "2026.12.13",
+        "title": "아모데이, CBS ‘60분’ 인터뷰서 “AI가 사람의 속도로 가길 원한다… 정부 기관이 속도 한도 정하는 ‘회로 차단기’ 필요”·“차를 멈출 필요는 없다”, 다만 “근본적으로 안전하지 않다면 AI 모델 만들기를 아예 멈춰야 할 수도”",
+        "summary": "다리오 아모데이 앤트로픽 CEO가 12월 13일 방송된 CBS ‘60분’ 인터뷰에서 재귀적 자기개선으로 향하는 AI 개발을 ‘사람의 속도’로 늦추는 회로 차단기와 정부 기관의 속도 한도를 지지하면서도 RSI 전면 금지에는 반대한다고 밝혔습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "dario-amodei"
+        ],
+        "background": "아모데이는 11월 30일 차기 모델 사전훈련을 6주 늦추겠다고 밝혔고, 12월 6일 X에서 ‘중국을 포함한 검증 가능한 전 세계 일시중지’라면 지지한다고 썼습니다.",
+        "confirmed": "CBS 뉴스 정리 기사(12월 13일)에 따르면 아모데이는 개발이 “사람의 속도로” 늦춰지도록 하는 ‘회로 차단기’와 정부 기관이 정하는 속도 한도를 원한다며 “AI가 사람에게 이해할 수 없는 흐릿함처럼 보일 만큼 빨리 가지 않고, 우리가 따라가며 이해할 수 있는 사람의 속도로 가길 원한다”고 했습니다. RSI 전면 금지는 AI로 코드를 쓰는 것까지 막는 셈이라며 반대했고(“펀치 카드 시절로 돌아가고 싶지 않다”), “차를 멈출 필요는 없다”면서도 감속 후에도 AI 개선이 “근본적으로 안전하지 않다”고 밝혀지면 “전체를 멈춰야 할 수도, AI 모델 만들기를 아예 멈춰야 할 수도 있다”고 말했습니다. 또 AI가 인류를 멸종시킬 확률이 10%라는 견해에는 동의하지 않는다며 확률은 그보다 낮다고 했고, “중국보다 앞서야 한다”면서도 칩 수출통제가 중국과 상식적 규칙을 협상할 힘을 준다고 했습니다. 따옴표 안은 보도된 발언의 번역입니다.",
+        "unknown": "방송 영상 전체는 보지 않았습니다. CBS 전사본 페이지는 열었으나 위 발언은 정리 기사에서 확인했습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-cbsnews-com-c6a94e"
+        ],
+        "factcheck_ids": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+          "publisher": "CBS News",
+          "published_at": "2026-12-13",
+          "quote": "We don't want AI to go by so fast, it seems like an incomprehensible blur to humans. We want it going at human speed, where we can track it and understand it",
+          "quote_kind": "verbatim",
+          "opened": true
+        },
+        {
+          "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+          "publisher": "CBS News",
+          "published_at": "2026-12-13",
+          "quote": "We don't need to stop the car",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-14"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 방송사(CBS) 자체 기사로 발언 확인해 검증됨. 속도 한도·회로 차단기·RSI 금지 반대 등 속도 논쟁 핵심 입장을 새로 밝힘."
+    },
+    {
+      "id": "p-2026-12-14-007",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-investing-com-reuters-5f2a07",
+        "url": "https://www.investing.com/news/world-news/britains-burnham-heads-to-g20-with-ambitious-ai-aims-5083737",
+        "publisher": "Reuters (Investing.com 전재)",
+        "title": "UK’s Burnham arrives at G20 with AI aims, challenge to Putin (2026-12-13)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-14",
+        "checked_in": "collect-2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.investing.com/news/world-news/britains-burnham-heads-to-g20-with-ambitious-ai-aims-5083737",
+          "publisher": "Reuters (Investing.com 전재)",
+          "published_at": "2026-12-13",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-14"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 버넘 G20 사건(p-2026-12-14-004)의 독립 2차 출처로 추가, 사건 source_ids에 직접 연결(적용 후 수동 반영)."
+    }
+  ]
+}

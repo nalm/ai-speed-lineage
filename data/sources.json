@@ -6976,5 +6976,56 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-11"
     }
+  },
+  {
+    "id": "src-gov-ca-gov-4b7e21",
+    "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+    "publisher": "Office of Governor Gavin Newsom",
+    "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation (2026-12-11)",
+    "kind": "primary",
+    "accessed_at": "2026-12-14",
+    "checked_in": "collect-2026-12-14",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-14"
+    }
+  },
+  {
+    "id": "src-lbc-co-uk-8d31f0",
+    "url": "https://www.lbc.co.uk/article/burnham-arrives-in-miami-to-push-for-global-ai-agreement-5HjdpMq_2/",
+    "publisher": "LBC",
+    "title": "Burnham arrives in Miami to push for global AI agreement as UK prepares to take over G20 (2026-12-13)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-14",
+    "checked_in": "collect-2026-12-14",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-14"
+    }
+  },
+  {
+    "id": "src-cbsnews-com-c6a94e",
+    "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+    "publisher": "CBS News",
+    "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview (2026-12-13)",
+    "kind": "primary",
+    "accessed_at": "2026-12-14",
+    "checked_in": "collect-2026-12-14",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-14"
+    }
+  },
+  {
+    "id": "src-investing-com-reuters-5f2a07",
+    "url": "https://www.investing.com/news/world-news/britains-burnham-heads-to-g20-with-ambitious-ai-aims-5083737",
+    "publisher": "Reuters (Investing.com 전재)",
+    "title": "UK’s Burnham arrives at G20 with AI aims, challenge to Putin (2026-12-13)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-14",
+    "checked_in": "collect-2026-12-14"
   }
 ]
