@@ -298,11 +298,21 @@ const html = `<!doctype html>
   <meta name="color-scheme" content="light dark" />
   <title>${esc(D.meta.page_title)}</title>
   <meta name="description" content="${esc(D.meta.description)}" />
-  ${preview ? '<meta name="robots" content="noindex, nofollow" />' : ""}
+  <link rel="canonical" href="https://ai.nalm.info/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="nalm" />
+  <meta property="og:url" content="https://ai.nalm.info/" />
   <meta property="og:title" content="${esc(D.meta.page_title)}" />
   <meta property="og:description" content="${esc(D.meta.description)}" />
+  <meta property="og:image" content="https://www.nalm.info/assets/work-og/ai.png" />
+  <meta property="og:image:alt" content="${esc(D.meta.page_title)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${esc(D.meta.page_title)}" />
+  <meta name="twitter:description" content="${esc(D.meta.description)}" />
+  <meta name="twitter:image" content="https://www.nalm.info/assets/work-og/ai.png" />
+  <meta name="twitter:image:alt" content="${esc(D.meta.page_title)}" />
+  ${preview ? '<meta name="robots" content="noindex, nofollow" />' : ""}
   <link rel="icon" href="data:," />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -437,6 +447,8 @@ fs.rmSync(DIST_DIR, { recursive: true, force: true });
 fs.mkdirSync(path.join(DIST_DIR, "assets/portraits"), { recursive: true });
 fs.mkdirSync(path.join(DIST_DIR, "data"), { recursive: true });
 fs.writeFileSync(path.join(DIST_DIR, "index.html"), html);
+fs.writeFileSync(path.join(DIST_DIR, "robots.txt"), preview ? "User-agent: *\nAllow: /\n" : "User-agent: *\nDisallow: /api/\nAllow: /\n\nSitemap: https://ai.nalm.info/sitemap.xml\n");
+if (!preview) fs.writeFileSync(path.join(DIST_DIR, "sitemap.xml"), "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://ai.nalm.info/</loc></url>\n</urlset>\n");
 fs.copyFileSync(path.join(APP_DIR, "src/styles.css"), path.join(DIST_DIR, "assets/styles.css"));
 fs.copyFileSync(path.join(APP_DIR, "src/app.js"), path.join(DIST_DIR, "assets/app.js"));
 for (const p of withPhoto) fs.copyFileSync(path.join(APP_DIR, p.portrait.path), path.join(DIST_DIR, p.portrait.path));
