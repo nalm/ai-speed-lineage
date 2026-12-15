@@ -12,11 +12,6 @@ const person = Object.fromEntries(D.people.map(p => [p.id, p]));
 const source = Object.fromEntries(D.sources.map(s => [s.id, s]));
 const node = Object.fromEntries(D.lineage.nodes.map(n => [n.id, n]));
 const preview = !D.meta.last_approved_at;
-const cfAnalyticsToken = process.env.CF_ANALYTICS_TOKEN_AI || "";
-// 공개 페이지 비콘 토큰. 값은 로그에 남기지 않는다.
-const cfBeacon = cfAnalyticsToken
-  ? `\n  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='${JSON.stringify({ token: cfAnalyticsToken })}'></script>`
-  : "";
 const NUM = ["", "한", "두", "세", "네", "다섯", "여섯", "일곱", "여덟", "아홉", "열"];
 const lanesSorted = [...D.lineage.lanes].sort((a, b) => a.order - b.order);
 const laneNumber = (l) => lanesSorted.findIndex(x => x.id === l.id) + 1;
@@ -327,7 +322,7 @@ ${domains}
 ${updates}
 ${footer}
   </main>
-  <script src="assets/app.js" defer></script>${cfBeacon}
+  <script src="assets/app.js" defer></script>
 <script>
 (() => {
   const publicUrl = new URL('https://ai.nalm.info/');
@@ -341,19 +336,61 @@ ${footer}
   let started = false;
   try { allowed = localStorage.getItem(preference) === 'yes'; } catch { /* Session only. */ }
 
+  // Cloudflare counts public entries independently of the optional Google tag.
+  const cfPreference = preference + ':cloudflare';
+  let cfAllowed = false;
+  try {
+    const prior = localStorage.getItem(cfPreference);
+    cfAllowed = prior === 'yes' || (prior === null && [null, 'yes'].includes(localStorage.getItem(preference)));
+  } catch { /* Do not override an unreadable opt-out. */ }
+  if (cfAllowed) {
+    if (!location.search && !location.hash && window.top === window &&
+        !window.__nalmCounted && !document.prerendering && typeof fetch === 'function') {
+      window.__nalmCounted = true;
+      let visit = 1;
+      try {
+        if (document.referrer && new URL(document.referrer).hostname === location.hostname) visit = 0;
+      } catch {}
+      try {
+        fetch('https://nalm-work-stats.nalm.workers.dev/collect', {
+          method: 'POST', credentials: 'omit', mode: 'cors', redirect: 'error',
+          referrerPolicy: 'no-referrer', keepalive: true, cache: 'no-store',
+          headers: { 'Content-Type': 'text/plain' },
+          body: JSON.stringify({s: 'ai', v: visit})
+        }).catch(() => {});
+      } catch {}
+    }
+  }
+
   const settings = document.createElement('details');
   settings.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:1000;max-width:min(19rem,calc(100vw - 16px));background:#fff;color:#202124;border:1px solid #c5c8cd;border-radius:6px;padding:4px 7px;font:12px/1.5 system-ui,sans-serif;box-shadow:0 1px 4px #0002;text-align:left';
   const label = document.createElement('summary');
   label.textContent = '방문 통계';
   const explanation = document.createElement('p');
-  explanation.textContent = '허용하면 Google Analytics가 쿠키를 사용해 이 작업의 방문을 집계합니다. 아래에서 언제든 끌 수 있습니다.';
+  explanation.textContent = 'Cloudflare는 분석 쿠키 없이 공개 화면의 방문 수를 집계합니다. Google은 허용할 때만 분석 쿠키를 사용합니다.';
   const toggle = document.createElement('button');
   toggle.type = 'button';
-  settings.append(label, explanation, toggle);
+  const cfToggle = document.createElement('button');
+  cfToggle.type = 'button';
+  const cfStatus = document.createElement('span');
+  cfStatus.setAttribute('role', 'status');
+  function updateCf() {
+    cfToggle.textContent = cfAllowed ? 'Cloudflare 통계 끄기' : 'Cloudflare 통계 켜기';
+  }
+  cfToggle.addEventListener('click', () => {
+    try {
+      localStorage.setItem(cfPreference, cfAllowed ? 'no' : 'yes');
+      cfAllowed = !cfAllowed;
+      cfStatus.textContent = ' 다음 방문부터 적용됩니다.';
+      updateCf();
+    } catch { cfStatus.textContent = ' 저장하지 못했습니다. 브라우저의 저장 설정을 확인해 주세요.'; }
+  });
+  updateCf();
+  settings.append(label, explanation, cfToggle, toggle, cfStatus);
   document.body.append(settings);
 
   function update() {
-    toggle.textContent = allowed ? '방문 통계 끄기' : '방문 통계 허용';
+    toggle.textContent = allowed ? 'Google 통계 끄기' : 'Google 통계 허용';
     window[disabled] = !allowed;
     if (!allowed || started) return;
     started = true;
@@ -383,6 +420,7 @@ ${footer}
 
   toggle.addEventListener('click', () => {
     allowed = !allowed;
+    try { if (localStorage.getItem(cfPreference) === null) localStorage.setItem(cfPreference, cfAllowed ? 'yes' : 'no'); } catch { /* Keep the existing choice. */ }
     try { localStorage.setItem(preference, allowed ? 'yes' : 'no'); } catch { /* Session only. */ }
     update();
     settings.open = false;
@@ -405,6 +443,5 @@ for (const p of withPhoto) fs.copyFileSync(path.join(APP_DIR, p.portrait.path), 
 for (const f of fs.readdirSync(path.join(APP_DIR, "data"))) fs.copyFileSync(path.join(APP_DIR, "data", f), path.join(DIST_DIR, "data", f));
 fs.writeFileSync(path.join(DIST_DIR, "build-stats.json"), JSON.stringify({ built_at: new Date().toISOString(), data_as_of: D.meta.data_as_of, preview, ...S }, null, 2));
 console.log(`· 연표: 최신순, 처음 ${recentEvents.length}건(${recentDates.join(", ")}) + 더보기 ${olderEvents.length}건`);
-if (cfBeacon) console.log("· Cloudflare Web Analytics 비콘 포함");
-else console.log("· Cloudflare Web Analytics 비콘 생략(CF_ANALYTICS_TOKEN_AI 없음)");
+
 console.log(`✓ 빌드 완료 → dist/index.html (${(html.length / 1024).toFixed(0)} KB) · 인물 ${S.people} · 관점 ${S.perspectives} · 사건 ${S.events} · 관계선 ${S.edges}`);
