@@ -7027,5 +7027,75 @@
     "kind": "secondary",
     "accessed_at": "2026-12-14",
     "checked_in": "collect-2026-12-14"
+  },
+  {
+    "id": "src-euronews-com-a71c3e",
+    "url": "https://www.euronews.com/2026/12/14/what-does-openai-say-about-its-new-model-as-calls-grow-to-slow-ai-development",
+    "publisher": "Euronews (AFP)",
+    "title": "What does OpenAI say about its new model as calls grow to slow AI development? (2026-12-14)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-15",
+    "checked_in": "collect-2026-12-15",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-15"
+    }
+  },
+  {
+    "id": "src-openai-com-6d2f94",
+    "url": "https://openai.com/index/preserving-human-understanding/",
+    "publisher": "OpenAI",
+    "title": "Preserving human understanding in the age of superintelligence (Kai Chen and OpenAI, 2026-12-14)",
+    "kind": "primary",
+    "accessed_at": "2026-12-15",
+    "checked_in": "collect-2026-12-15",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-15"
+    }
+  },
+  {
+    "id": "src-theguardian-com-3e8b57",
+    "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+    "publisher": "The Guardian",
+    "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ (2026-12-14)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-15",
+    "checked_in": "collect-2026-12-15",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-15"
+    }
+  },
+  {
+    "id": "src-lemonde-fr-b4c019",
+    "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+    "publisher": "Le Monde (AFP)",
+    "title": "G20 Miami: Multiple leaders urge regulation of AI's rapid growth (2026-12-15)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-15",
+    "checked_in": "collect-2026-12-15",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-15"
+    }
+  },
+  {
+    "id": "src-investing-com-reuters-9a6d21",
+    "url": "https://www.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5085805",
+    "publisher": "Reuters (Investing.com 전재)",
+    "title": "A Saturday night warning fuels Burnham’s global AI push (2026-12-14)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-15",
+    "checked_in": "collect-2026-12-15",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-15"
+    }
   }
 ]

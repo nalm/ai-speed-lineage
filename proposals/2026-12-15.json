@@ -1,0 +1,345 @@
+{
+  "generated_at": "2026-12-15T13:40:00+09:00",
+  "collector": "daily-collect (2026-12-14~12-15 보도 대상, 12/14 회차 이후)",
+  "notes": [
+    "편집 판단(grok-bot, nalm 위임): 새 사건 3건 승인(12/11 올트먼 GPT-6.3 Astra ‘RSI 모델 아니다’, 12/14 OpenAI ‘더 느린 진보 수용’ 글, 12/14 버넘 G20 ‘위험한 사건까지 몇 주’ — 모두 원문 직접 열람, 검증됨)",
+    "보류: 허사비스 G20 기술 회의 ‘AI 시험 체계’ 발언 — 원 보도(itiger 전재) 열지 못함. 탈린 12/12 FT·술레이만 블룸버그TV — 새 근거 없음, 보류 유지",
+    "제외: 힌턴 FLI 인터뷰 ‘대형 은행 무너질 가능성’(SCMP 12/14) — 사이버 위험 경고로 속도 논쟁 관련 약함. 알바니지 호주 총리의 AI CEO 회동(ABC 12/14) — 프런티어 모델 접근·사이버 방어 주제, 사이트 인물 아님. G20 마러라고 만찬(머스크·올트먼·아모데이 참석) — 관련 약함. 앤트로픽 한·일 리셀러 프로그램 — 속도 무관",
+    "계속 확인: 앤트로픽 워런 답신·OpenAI 하원 답신 — 공개 답신 못 찾음. 르쿤 메타 퇴사 시점 — 새 1차 자료 없음. 상주 평가자 정책(12/15 목표) — 12/15 13시(KST) 기준 앤트로픽 뉴스룸에 미게시. 개발 속도 정책 틀(2027/1/15) — 미공개. 영국 하원 METR 무삭제본 비공개 제출(12/11 시한) — 제출 여부 공개 기록 없음",
+    "인물 소속·직함 변화: 새로 확인된 것 없음"
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-15-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-euronews-com-a71c3e",
+        "url": "https://www.euronews.com/2026/12/14/what-does-openai-say-about-its-new-model-as-calls-grow-to-slow-ai-development",
+        "publisher": "Euronews (AFP)",
+        "title": "What does OpenAI say about its new model as calls grow to slow AI development? (2026-12-14)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-15",
+        "checked_in": "collect-2026-12-15"
+      },
+      "evidence": [
+        {
+          "url": "https://www.euronews.com/2026/12/14/what-does-openai-say-about-its-new-model-as-calls-grow-to-slow-ai-development",
+          "publisher": "Euronews (AFP)",
+          "published_at": "2026-12-14",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-15-002",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-11-altman-gpt63-astra-not-rsi",
+        "date_start": "2026-12-11",
+        "date_end": null,
+        "date_label": "2026.12.11",
+        "title": "올트먼, GPT-6.3 Astra 공개 브리핑서 “이 모델을 어떤 면에서도 RSI 모델로 생각하지 않는다”… OpenAI “사이버·생화학·RSI 역량은 이전 모델과 같은 수준”",
+        "summary": "OpenAI가 12월 11일(금) 새 모델 GPT-6.3 Astra를 내놓으며, 올트먼 CEO가 기자 브리핑에서 이 모델은 재귀적 자기개선(RSI) 모델이 아니라고 말했습니다. 업계 안팎에서 AI 개발 속도를 늦추라는 요구가 커지는 가운데 나온 출시입니다.",
+        "camp": "middle",
+        "people_ids": [
+          "sam-altman"
+        ],
+        "background": "올트먼은 12월 6일 a16z 대담에서 RSI에 대한 공동 한도가 필요하다는 ‘유감스러운 결론’을 밝혔습니다. 앤트로픽은 12월 10일 자동화된 AI 연구개발 위험 평가를 ‘낮음’에서 ‘불확실’로 바꿨습니다.",
+        "confirmed": "AFP 기사(유로뉴스 12월 14일 게재)에 따르면 올트먼은 금요일 브리핑에서 “이 모델을 어떤 면에서도 RSI 모델로 생각하지 않는다(I wouldn't think of this model as a RSI model in any way)”고 말했습니다. OpenAI는 새 모델이 사이버보안, 생물·화학 연구, RSI와 관련해 이전 모델보다 더 강하지도 약하지도 않다고 밝혔습니다. 기사는 RSI로 이어질 수 있는 첨단 연구의 속도를 늦추라는 요구가 업계 안팎에서 커지고 있다고 전했습니다. 따옴표 안은 보도된 발언의 번역입니다.",
+        "unknown": "OpenAI의 모델 소개 글과 시스템 카드 원문은 직접 열어 보지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-euronews-com-a71c3e"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-15"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.euronews.com/2026/12/14/what-does-openai-say-about-its-new-model-as-calls-grow-to-slow-ai-development",
+          "publisher": "Euronews (AFP)",
+          "published_at": "2026-12-14",
+          "quote": "I wouldn't think of this model as a RSI model in any way",
+          "quote_kind": "verbatim(AFP 기사 내 직접 인용)",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "통신 보도로 확인(OpenAI 원문 미열람)"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 유로뉴스 게재 AFP 원문을 직접 열어 검증됨. 속도 조절 요구 속 RSI 여부 언급이라 속도 논쟁과 직결."
+    },
+    {
+      "id": "p-2026-12-15-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-openai-com-6d2f94",
+        "url": "https://openai.com/index/preserving-human-understanding/",
+        "publisher": "OpenAI",
+        "title": "Preserving human understanding in the age of superintelligence (Kai Chen and OpenAI, 2026-12-14)",
+        "kind": "primary",
+        "accessed_at": "2026-12-15",
+        "checked_in": "collect-2026-12-15"
+      },
+      "evidence": [
+        {
+          "url": "https://openai.com/index/preserving-human-understanding/",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-14",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-15-004",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-14-openai-preserving-human-understanding",
+        "date_start": "2026-12-14",
+        "date_end": null,
+        "date_label": "2026.12.14",
+        "title": "OpenAI, ‘초지능 시대 인간의 이해 지키기’ 글… “이해하고 방향을 정하는 능력을 지킬 수 있다면 덜 효율적인 시스템으로 더 느린 진보를 받아들여야” — 개발 속도를 늦출 기준 마련 중",
+        "summary": "OpenAI가 12월 14일 정렬 책임자 카이 첸(Kai Chen)과 회사 공동 명의 글에서, 인간이 AI의 작업을 이해하고 방향을 정할 능력을 지키는 것을 명시적 목표로 삼겠다며 이를 위해 더 느린 진보도 받아들여야 한다고 밝혔습니다.",
+        "camp": "middle",
+        "people_ids": [],
+        "background": "12월 11일 GPT-6.3 Astra 공개 때 올트먼은 이 모델이 RSI 모델이 아니라고 말했습니다. 업계 안팎에서 RSI 연구 속도를 늦추라는 요구가 이어지고 있습니다.",
+        "confirmed": "OpenAI 원문에 따르면 “우리가 사는 세계를 이해하고 만들어 갈 능력을 지킬 수 있다면, 덜 효율적인 시스템으로 더 느린 진보를 받아들일 의향이 있어야 한다”, “인간의 이해를 넓히고, AI 역량은 그에 비례해 제한해야 한다”고 썼습니다. 또 “인간 이해를 측정할 믿을 만한 척도와, 그 한계가 개발 속도를 늦출 근거가 되는 시점에 대한 명확한 기준”을 마련하는 중이라며 현재 접근법을 공유해 논의를 청한다고 밝혔습니다. 따옴표 안은 원문의 번역입니다.",
+        "unknown": "속도를 늦출 구체적 기준과 그 시점은 아직 공개되지 않았습니다. 글쓴이 카이 첸은 사이트에 실린 인물이 아니어서 인물 연결은 하지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-openai-com-6d2f94"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-15"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://openai.com/index/preserving-human-understanding/",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-14",
+          "quote": "We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit.",
+          "quote_kind": "verbatim",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. OpenAI 원문 직접 열람, 검증됨. 프런티어 랩이 ‘더 느린 진보’ 수용과 속도 조절 기준을 공식 언급. 글쓴이는 미등재 인물이라 인물 연결 없음, 진영은 OpenAI 회사 사건 관례(중간)."
+    },
+    {
+      "id": "p-2026-12-15-005",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-theguardian-com-3e8b57",
+        "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+        "publisher": "The Guardian",
+        "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ (2026-12-14)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-15",
+        "checked_in": "collect-2026-12-15"
+      },
+      "evidence": [
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-14",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-15-006",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-lemonde-fr-b4c019",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+        "publisher": "Le Monde (AFP)",
+        "title": "G20 Miami: Multiple leaders urge regulation of AI's rapid growth (2026-12-15)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-15",
+        "checked_in": "collect-2026-12-15"
+      },
+      "evidence": [
+        {
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+          "publisher": "Le Monde (AFP)",
+          "published_at": "2026-12-15",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-15-007",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-investing-com-reuters-9a6d21",
+        "url": "https://www.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5085805",
+        "publisher": "Reuters (Investing.com 전재)",
+        "title": "A Saturday night warning fuels Burnham’s global AI push (2026-12-14)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-15",
+        "checked_in": "collect-2026-12-15"
+      },
+      "evidence": [
+        {
+          "url": "https://www.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5085805",
+          "publisher": "Reuters (Investing.com 전재)",
+          "published_at": "2026-12-14",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-15-008",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-14-burnham-g20-weeks-away",
+        "date_start": "2026-12-14",
+        "date_end": null,
+        "date_label": "2026.12.14",
+        "title": "버넘 총리, G20 개막날 “어젯밤 AI 업계 주요 인사들을 만났다… 꽤 위험한 사건까지 몇 달, 어쩌면 몇 주”— “1년 기다리면 너무 늦다, 가드레일은 사실상 지금 만들어야”",
+        "summary": "앤디 버넘 영국 총리가 12월 14일 마이애미 G20 정상회의에서 AI 안전 국제 합의(‘맨체스터 컴팩트’)를 내년 영국 의장국의 ‘시급한 우선순위’로 삼겠다고 밝히며, 위험한 AI 사건이 몇 주 안에 일어날 수도 있다고 경고했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "andy-burnham"
+        ],
+        "background": "버넘은 12월 13일 G20에 도착해 AI를 사람의 통제 아래 두는 국제 합의 논의를 시작하고 2027년 11월 맨체스터에서 합의하겠다는 목표를 밝혔습니다.",
+        "confirmed": "AFP 보도(르몽드 12월 15일)에 따르면 버넘은 “어젯밤 AI 업계 주요 인사들을 만났는데, 꽤 위험한 사건까지 어쩌면 몇 달, 아마 몇 주 남았다는 게 분명하다”고 말했고, 핀란드 스투브 대통령과 브라질 룰라 대통령도 비슷한 우려를 밝혔습니다. 가디언에 따르면 버넘은 정상회의에서 “그 이익을 위협할 수 있는 것은 재앙적 사건에서 비롯된 대중 신뢰의 상실”이라고 했고, 미국과 중국의 동의를 얻는 것은 “도전”이라고 인정했습니다. 로이터에 따르면 버넘은 지난달 한 기술 업계 지도자가 전화로 “인류 역사에서 가장 중요한 순간 중 하나가 당신의 재임 중, 곧, 즉 내년 초 몇 달 안에 올 것”이라고 말했다고 전했고, “1년을 기다리는 문제가 아니다… 가드레일을 사실상 지금 만들어야 한다”고 말했습니다. 따옴표 안은 보도된 발언의 번역입니다.",
+        "unknown": "전화를 건 기술 업계 지도자가 누구인지는 공개되지 않았습니다(로이터는 아모데이·허사비스와 통화한 사실만 전함). 정상회의 결과와 합의 문구는 아직 확인되지 않았습니다.",
+        "verification": "verified",
+        "source_ids": [
+          "src-theguardian-com-3e8b57",
+          "src-lemonde-fr-b4c019",
+          "src-investing-com-reuters-9a6d21"
+        ],
+        "factcheck_ids": [],
+        "review": {
+          "state": "approved",
+          "by": "grok-bot(nalm 위임)",
+          "at": "2026-12-15"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/15/g20-miami-multiple-leaders-urge-regulation-of-ai-s-rapid-growth_6804085_4.html",
+          "publisher": "Le Monde (AFP)",
+          "published_at": "2026-12-15",
+          "quote": "I did meet leading players from the AI industry last night, and it is clear we are potentially months, possibly weeks, away from quite a dangerous incident.",
+          "quote_kind": "verbatim(AFP 인용)",
+          "opened": true
+        },
+        {
+          "url": "https://www.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5085805",
+          "publisher": "Reuters (Investing.com 전재)",
+          "published_at": "2026-12-14",
+          "quote": "But it is not a case of waiting a year, because everyone says that would be too long. We have to produce some guardrails pretty much now",
+          "quote_kind": "verbatim(보도 인용)",
+          "opened": true
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-14",
+          "quote": "What could risk those gains, though, is a loss of public trust arising from a catastrophic event",
+          "quote_kind": "verbatim(기사 내 직접 인용)",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [
+        "언론 보도로 확인(총리실 원문 미확인)"
+      ],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-15"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 가디언·르몽드(AFP)·로이터 3건 원문 직접 열람, 검증됨. 12/13 도착 사건과 다른 날의 새 발언(‘몇 주’ 경고)이라 별도 사건."
+    }
+  ]
+}
