@@ -448,6 +448,7 @@ fs.mkdirSync(path.join(DIST_DIR, "assets/portraits"), { recursive: true });
 fs.mkdirSync(path.join(DIST_DIR, "data"), { recursive: true });
 fs.writeFileSync(path.join(DIST_DIR, "index.html"), html);
 fs.writeFileSync(path.join(DIST_DIR, "robots.txt"), preview ? "User-agent: *\nAllow: /\n" : "User-agent: *\nDisallow: /api/\nAllow: /\n\nSitemap: https://ai.nalm.info/sitemap.xml\n");
+if (!preview) fs.writeFileSync(path.join(DIST_DIR, "naver425bae816a2f2d3540f52fdde46e1d4f.html"), "naver-site-verification: naver425bae816a2f2d3540f52fdde46e1d4f.html");
 if (!preview) fs.writeFileSync(path.join(DIST_DIR, "sitemap.xml"), "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://ai.nalm.info/</loc></url>\n</urlset>\n");
 fs.copyFileSync(path.join(APP_DIR, "src/styles.css"), path.join(DIST_DIR, "assets/styles.css"));
 fs.copyFileSync(path.join(APP_DIR, "src/app.js"), path.join(DIST_DIR, "assets/app.js"));
