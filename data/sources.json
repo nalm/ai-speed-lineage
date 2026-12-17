@@ -7097,5 +7097,117 @@
       "by": "grok-bot(nalm 위임)",
       "at": "2026-12-15"
     }
+  },
+  {
+    "id": "src-committees-parliament-uk-5f4408",
+    "url": "https://committees.parliament.uk/publications/56429/documents/318002/default/",
+    "publisher": "영국 하원 기업·혁신·과학·무역위원회 (앤트로픽 서한)",
+    "title": "Letter from Anthropic relating to the letter of 4 December from the Committee on the METR report, 11 December 2026 (2026-12-15 게시)",
+    "kind": "primary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
+  },
+  {
+    "id": "src-committees-parliament-uk-668d79",
+    "url": "https://committees.parliament.uk/publications/56434/documents/318019/default/",
+    "publisher": "영국 하원 기업·혁신·과학·무역위원회 (위원장 서한)",
+    "title": "Letter to Anthropic relating to their letter of 11 December regarding the METR report, 16 December 2026",
+    "kind": "primary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
+  },
+  {
+    "id": "src-anthropic-com-1e0836",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "publisher": "Anthropic",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies (2026-12-15)",
+    "kind": "primary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
+  },
+  {
+    "id": "src-openaiglobalaffairs-substack-com-eb4d2e",
+    "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+    "publisher": "OpenAI Global Affairs (The Prompt)",
+    "title": "Advancing at the Pace of Human Control (2026-12-15)",
+    "kind": "primary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
+  },
+  {
+    "id": "src-whitehouse-gov-65f6e8",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+    "publisher": "The White House",
+    "title": "Doral Declaration (2026-12-15)",
+    "kind": "primary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
+  },
+  {
+    "id": "src-theguardian-com-8df91f",
+    "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+    "publisher": "The Guardian",
+    "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact (2026-12-15)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
+  },
+  {
+    "id": "src-riag-ri-gov-6a0ec3",
+    "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+    "publisher": "Rhode Island Attorney General's Office",
+    "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development (2026-12-16)",
+    "kind": "primary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
+  },
+  {
+    "id": "src-fortune-com-b6339f",
+    "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+    "publisher": "Fortune",
+    "title": "States sue major U.S. and Chinese AI companies, seeking to pause development of high-risk models (2026-12-16)",
+    "kind": "secondary",
+    "accessed_at": "2026-12-17",
+    "checked_in": "collect-2026-12-17",
+    "review": {
+      "state": "approved",
+      "by": "grok-bot(nalm 위임)",
+      "at": "2026-12-17"
+    }
   }
 ]

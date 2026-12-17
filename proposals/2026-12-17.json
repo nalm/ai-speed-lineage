@@ -1,0 +1,524 @@
+{
+  "generated_at": "2026-12-17T13:40:00+09:00",
+  "collector": "daily-collect (2026-12-15~12-16 보도 대상, 12/15 회차 이후)",
+  "notes": [
+    "편집 판단(grok-bot, nalm 위임): 새 사건 5건 승인(12/11~16 앤트로픽 METR 무삭제본 재거절·번 위원장 열람실·재출석 요구, 12/15 앤트로픽 상주 평가자 입법 원칙, 12/15 OpenAI 연방기관 제안, 12/15 G20 도럴 선언·버넘 ‘자발적 합의’, 12/16 4개 주 고위험 AI 중단 소송 — 모두 원문 직접 열람, 검증됨)",
+    "보류: 폴리티코 12/15 올트먼 ‘안전 규칙은 모델 개발 단계부터’ — 원문 열지 못함, OpenAI 12/15 제안과 겹침. 허사비스 G20 ‘AI 시험 체계’ 발언 — 원 보도 여전히 못 엶",
+    "제외: 색스의 앤트로픽 ‘위선’ 비판(X, 12/15) — 사이트 인물 아님·집계 사이트로만 확인. 엘파이스 앤트로픽 본사 앞 단식 농성 기사(12/16) — 11/19 시위 사건과 겹침. 힌턴 ‘대형 은행 무너질 수 있다’ — 이전과 같은 사유. 웰치·베넷 상원의원 OpenAI 서한(12/16) — 사이트 인물 아님",
+    "계속 확인: 상주 평가자 정책 — 12/15 공개 확인(반영). METR 무삭제본 — 12/11 재거절, 위원회가 12/22 답신 시한·2027/2/2 출석 요구(반영). 앤트로픽 워런 답신·OpenAI 하원 답신 — 공개 답신 못 찾음. 르쿤 메타 퇴사 시점 — 새 1차 자료 없음. 개발 속도 정책 틀(2027/1/15) — 미공개",
+    "인물 소속·직함 변화: 새로 확인된 것 없음"
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-17-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-committees-parliament-uk-5f4408",
+        "url": "https://committees.parliament.uk/publications/56429/documents/318002/default/",
+        "publisher": "영국 하원 기업·혁신·과학·무역위원회 (앤트로픽 서한)",
+        "title": "Letter from Anthropic relating to the letter of 4 December from the Committee on the METR report, 11 December 2026 (2026-12-15 게시)",
+        "kind": "primary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://committees.parliament.uk/publications/56429/documents/318002/default/",
+          "publisher": "영국 하원 기업·혁신·과학·무역위원회 (앤트로픽 서한)",
+          "published_at": "2026-12-11",
+          "quote": "the redacted material could accelerate other AI developers. This is a safety concern as well as a commercial one.",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-002",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-committees-parliament-uk-668d79",
+        "url": "https://committees.parliament.uk/publications/56434/documents/318019/default/",
+        "publisher": "영국 하원 기업·혁신·과학·무역위원회 (위원장 서한)",
+        "title": "Letter to Anthropic relating to their letter of 11 December regarding the METR report, 16 December 2026",
+        "kind": "primary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://committees.parliament.uk/publications/56434/documents/318019/default/",
+          "publisher": "영국 하원 기업·혁신·과학·무역위원회 (위원장 서한)",
+          "published_at": "2026-12-16",
+          "quote": "your refusal to comply with reasonable Parliamentary oversight of your safety procedures",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-003",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-11-anthropic-refuses-metr-again-byrne-reading-room",
+        "date_start": "2026-12-11",
+        "date_end": "2026-12-16",
+        "date_label": "2026.12.11~12.16",
+        "title": "앤트로픽, 영국 하원 위원회의 METR 보고서 무삭제본 ‘비공개 제출’ 요청도 거절 “삭제된 내용은 다른 AI 개발사를 가속할 수 있다”… 번 위원장, 비공개 열람실 접근·2027년 2월 2일 재출석 요구",
+        "summary": "앤트로픽이 12월 11일 영국 하원 기업·혁신·과학·무역위원회에 METR의 ‘앤트로픽 AI 연구개발 가속’ 보고서 무삭제본을 비공개로도 낼 수 없다고 답했고, 리엄 번 위원장은 12월 16일 비공개 열람실을 통한 접근과 내년 2월 2일 구두 증언 재출석을 요구했습니다.",
+        "camp": "middle",
+        "people_ids": [],
+        "background": "번 위원장은 11월 27일 무삭제본 제출을 요구했고, 앤트로픽이 12월 4일 거절하자 같은 날 ‘비공개로라도 12월 11일까지 내라’고 다시 요구했습니다.",
+        "confirmed": "위원회가 12월 15일 게시한 앤트로픽 서한(12월 11일자, 핍 화이트 영국·아일랜드 대표 명의)은 “비공개를 전제로 한 무삭제본 요청을 신중히 검토했지만 제공할 수 없다… 삭제된 자료는 다른 AI 개발사를 가속할 수 있다. 이는 상업적 문제일 뿐 아니라 안전 문제”라고 밝히고, 대신 위원장과 위원회 서기에게 공개 보고서와 삭제 이유를 비공개로 설명하겠다고 제안했습니다. 번 위원장은 12월 16일 답신에서 “비공개 열람실”을 통해 무삭제본에 접근하게 해 달라고 요구하고, 2027년 2월 2일(화) 위원회에 다시 나와 구두 증언할 것을 요청하며 12월 22일까지 답해 달라고 했습니다. 그는 “AI 안전에 대한 우려가 커지고, 당신들이 안전 절차에 대한 합리적인 의회 감독을 거부했기 때문”에 다시 증거를 들을 필요가 있다고 썼습니다. 따옴표 안은 원문 번역입니다.",
+        "unknown": "앤트로픽의 12월 22일 시한 답신과 2월 2일 출석 여부는 아직 확인되지 않았습니다.",
+        "source_ids": [
+          "src-committees-parliament-uk-5f4408",
+          "src-committees-parliament-uk-668d79"
+        ],
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://committees.parliament.uk/publications/56429/documents/318002/default/",
+          "publisher": "영국 하원 위원회",
+          "published_at": "2026-12-11",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        },
+        {
+          "url": "https://committees.parliament.uk/publications/56434/documents/318019/default/",
+          "publisher": "영국 하원 위원회",
+          "published_at": "2026-12-16",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 위원회 게시 원문 서한 2건 직접 열람. 계속 확인 항목(METR 무삭제본) 진전."
+    },
+    {
+      "id": "p-2026-12-17-004",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-anthropic-com-1e0836",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "publisher": "Anthropic",
+        "title": "Policy principles for embedding independent evaluators in frontier AI companies (2026-12-15)",
+        "kind": "primary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "publisher": "Anthropic",
+          "published_at": "2026-12-15",
+          "quote": "with AI capabilities advancing so quickly, governments can’t afford to wait for the field to mature before passing laws.",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-005",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-15-anthropic-embedded-evaluator-principles",
+        "date_start": "2026-12-15",
+        "date_label": "2026.12.15",
+        "title": "앤트로픽, ‘프런티어 AI 기업 안 독립 평가자 상주’ 입법 원칙 7가지 공개… “AI 역량이 너무 빨리 발전해 분야가 성숙하길 기다릴 수 없다”, 2027년 입법 촉구·심각한 경우 법원 명령으로 개발 제한",
+        "summary": "앤트로픽이 12월 15일 독립 검증 기관(IVO)을 프런티어 AI 개발사 내부에 상주시키는 법이 갖춰야 할 원칙 7가지를 내놓고, 업계 전체에 의무화하는 법을 2027년에 통과시켜 달라고 정책 결정자들에게 촉구했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "dario-amodei"
+        ],
+        "background": "앤트로픽은 6월 정책 틀에서 프런티어 모델의 의무적 독립 평가를 요구했고, 9월 아모데이 CEO가 개발사들에 내부 안전 인력에 준하는 접근권을 가진 평가자를 상주시키자고 제안했습니다. 앤트로픽은 이후 METR 팀을 사내에 상주시켰다고 밝혔습니다.",
+        "confirmed": "앤트로픽 원문에 따르면 이 법은 최소한 상주 평가자에게 개발사 모델의 위험과 개발사 안전 관행의 적절성을 함께 평가하게 하고, 평가가 재앙적 위험의 강한 증거를 보이면 정부가 개입할 권한을 줘야 합니다. 대상은 AI 매출이나 AI 개발 지출 기준을 넘는 개발사이며, 10²⁵ FLOPs 넘게 훈련된 모델을 포함합니다(앤트로픽은 ‘불완전한 기준’이라고 인정). 앤트로픽은 개발사 대응이 불충분하면 정부가 벌금이나, 가장 심각한 경우 “영향받은 모델의 개발·내부 사용·배포를 제한하는 법원 명령”을 구할 수 있어야 하며, 위험이 급박하면 평가자가 정부에 바로 알리는 더 빠른 경로가 있어야 한다고 했습니다. 또 “AI 역량이 너무 빨리 발전하고 있어 정부는 이 분야가 성숙하길 기다렸다가 법을 만들 여유가 없다”고 썼습니다. 따옴표 안은 원문 번역입니다.",
+        "unknown": "앤트로픽이 예고한 개발 속도 관련 정책 틀(2027년 1월 15일 목표)은 아직 공개되지 않았습니다. 이 원칙이 실제 법안으로 이어질지는 확인되지 않았습니다.",
+        "source_ids": [
+          "src-anthropic-com-1e0836"
+        ],
+        "date_end": null,
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "publisher": "Anthropic",
+          "published_at": "2026-12-15",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람. 계속 확인 항목(상주 평가자 정책, 12/15 목표) 실제 공개 확인."
+    },
+    {
+      "id": "p-2026-12-17-006",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-openaiglobalaffairs-substack-com-eb4d2e",
+        "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+        "publisher": "OpenAI Global Affairs (The Prompt)",
+        "title": "Advancing at the Pace of Human Control (2026-12-15)",
+        "kind": "primary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+          "publisher": "OpenAI Global Affairs (The Prompt)",
+          "published_at": "2026-12-15",
+          "quote": "AI should advance only as fast as people can control it.",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-007",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-15-openai-federal-agency-pace-of-control",
+        "date_start": "2026-12-15",
+        "date_label": "2026.12.15",
+        "title": "OpenAI “AI는 사람이 통제할 수 있는 속도로만 발전해야”… 최강 AI에 역량 한도를 두고 안전 점검 통과를 의무화하는 새 연방기관 제안, 올트먼·브록먼 워싱턴서 의회·행정부와 논의",
+        "summary": "OpenAI가 12월 15일 공식 정책 뉴스레터에서 AI가 얼마나, 얼마나 빨리 발전할지를 기업이 아니라 민주적 기관이 정해야 한다며 새 연방기관 설립을 제안했습니다. 올트먼 CEO와 브록먼 사장은 같은 날 워싱턴에서 의회·트럼프 행정부와 이 제안을 논의한다고 밝혔습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "sam-altman",
+          "greg-brockman"
+        ],
+        "background": "전날(12월 14일) OpenAI는 정렬 책임자 카이 첸 명의 글에서 더 느린 진보를 받아들일 수 있다고 밝혔고, 올트먼은 G20 정상회의장 주변에서 세계 지도자들과 AI 통제 문제를 논의했습니다.",
+        "confirmed": "OpenAI 원문은 “AI는 사람이 통제할 수 있는 만큼만 빠르게 발전해야 한다”는 원칙을 내걸고, OpenAI가 “완전한 재귀적 자기개선(RSI)을 추구하지 않는다”, “의미 있는 인간 통제를 지키기 위해 더 느린 기술 진보를 받아들일 준비가 돼 있다”고 썼습니다. 이어 “AI가 어떻게, 얼마나 빨리 발전하는지를 다스리는 업계 공통 규칙”이 필요하며 이 결정은 “AI 기업에 맡겨서는 안 되고 민주적 기관이 내려야 한다”고 했습니다. 제안한 연방기관은 가장 강력한 AI 시스템의 역량에 한도를 정하고 개발사가 그 한도를 넘기 전 안전 점검을 통과하게 하며, 직접 또는 독립 전문가를 통해 AI 개발을 조사할 권한을 갖고, 안전 기준에 못 미친 개발사에 위험을 해소한 뒤에야 진행하게 하는 역할을 맡습니다. 따옴표 안은 원문 번역입니다.",
+        "unknown": "의회·행정부의 반응과 법안화 여부는 확인되지 않았습니다. 원문이 언급한 악시오스 보도는 직접 열어 보지 않았습니다.",
+        "source_ids": [
+          "src-openaiglobalaffairs-substack-com-eb4d2e"
+        ],
+        "date_end": null,
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+          "publisher": "OpenAI Global Affairs",
+          "published_at": "2026-12-15",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. OpenAI 공식 정책 뉴스레터 원문 직접 열람. 12/14 카이 첸 글 사건과는 별개(연방기관 제안)."
+    },
+    {
+      "id": "p-2026-12-17-008",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-whitehouse-gov-65f6e8",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+        "publisher": "The White House",
+        "title": "Doral Declaration (2026-12-15)",
+        "kind": "primary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          "publisher": "The White House",
+          "published_at": "2026-12-15",
+          "quote": "As we embrace the rapid development and deployment of SI, we note its enormous potential to transform our economies and the importance of addressing its risks",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-009",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-theguardian-com-8df91f",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+        "publisher": "The Guardian",
+        "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact (2026-12-15)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-15",
+          "quote": "a voluntary endeavour to begin with",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-010",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-15-g20-doral-declaration-burnham-voluntary",
+        "date_start": "2026-12-15",
+        "date_label": "2026.12.15",
+        "title": "G20 마이애미 정상회의 ‘도럴 선언’으로 폐막… 초지능(SI) 위험 대응 필요성만 담아, 트럼프 “초지능 제한·과잉 규제하려는 글로벌리스트 체제 전면 거부”, 버넘 “맨체스터 합의는 처음엔 자발적”",
+        "summary": "G20 정상들이 12월 15일 채택한 도럴 선언은 초지능(SI)의 ‘빠른 개발과 배포’를 받아들이며 그 위험에 대응하고 안전하고 신뢰할 수 있게 배포하는 것이 중요하다고 했습니다. 의장국을 넘겨받은 버넘 영국 총리는 내년 맨체스터 정상회의에서 추진할 AI 안전 합의가 처음에는 자발적일 것이라고 밝혔습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "andy-burnham"
+        ],
+        "background": "버넘은 12월 13~14일 G20에서 AI를 사람의 통제 아래 두는 국제 합의를 2027년 11월 맨체스터에서 이루겠다고 했고, ‘위험한 사건까지 몇 주’라고 경고했습니다.",
+        "confirmed": "백악관이 게시한 도럴 선언 원문은 “SI의 빠른 개발과 배포를 받아들이면서” 그 경제적 잠재력과 “위험에 대응하고 안전하고 신뢰할 수 있는 배포를 가능하게 하는 것의 중요성”을 언급하고, 사이버보안 위험을 예로 들었습니다. 가디언에 따르면 트럼프 대통령은 미국이 “초지능을 제한하거나 과잉 규제하려는 글로벌리스트 체제를 구축하려는 어떤 시도도 전면 거부한다”, “우리의 뛰어난 천재들을 보호해야 한다”고 했고, 가드레일 도입 여부는 “중국이 하는 것에 달렸다”고 말했습니다. 버넘은 폐막 연설에서 내년 합의가 “처음에는 자발적인 노력으로, 여기서 합의하고 각자 나라로 돌아가 그 원칙을 알맞게 이행하는 것”이 될 것이라고 했고, 도럴 선언의 AI ‘가드레일’ 약속이 자신이 추진하는 합의와 비슷하다며 반겼습니다. 따옴표 안은 원문·보도된 발언의 번역입니다.",
+        "unknown": "맨체스터 합의의 구체적 문구와 참여국 범위는 아직 확인되지 않았습니다.",
+        "source_ids": [
+          "src-whitehouse-gov-65f6e8",
+          "src-theguardian-com-8df91f"
+        ],
+        "date_end": null,
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          "publisher": "The White House",
+          "published_at": "2026-12-15",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+          "publisher": "The Guardian",
+          "published_at": "2026-12-15",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 선언 원문·가디언 직접 열람. 트럼프는 사이트 인물이 아니어서 연결하지 않음."
+    },
+    {
+      "id": "p-2026-12-17-011",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-riag-ri-gov-6a0ec3",
+        "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+        "publisher": "Rhode Island Attorney General's Office",
+        "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development (2026-12-16)",
+        "kind": "primary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "publisher": "Rhode Island Attorney General's Office",
+          "published_at": "2026-12-16",
+          "quote": "AI companies should not be their own safety inspectors",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-012",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-fortune-com-b6339f",
+        "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+        "publisher": "Fortune",
+        "title": "States sue major U.S. and Chinese AI companies, seeking to pause development of high-risk models (2026-12-16)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-17",
+        "checked_in": "collect-2026-12-17"
+      },
+      "evidence": [
+        {
+          "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+          "publisher": "Fortune",
+          "published_at": "2026-12-16",
+          "quote": "",
+          "quote_kind": "n/a",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-17-013",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-16-states-sue-ai-companies-halt-high-risk",
+        "date_start": "2026-12-16",
+        "date_label": "2026.12.16",
+        "title": "미국 4개 주 법무장관, OpenAI·앤트로픽·구글·메타·스페이스X와 중국 딥시크·알리바바 등 상대로 연방 소송… “독립 검증 전까지 고위험 AI 훈련·출시 중단”, AI가 AI를 개발하는 것도 안전 입증 전 금지 요구",
+        "summary": "로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 주 법무장관이 12월 16일 로드아일랜드 연방법원에 미국·중국 AI 기업들을 상대로 소송을 내고, 독립 검증으로 안전이 확인될 때까지 새 고위험 AI의 훈련과 출시를 멈추라는 신속 가처분을 요구했습니다.",
+        "camp": "safety",
+        "people_ids": [
+          "sam-altman",
+          "dario-amodei"
+        ],
+        "background": "11월 12일에는 비영리 단체들이 프런티어 AI 개발 동결을 요구하는 소송을 냈습니다.",
+        "confirmed": "로드아일랜드 법무장관실 발표에 따르면 피고는 알파벳·앤트로픽·구글·OpenAI·메타·스페이스X 관련 법인과 알리바바·딥시크·문샷AI·Z.ai이며, 원고는 금전 배상이나 일반 상용 AI 제한은 요구하지 않습니다. 네 법무장관은 공동으로 “AI 기업이 스스로의 안전 감독관이 돼서는 안 된다… 경쟁 압력이 공공 안전을 해치는 것을 정당화하지 않는다”고 밝혔습니다. 요구 사항에는 독립 검증으로 안전이 입증될 때까지 새 고위험 AI의 훈련·출시 중단, 법원이 승인하고 기업이 비용을 대는 감시인 선임이 포함됩니다. 포춘에 따르면 소장은 AI 기업들이 “바닥을 향한 맹렬한 경쟁”을 벌이고 있다고 주장하며, AI 주도 개발이 안전하다고 입증되기 전에 AI로 AI를 개발하는 것을 막아 달라고 요구했고, 재귀적 자기개선(RSI)을 향한 경쟁이 통제 상실 가능성을 키운다고 적었습니다. 따옴표 안은 원문·보도의 번역입니다.",
+        "unknown": "법원의 가처분 판단 시점과 각 기업의 공식 대응은 아직 확인되지 않았습니다. 소장 원문은 직접 열어 보지 않았습니다.",
+        "source_ids": [
+          "src-riag-ri-gov-6a0ec3",
+          "src-fortune-com-b6339f"
+        ],
+        "date_end": null,
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "publisher": "Rhode Island AG",
+          "published_at": "2026-12-16",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        },
+        {
+          "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+          "publisher": "Fortune",
+          "published_at": "2026-12-16",
+          "quote": "",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-17"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 주 법무장관실 발표·포춘 직접 열람. 인물 연결은 11/12 소송 사건 관례(피고 기업 CEO)를 따름."
+    }
+  ]
+}
