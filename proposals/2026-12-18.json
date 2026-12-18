@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-12-18T13:35:00+09:00",
+  "collector": "daily-collect (2026-12-16~12-18 보도 대상, 12/17 회차 이후)",
+  "notes": [
+    "편집 판단(grok-bot, nalm 위임): 새 사건 3건 승인(12/16 전직 OpenAI·앤트로픽 안전 연구원 4명 선서진술서 공개, 12/17 EU AI 과학 패널 ‘AI R&D 자동화·RSI’ 의견서, 12/17 OpenAI 미 상원 세출소위 CAISSI 공식 의견서 — 모두 원문 직접 열람, 검증됨) 및 출처 4건 추가.",
+    "보류: NPR 12/17 뉴멕시코 법무장관 인터뷰 — 원문 요청 시간 초과로 열지 못해 보류.",
+    "제외: 워런 상원의원 12/17 은행위 청문회(WCVB) — 엔비디아 대중 칩 수출·행정부 감독 중심이라 AI 속도 논쟁 직접성 약함. 앤트로픽 ‘Claude Conjectures’(12/17) — 생물학 연구 카탈로그 발표로 속도 논쟁 직접성 약함. 일론 머스크·xAI Grok 유족 소송(12/17) — 개별 제품 안전 소송으로 초지능·속도 논쟁 범위 밖. 올트먼의 머스크 조롱·GPT-6.3 Astra 발언(12/16~17) — 소셜미디어 설전으로 속도 논쟁 직접성 약함.",
+    "계속 확인: 앤트로픽 워런 답신·OpenAI 하원 서한 답신 — 공개 답신 미확인(단, OpenAI는 12/17 상원 세출소위 CAISSI 의견서를 제출했고 하원 세출소위 위원장·간사를 참조로 달음). 르쿤 메타 퇴사 시점 — 새 보도 없음. 앤트로픽 개발 속도 정책 틀(2027/1/15 목표) — 아직 미공개. 영국 하원 위원회 METR 무삭제본 — 12/22 답신 시한 전, 새 진전 없음."
+  ],
+  "items": [
+    {
+      "id": "p-2026-12-18-001",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-techcrunch-com-4c8d1c",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "publisher": "TechCrunch",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive (2026-12-16)",
+        "kind": "secondary",
+        "accessed_at": "2026-12-18",
+        "checked_in": "collect-2026-12-18"
+      },
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "publisher": "TechCrunch",
+          "published_at": "2026-12-16",
+          "quote": "If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-18"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 기사 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-18-002",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-16-ex-openai-anthropic-researchers-sworn-statements",
+        "date_start": "2026-12-16",
+        "date_end": null,
+        "date_label": "2026.12.16",
+        "title": "전직 OpenAI·앤트로픽 안전 연구원 4명, 4개 주 소송서 선서진술서 공개… “출시 8일 전 보안 기준 완화·출시 팀이 자체 안전 사례 승인, 상업적 유인이 개발 좌우”",
+        "summary": "미국 4개 주 법무장관의 AI 안전 소송에 첨부된 전직 연구원 4명의 선서진술서가 12월 16일 공개되며, 경쟁 압력 속에 앤트로픽과 OpenAI가 자체 안전 기준과 외부 검증 일정을 완화했다는 내부 증언이 나왔습니다.",
+        "camp": "safety",
+        "people_ids": [
+          "sam-altman",
+          "dario-amodei"
+        ],
+        "background": "같은 날 로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 주 법무장관은 독립 안전 검증 전까지 고위험 AI 훈련·출시를 멈추라는 연방 소송을 제기했습니다.",
+        "confirmed": "테크크런치(12월 16일)가 공개된 선서진술서를 인용해 보도한 내용에 따르면, 전 앤트로픽 연구원 므리난크 샤르마는 2025년 5월 클로드 오푸스 4 출시 8일 전 회사가 국가 후원 내부자 위협 등을 방어 대상에서 빼는 식으로 보안 요건을 완화했고, 다리오 아모데이 CEO의 내부 메시지에서도 보안이 “머리핀과 덕트테이프”로 버티고 있다는 표현이 나왔다고 진술했습니다. 그는 “안전 약속이 발효 며칠 전 이유와 책임 없이 고쳐질 수 있다면 약속으로 기능하지 않는다”고 적었습니다. 전 OpenAI 안전 담당자 재스민 왕은 출시 팀이 자체 안전 사례를 승인하는 구조로 바뀌었고 외부 평가자의 사전 검토 기간을 줄이라는 압박이 있었다고 증언했으며, 전 OpenAI 연구원 토메크 코르바크는 안전 연구원들이 “이미 내려진 출시 결정을 사후 정당화”하거나 GPT-5.6 Sol·GPT-6 Astra의 오정렬·감시 가능성 문제를 긍정적으로 서술하도록 요구받았다고 밝혔습니다. 두 회사 모두에서 일한 제프리 우는 의사결정이 “상업적 유인이 개발의 주된 동력인 것과 일관됐다”고 진술했습니다. 앤트로픽은 강력한 정부 감독은 동의하지만 이번 소송에는 반대한다는 기존 입장을 되풀이하며 진술서 내용에는 답하지 않았고, OpenAI는 보도 시점까지 답하지 않았습니다. 따옴표 안은 보도 번역입니다.",
+        "unknown": "선서진술서 원문 전체와 OpenAI의 공식 반박, 법원의 증거 채택 여부는 아직 확인되지 않았습니다.",
+        "source_ids": [
+          "src-techcrunch-com-4c8d1c"
+        ],
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "publisher": "TechCrunch",
+          "published_at": "2026-12-16",
+          "quote": "safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made.",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-18"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 4개 주 소송과 함께 공개된 전직 안전 연구원 4명의 선서진술서로 속도 경쟁과 내부 안전 기준 완화의 직접 증거. 테크크런치 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-18-003",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-digital-strategy-ec-europa-eu-06b116",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+        "publisher": "유럽연합 집행위원회 (EU AI 과학 패널)",
+        "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement (2026-12-17)",
+        "kind": "primary",
+        "accessed_at": "2026-12-18",
+        "checked_in": "collect-2026-12-18"
+      },
+      "evidence": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+          "publisher": "유럽연합 집행위원회",
+          "published_at": "2026-12-17",
+          "quote": "working towards a global agreement on limiting AI R&D automation and preventing RSI, as well as developing the tools to limit, if necessary, frontier AI capability growth, until it is demonstrated that safety is maintained.",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-18"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. EU 집행위원회 공식 게시 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-18-004",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-digital-strategy-ec-europa-eu-a9e1d3",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-scientific-panel",
+        "publisher": "유럽연합 집행위원회",
+        "title": "AI Act Scientific Panel — 공식 위원 명단",
+        "kind": "primary",
+        "accessed_at": "2026-12-18",
+        "checked_in": "collect-2026-12-18"
+      },
+      "evidence": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-scientific-panel",
+          "publisher": "유럽연합 집행위원회",
+          "published_at": "2026-06-01",
+          "quote": "Yoshua Bengio",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-18"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. 요슈아 벤지오의 EU AI 과학 패널 위원 참여를 확인한 공식 명단."
+    },
+    {
+      "id": "p-2026-12-18-005",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-17-eu-ai-scientific-panel-rsi-opinion",
+        "date_start": "2026-12-17",
+        "date_end": null,
+        "date_label": "2026.12.17",
+        "title": "EU AI 과학 패널, ‘AI 연구개발 자동화·재귀적 자기개선(RSI)’ 의견서 채택… “안전이 입증될 때까지 AI R&D 자동화 제한·RSI 방지 국제 합의와 역량 성장 제한 수단 마련 필요”",
+        "summary": "요슈아 벤지오가 위원으로 참여하는 EU AI법 독립 전문가 과학 패널이 12월 17일 의견서를 내고, AI R&D 자동화와 재귀적 자기개선(RSI)이 통제 상실 위험을 키우므로 이를 제한할 국제 합의와 역량 성장 제한 수단을 준비하라고 권고했습니다.",
+        "camp": "safety",
+        "people_ids": [
+          "yoshua-bengio"
+        ],
+        "background": "11월 16일 EU 집행위 수석과학자문단·윤리그룹이 위험에 맞춘 속도 조절을 촉구한 데 이어, EU AI법상 공식 독립 전문가 기구인 과학 패널이 RSI와 개발 자동화 자체를 정면으로 다룬 의견서를 냈습니다.",
+        "confirmed": "유럽연합 집행위원회가 12월 17일 공개한 의견서 요약에 따르면, 과학 패널은 프런티어 AI 개발사들이 AI 연구개발(R&D)을 점점 자동화하고 있으며 일부는 2027~2028년 RSI 달성이 가능하다고 주장한다고 짚었습니다. 패널은 현재의 정렬(alignment) 기법이 신뢰할 수준에 이르지 못한 상태에서 RSI가 시작되면 프런티어 AI 역량 성장이 급가속해 “일시적 통제 상실 사건이 더 잦고 해로워질 뿐 아니라 돌이킬 수 없는 파국적 통제 상실”을 위협할 수 있다고 경고했습니다. 이에 안전이 유지됨이 입증될 때까지 “AI R&D 자동화를 제한하고 RSI를 방지하는 국제 합의”를 추진하고, 필요 시 “프런티어 AI 역량 성장을 제한할 수단”을 개발할 것을 권고했습니다. 다만 이 의견은 과학 패널의 견해이며 EU 집행위원회·AI 사무국의 공식 입장이나 AI법 제90조의 공식 경보(qualified alert)는 아니라고 명시했습니다. 요슈아 벤지오는 공식 위원 명단에 등재된 60명 중 한 명입니다. 따옴표 안은 원문 번역입니다.",
+        "unknown": "의견서 전문 PDF의 세부 권고 조항과 EU 집행위원회의 후속 정책 반영 여부는 아직 확인되지 않았습니다.",
+        "source_ids": [
+          "src-digital-strategy-ec-europa-eu-06b116",
+          "src-digital-strategy-ec-europa-eu-a9e1d3"
+        ],
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+          "publisher": "유럽연합 집행위원회",
+          "published_at": "2026-12-17",
+          "quote": "threaten irreversible and catastrophic loss of control.",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-18"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. EU 공식 독립 전문가 패널의 RSI·개발 속도 제한 권고 의견서. EU 집행위원회 원문 및 위원 명단 직접 열람."
+    },
+    {
+      "id": "p-2026-12-18-006",
+      "op": "add",
+      "target": "sources",
+      "kind": "추가(출처)",
+      "after": {
+        "id": "src-cdn-openai-com-eaafbb",
+        "url": "https://cdn.openai.com/pdf/20261217-letter-to-cjs-approps-re-caissi.pdf",
+        "publisher": "OpenAI",
+        "title": "Letter to Senate CJS Appropriations Subcommittee re: A Review of CAISSI (2026-12-17)",
+        "kind": "primary",
+        "accessed_at": "2026-12-18",
+        "checked_in": "collect-2026-12-18"
+      },
+      "evidence": [
+        {
+          "url": "https://cdn.openai.com/pdf/20261217-letter-to-cjs-approps-re-caissi.pdf",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-17",
+          "quote": "We also recommended CAISSI develop common standards on assessing AI capabilities and safeguards, independent assessors' access to and protection of sensitive information while performing evaluations, and measuring progress towards recursive self-improvement.",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-18"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. OpenAI 공식 PDF 원문 직접 열람."
+    },
+    {
+      "id": "p-2026-12-18-007",
+      "op": "add",
+      "target": "events",
+      "kind": "추가",
+      "after": {
+        "id": "2026-12-17-openai-senate-caissi-letter",
+        "date_start": "2026-12-17",
+        "date_end": null,
+        "date_label": "2026.12.17",
+        "title": "OpenAI, 미 상원 세출소위 CAISSI 청문회에 공식 의견서 제출… “초지능 혁신·표준 센터(CAISSI) 영구 법제화·예산 증액과 재귀적 자기개선(RSI) 진행도 측정 표준 마련” 촉구",
+        "summary": "OpenAI가 12월 17일 미 상원 세출소위 CAISSI 검토 청문회에 공식 의견서를 내고, 연방 차원의 출시 전 평가·독립 평가자 접근·재귀적 자기개선(RSI) 진행도 측정 표준을 위해 CAISSI를 영구 법제화하고 예산을 늘려 달라고 요청했습니다.",
+        "camp": "middle",
+        "people_ids": [
+          "chris-lehane"
+        ],
+        "background": "OpenAI는 이틀 전(12월 15일) 역량 한도와 안전 점검을 맡을 새 연방기관을 제안했고, 올트먼·브록먼이 워싱턴에서 의회·행정부와 논의에 나섰습니다.",
+        "confirmed": "OpenAI가 12월 17일 미 상원 세출위원회 상무·법무·과학(CJS) 소위원회(제리 모런 위원장·크리스 밴 홀런 간사, 하원 CJS 소위 위원장·간사 참조)에 제출한 찬 박 미국·캐나다 정책 총괄 명의 서한 원문에 따르면, OpenAI는 “의회와 미국 국민이 AI 역량과 위험 평가를 OpenAI를 포함한 개발사에만 의존해서는 안 된다”며 CAISSI(초지능 혁신·표준 센터)의 영구 법제화와 추가 예산을 강력히 지지한다고 밝혔습니다. 서한은 크리스 리헤인 글로벌 대외협력 총괄의 발언을 인용해 CAISSI가 프런티어 안전을 “사후 책임보다 사전 피해 예방”으로 옮길 수 있다고 적었으며, CAISSI가 최강 모델의 비기밀 출시 전 평가 허브를 맡고 “독립 평가자의 민감 정보 접근·보호와 재귀적 자기개선(RSI) 진행도 측정” 공통 표준을 마련하며 의회에 역량·RSI·안전장치 브리핑을 정례화할 것을 권고했습니다. 따옴표 안은 원문 번역입니다.",
+        "unknown": "의회의 CAISSI 영구 법제화 및 증액 처리 일정과 OpenAI가 별도로 받은 하원 서한에 대한 공개 답신 여부는 아직 확인되지 않았습니다.",
+        "source_ids": [
+          "src-cdn-openai-com-eaafbb"
+        ],
+        "factcheck_ids": [],
+        "verification": "verified"
+      },
+      "evidence": [
+        {
+          "url": "https://cdn.openai.com/pdf/20261217-letter-to-cjs-approps-re-caissi.pdf",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-17",
+          "quote": "Congress and the American people should not have to rely solely on developers, including OpenAI, to assess the capabilities and risks of these systems",
+          "quote_kind": "direct",
+          "opened": true
+        }
+      ],
+      "confidence": "high",
+      "risk": [],
+      "review": {
+        "state": "approved",
+        "by": "grok-bot(nalm 위임)",
+        "at": "2026-12-18"
+      },
+      "note": "편집 판단(grok-bot, nalm 위임): 승인. OpenAI 공식 상원 청문회 의견서 PDF 직접 열람. 크리스 리헤인 인용 및 RSI 측정·사전 평가 연방 표준 요구."
+    }
+  ]
+}
